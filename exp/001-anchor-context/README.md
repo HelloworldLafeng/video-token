@@ -31,7 +31,8 @@ bash "$EXP/download.sh" ovo-bench && GPU_IDS=0 bash "$EXP/run.sh" ovo-bench
 - 共用前缀为 `/workspace/conda/envs/video-token`。仅初次准备 Python；已经就绪的前缀和 pip 缓存会继续使用。默认从阿里 Conda 通道安装 Python 3.11，可用 `ALI_CONDA_CHANNEL` 指向服务器可访问的阿里通道。
 - 若公开阿里 Conda 索引无法访问，脚本优先尝试阿里 Miniconda 安装包，其次使用 Anaconda 官方固定安装包，校验 SHA-256 后在同一前缀离线引导 Python。实验依赖始终从阿里 PyPI 安装。固定 torch 2.4.1、torchvision 0.19.1、Transformers 4.46.3，单卡使用 BF16 和 SDPA。
 - 权重、标注、视频、缓存和逐题结果均在 `assets/`。模型与数据源固定到公开修订。模型和托管在 Hugging Face 上的数据默认经 `https://hf-mirror.com` 获取，下载前会打印端点。已有环境拉取代码后可直接重试；如需指定其他端点，可在启动前设置 `HF_ENDPOINT`。OVO 的独立标注来自官方 GitHub 仓库，源视频分卷来自 Hub，只跑 9 类选择题。
-- 下载中断后重跑相同的下载命令。StreamingBench 打印已就绪视频数，仅处理有缺失的分包，逐包解压后清理该包；OVO 需要同时容纳源视频分卷和已解压视频，完整准备后清理分卷。镜像返回 429 时，等待 `Retry-After` 或 `RateLimit` 指示的时间后重试当前文件；没有有效提示时从 5 分钟起退避，最长每 30 分钟尝试一次。等待期间会记录文件名和秒数。其他错误正常返回。
+- 下载中断后重跑相同的下载命令。StreamingBench 打印已就绪视频数，仅处理有缺失的分包，逐包解压后清理该包；OVO 需要同时容纳源视频分卷和已解压视频，完整准备后清理分卷。
+- 镜像返回 429 时优先遵守 `Retry-After` 或 `RateLimit`，缺少有效提示时从 5 分钟起退避至 30 分钟。文件传输中遇到 `ChunkedEncodingError` 或 `ReadTimeout` 时从 10 秒起退避至 5 分钟，重试同一文件。保留 `.archives/.cache/huggingface/`，客户端发现半成品时会在日志打印 `resume from` 和本地字节偏移。其余未处理的错误照常报告。
 
 ## 协议与对照
 

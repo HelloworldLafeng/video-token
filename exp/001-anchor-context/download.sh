@@ -7,6 +7,7 @@ hub_endpoint=${HF_ENDPOINT:-$(<scripts/hf-endpoint)}
 source /opt/conda/etc/profile.d/conda.sh
 conda activate "${VIDEO_TOKEN_CONDA_ROOT:-/workspace/conda}/envs/video-token"
 export HF_ENDPOINT="$hub_endpoint" HF_HOME="${HF_HOME:-$PWD/assets/.hf}"
+export HF_HUB_ENABLE_HF_TRANSFER=0 HF_HUB_VERBOSITY="${HF_HUB_VERBOSITY:-info}"
 export PYTHONNOUSERSITE=1 PYTHONUNBUFFERED=1
 unset PYTHONPATH
 limit=()

@@ -14,6 +14,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 from huggingface_hub import hf_hub_download
+from requests.exceptions import ChunkedEncodingError, ReadTimeout
 
 from data import (ASSETS, MODEL, MODEL_REV, OVO_ANN_REV, OVO_REV, ROOT, SB_CSV, SB_REV,
                   check_local_assets, dataset_dir, questions, ready, video_list)
@@ -56,18 +57,26 @@ def cooldown(headers, fallback):
 
 def download(repo, rev, name, directory, repo_type="dataset"):
     fallback = 300
+    transfer_delay = 10
     while True:
         try:
             return Path(hf_hub_download(repo, name, repo_type=repo_type, revision=rev,
                                         local_dir=directory, endpoint=HUB_ENDPOINT, token=False))
+        except (ChunkedEncodingError, ReadTimeout) as error:
+            # Re-enter the Hub client with the same destination and revision. Its
+            # on-disk .incomplete length is the authoritative resume offset.
+            seconds = transfer_delay
+            transfer_delay = min(300, transfer_delay * 2)
+            reason = type(error).__name__
         except Exception as error:
             response = rate_limit_response(error)
             if response is None:
                 raise
             seconds = cooldown(response.headers, fallback)
-        print(f"HTTP 429: waiting {seconds}s before retrying {name}", flush=True)
+            fallback = min(1800, fallback * 2)
+            reason = "HTTP 429"
+        print(f"{reason}: waiting {seconds}s before retrying {name}", flush=True)
         time.sleep(seconds)
-        fallback = min(1800, fallback * 2)
 
 
 def prepare_model():
