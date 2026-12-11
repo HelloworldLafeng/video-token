@@ -5,11 +5,9 @@ cd "$here/../.."
 dataset=${1:-streamingbench}
 case "$dataset" in streamingbench|ovo-bench) ;; *) echo "Unknown dataset: $dataset" >&2; exit 2;; esac
 prefix=${VIDEO_TOKEN_CONDA_ROOT:-/workspace/conda}/envs/video-token
-# Preserve an explicit caller override across Conda activation, including for older environments.
-hub_endpoint=${HF_ENDPOINT:-$(<scripts/hf-endpoint)}
 source /opt/conda/etc/profile.d/conda.sh
 conda activate "$prefix"
-export HF_ENDPOINT="$hub_endpoint"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 export PYTHONNOUSERSITE=1
 unset PYTHONPATH
 export HF_HOME="${HF_HOME:-$PWD/assets/.hf}"
@@ -24,7 +22,7 @@ fi
 revision=$(git log -1 --format=%H -- scripts/setup-env.sh 'exp/001-anchor-context/*.py' \
   exp/001-anchor-context/run.sh exp/001-anchor-context/requirements.txt)
 out="$PWD/assets/runs/001/$dataset-$label-${revision:0:10}"
-python "$here/prepare.py" "$dataset" "${limit[@]}"
+python "$here/data.py" "$dataset" "${limit[@]}"
 IFS=',' read -ra devices <<< "${GPU_IDS:-${CUDA_VISIBLE_DEVICES:-0}}"
 pids=()
 for i in "${!devices[@]}"; do

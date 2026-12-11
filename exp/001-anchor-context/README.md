@@ -13,24 +13,25 @@ bash scripts/setup-env.sh
 source /opt/conda/etc/profile.d/conda.sh
 conda activate /workspace/conda/envs/video-token
 EXP=exp/001-anchor-context
+LIMIT_VIDEOS=1 bash "$EXP/download.sh" streamingbench
 GPU_IDS=0 LIMIT_VIDEOS=1 bash "$EXP/run.sh" streamingbench
 ```
 
 把 GPU_IDS 改为实际分配的卡。冒烟运行使用一个真实视频及其所有问题。StreamingBench 官方以每 50 个视频一个 ZIP 发布，因此第一次会准备模型和首包的 50 个视频。成功后同一容器执行：
 
 ```bash
-GPU_IDS=0 bash "$EXP/run.sh" streamingbench
-GPU_IDS=0 bash "$EXP/run.sh" ovo-bench
+bash "$EXP/download.sh" streamingbench && GPU_IDS=0 bash "$EXP/run.sh" streamingbench
+bash "$EXP/download.sh" ovo-bench && GPU_IDS=0 bash "$EXP/run.sh" ovo-bench
 ```
 
-`GPU_IDS=5,6,7` 等逗号分隔列表会按视频分片，每卡一份冻结的 7B 模型。自动准备资产，先后可以分别运行两个数据集。相同参数重启会跳过已原子写入的视频结果。只有所有预定视频都有结果才生成对应汇总。切换代码修订或冒烟/完整模式会使用新的运行目录。若调整源码，请先提交再开始正式运行。
+`download.sh` 独立下载并解压，最后打印 `Download complete`。`run.sh` 仅使用本地资产，启动 GPU 前会指出缺少的文件。`GPU_IDS=5,6,7` 会按视频分片，每卡一份冻结的 7B 模型。同一修订和参数下重启会跳过已完成的视频结果。只有所有预定视频都有结果才生成对应汇总。切换代码修订或冒烟/完整模式会使用新的运行目录。
 
 ## 环境和资产
 
 - 共用前缀为 `/workspace/conda/envs/video-token`。仅初次准备 Python；已经就绪的前缀和 pip 缓存会继续使用。默认从阿里 Conda 通道安装 Python 3.11，可用 `ALI_CONDA_CHANNEL` 指向服务器可访问的阿里通道。
 - 若公开阿里 Conda 索引无法访问，脚本优先尝试阿里 Miniconda 安装包，其次使用 Anaconda 官方固定安装包，校验 SHA-256 后在同一前缀离线引导 Python。实验依赖始终从阿里 PyPI 安装。固定 torch 2.4.1、torchvision 0.19.1、Transformers 4.46.3，单卡使用 BF16 和 SDPA。
 - 权重、标注、视频、缓存和逐题结果均在 `assets/`。模型与数据源固定到公开修订。模型和托管在 Hugging Face 上的数据默认经 `https://hf-mirror.com` 获取，下载前会打印端点。已有环境拉取代码后可直接重试；如需指定其他端点，可在启动前设置 `HF_ENDPOINT`。OVO 的独立标注来自官方 GitHub 仓库，源视频分卷来自 Hub，只跑 9 类选择题。
-- 下载中断可重新执行。StreamingBench 逐包解压后清理该包；OVO 需要同时容纳源视频分卷和已解压视频，完整准备后清理分卷。已存在且完整准备的视频直接复用。
+- 下载中断后重跑相同的下载命令。StreamingBench 打印已就绪视频数，仅处理有缺失的分包，逐包解压后清理该包；OVO 需要同时容纳源视频分卷和已解压视频，完整准备后清理分卷。镜像返回 429 时，等待 `Retry-After` 或 `RateLimit` 指示的时间后重试当前文件；没有有效提示时从 5 分钟起退避，最长每 30 分钟尝试一次。等待期间会记录文件名和秒数。其他错误正常返回。
 
 ## 协议与对照
 

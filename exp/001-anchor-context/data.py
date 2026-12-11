@@ -1,4 +1,5 @@
 """Pinned sources, canonical paths and multiple-choice annotations."""
+import argparse
 import ast
 import csv
 import json
@@ -62,3 +63,35 @@ def video_list(grouped, dataset, limit):
     else:
         ordered = sorted(grouped)
     return ordered[:limit] if limit else ordered
+
+
+def ready(path):
+    return path.is_file() and path.stat().st_size > 0
+
+
+def check_local_assets(dataset, limit):
+    # Check required inputs before starting any GPU workers; partial downloads end in .part.
+    index = MODEL / "model.safetensors.index.json"
+    files = [index, *(MODEL / n for n in ("config.json", "tokenizer.json", "tokenizer_config.json",
+                                          "chat_template.json", "video_preprocessor_config.json"))]
+    if ready(index):
+        shards = set(json.loads(index.read_text())["weight_map"].values())
+        files.extend(MODEL / name for name in sorted(shards))
+    directory = dataset_dir(dataset)
+    annotation = directory / (SB_CSV if dataset == "streamingbench" else "ovo_bench_new.json")
+    files.append(annotation)
+    if ready(annotation):
+        files.extend(directory / "videos" / v for v in video_list(questions(dataset), dataset, limit))
+    missing = [path for path in files if not ready(path)]
+    if missing:
+        raise SystemExit(f"Missing {len(missing)} local asset(s); first: {missing[0]}\n"
+                         f"Prepare assets with: bash exp/001-anchor-context/download.sh {dataset}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Check local experiment inputs without network access")
+    parser.add_argument("dataset", choices=["streamingbench", "ovo-bench"])
+    parser.add_argument("--limit-videos", type=int)
+    args = parser.parse_args()
+    check_local_assets(args.dataset, args.limit_videos)
+    print(f"{args.dataset}: local inputs ready for offline evaluation")
