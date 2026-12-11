@@ -5,8 +5,11 @@ cd "$here/../.."
 dataset=${1:-streamingbench}
 case "$dataset" in streamingbench|ovo-bench) ;; *) echo "Unknown dataset: $dataset" >&2; exit 2;; esac
 prefix=${VIDEO_TOKEN_CONDA_ROOT:-/workspace/conda}/envs/video-token
+# Preserve an explicit caller override across Conda activation, including for older environments.
+hub_endpoint=${HF_ENDPOINT:-$(<scripts/hf-endpoint)}
 source /opt/conda/etc/profile.d/conda.sh
 conda activate "$prefix"
+export HF_ENDPOINT="$hub_endpoint"
 export PYTHONNOUSERSITE=1
 unset PYTHONPATH
 export HF_HOME="${HF_HOME:-$PWD/assets/.hf}"

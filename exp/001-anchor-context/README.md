@@ -29,7 +29,7 @@ GPU_IDS=0 bash "$EXP/run.sh" ovo-bench
 
 - 共用前缀为 `/workspace/conda/envs/video-token`。仅初次准备 Python；已经就绪的前缀和 pip 缓存会继续使用。默认从阿里 Conda 通道安装 Python 3.11，可用 `ALI_CONDA_CHANNEL` 指向服务器可访问的阿里通道。
 - 若公开阿里 Conda 索引无法访问，脚本优先尝试阿里 Miniconda 安装包，其次使用 Anaconda 官方固定安装包，校验 SHA-256 后在同一前缀离线引导 Python。实验依赖始终从阿里 PyPI 安装。固定 torch 2.4.1、torchvision 0.19.1、Transformers 4.46.3，单卡使用 BF16 和 SDPA。
-- 权重、标注、视频、缓存和逐题结果均在 `assets/`。模型与数据源固定到公开修订。Hugging Face 访问需要镜像时，可在运行前设置环境变量 `HF_ENDPOINT`。OVO 使用公开源视频分卷和官方标注，只跑 9 类选择题。
+- 权重、标注、视频、缓存和逐题结果均在 `assets/`。模型与数据源固定到公开修订。模型和托管在 Hugging Face 上的数据默认经 `https://hf-mirror.com` 获取，下载前会打印端点。已有环境拉取代码后可直接重试；如需指定其他端点，可在启动前设置 `HF_ENDPOINT`。OVO 的独立标注来自官方 GitHub 仓库，源视频分卷来自 Hub，只跑 9 类选择题。
 - 下载中断可重新执行。StreamingBench 逐包解压后清理该包；OVO 需要同时容纳源视频分卷和已解压视频，完整准备后清理分卷。已存在且完整准备的视频直接复用。
 
 ## 协议与对照

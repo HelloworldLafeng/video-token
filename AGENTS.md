@@ -20,6 +20,7 @@
 
 ## 服务器资产
 
+- 从 Hugging Face Hub 获取模型和数据集时，默认使用 HF-Mirror（`https://hf-mirror.com`），统一读取 `scripts/hf-endpoint`。显式设置的 `HF_ENDPOINT` 优先。资产准备入口须对版本查询和文件下载使用同一端点，并保留已有下载缓存。
 - 模型权重统一放在 `assets/models/`，数据集统一放在 `assets/datasets/`。各实验从同一份资产读取。准备脚本先检查所需版本和文件，已有完整资产直接复用，缺失部分按需下载或续传。
 - `assets/` 整体由 Git 忽略。服务器上新增、迁移或更新模型和数据后，同步维护 `doc/assets.md`。可提交的小型结果与模型、视频、数据集分开存放。
 

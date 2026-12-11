@@ -12,8 +12,10 @@ from pathlib import Path
 
 from huggingface_hub import hf_hub_download, snapshot_download
 
-from data import (ASSETS, MODEL, MODEL_REV, OVO_ANN_REV, OVO_REV, SB_CSV, SB_REV,
+from data import (ASSETS, MODEL, MODEL_REV, OVO_ANN_REV, OVO_REV, ROOT, SB_CSV, SB_REV,
                   dataset_dir, questions, video_list)
+
+HUB_ENDPOINT = (os.environ.get("HF_ENDPOINT") or (ROOT / "scripts/hf-endpoint").read_text().strip()).rstrip("/")
 
 
 def copy_video(stream, target):
@@ -27,7 +29,8 @@ def copy_video(stream, target):
 
 
 def download(repo, rev, name, directory):
-    return Path(hf_hub_download(repo, name, repo_type="dataset", revision=rev, local_dir=directory))
+    return Path(hf_hub_download(repo, name, repo_type="dataset", revision=rev, local_dir=directory,
+                                endpoint=HUB_ENDPOINT, token=False))
 
 
 def prepare(dataset, limit):
@@ -101,6 +104,8 @@ if __name__ == "__main__":
     ASSETS.mkdir(exist_ok=True)
     with (ASSETS / ".prepare-001.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
+        print(f"Hugging Face Hub endpoint: {HUB_ENDPOINT}", flush=True)
         snapshot_download("llava-hf/llava-onevision-qwen2-7b-ov-hf", revision=MODEL_REV,
-                          local_dir=MODEL, allow_patterns=["*.json", "*.safetensors", "merges.txt"])
+                          local_dir=MODEL, allow_patterns=["*.json", "*.safetensors", "merges.txt"],
+                          endpoint=HUB_ENDPOINT, token=False)
         prepare(args.dataset, args.limit_videos)

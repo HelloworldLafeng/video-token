@@ -41,4 +41,5 @@ show_channel_urls: true
 EOF
 "$prefix/bin/python" -m pip config --site set global.index-url "$PIP_INDEX_URL"
 "$prefix/bin/python" -m pip install -r exp/001-anchor-context/requirements.txt
+/opt/conda/bin/conda env config vars set -p "$prefix" "HF_ENDPOINT=${HF_ENDPOINT:-$(<scripts/hf-endpoint)}"
 echo "Ready: source /opt/conda/etc/profile.d/conda.sh && conda activate $prefix"
