@@ -15,3 +15,5 @@
 
 | 运行或资产 | 已验证范围 |
 |---|---|
+| 主模型 | 已用于服务器推理，revision `0d50680527681998e456c7b78950205bedd8a068` |
+| streamingbench-excl332-0ffdc842fb | 实际读取 499 个视频，数据 revision `48872fa707124474ce4c5172ddc58efb8bc88058` |

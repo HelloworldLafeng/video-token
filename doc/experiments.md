@@ -2,7 +2,7 @@
 
 | 编号 | 核心目的 | 状态 | 实验代码提交 | 实测结果 |
 |---|---|---|---|---|
-| 001 | 在问题未知的流式视频中，固定同一批 KeyDiff 锚点和缓存预算，检验保留哪类上下文对后续问答有帮助。 | 服务器单视频冒烟已完成；StreamingBench 前 300 个视频已就绪，第 301–350 分包传输中断，待续传 | [实验代码和运行方法](../exp/001-anchor-context/README.md)，每次汇总记录 Git 修订 | 冒烟 1 视频、5 题；完整结果待登记 |
+| 001 | 在问题未知的流式视频中，固定同一批 KeyDiff 锚点和缓存预算，检验保留哪类上下文对后续问答有帮助。 | StreamingBench 已评测 499/500 个视频，七组统一排除 sample_332（H.264 解码异常） | [实验代码和运行方法](../exp/001-anchor-context/README.md)，每次汇总记录 Git 修订 | [499 个视频、2495 题](../exp/001-anchor-context/results/streamingbench-excl332-0ffdc842fb.json) |
 
 ## 001 锚点的空间与时间上下文
 
@@ -16,3 +16,4 @@
 
 | 运行 | 登记日（UTC） | 数据集 | 视频数 / 题数 | A / S / T0 / Tm 准确率（%） | 代码版本与结果 |
 |---|---|---|---|---|---|
+| streamingbench-excl332-0ffdc842fb | 2026-12-12 | streamingbench | 499 / 2495 | 67.29 / 67.66 / 66.29 / 66.25 | [0ffdc842fb](../exp/001-anchor-context/results/streamingbench-excl332-0ffdc842fb.json) |
