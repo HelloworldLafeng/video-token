@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | 001 | 在问题未知的流式视频中，固定同一批 KeyDiff 锚点和缓存预算，检验保留哪类上下文对后续问答有帮助。 | StreamingBench 已评测 499/500 个视频，七组统一排除 sample_332（H.264 解码异常） | [实验代码和运行方法](../exp/001-anchor-context/README.md)，每次汇总记录 Git 修订 | [499 个视频、2495 题](../exp/001-anchor-context/results/streamingbench-excl332-0ffdc842fb.json) |
 | 002 | 固定锚点和每帧补充名额，检验跨帧轮换网格位置及利用选择历史能否提高问答准确率。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [8eaaad5753](../exp/002-position-history/README.md) | [逐帧减固定 +1.26 pp，最久未选减逐帧 +0.33 pp](../exp/002-position-history/results/streamingbench-excl332-8eaaad5753.json) |
-| 003 | 视觉历史如何影响准确率？按历史预筛选能否减少开销并保留收益？ | 代码已就绪，待服务器运行 | [协议与入口](../exp/003-visual-history/README.md) | 待验证 |
+| 003 | 视觉历史如何影响准确率？按历史预筛选能否减少开销并保留收益？ | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [809ca7564b](../exp/003-visual-history/README.md) | [预筛平均 / 同位 / 邻域相对池内随机 +0.45 / +0.36 / +0.37 pp](../exp/003-visual-history/results/streamingbench-excl332-809ca7564b.json) |
 
 ## 001 锚点的空间与时间上下文
 
@@ -38,3 +38,4 @@
 
 | 运行 | 登记日（UTC） | 视频数 / 题数 | 最久未选 / 预筛随机 / 平均 / 同位 / 邻域 / 预筛平均 / 预筛同位 / 预筛邻域（%） | 代码版本与结果 |
 |---|---|---|---|---|
+| 003-streamingbench-excl332-809ca7564b | 2026-12-13 | 499 / 2495 | 68.76 / 68.14 / 67.59 / 68.54 / 69.16 / 68.59 / 68.50 / 68.51 | [809ca7564b](../exp/003-visual-history/results/streamingbench-excl332-809ca7564b.json) |
