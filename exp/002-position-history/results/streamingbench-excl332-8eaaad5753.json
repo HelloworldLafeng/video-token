@@ -1,0 +1,128 @@
+{
+  "protocol": {
+    "experiment": "002",
+    "code": "8eaaad5753d97376e708168951db9cbba76e2708",
+    "dataset": "streamingbench",
+    "dataset_revision": "48872fa707124474ce4c5172ddc58efb8bc88058",
+    "model_revision": "0d50680527681998e456c7b78950205bedd8a068",
+    "precision": "bf16",
+    "decoding": "single option token argmax",
+    "fps": 2,
+    "window": 4,
+    "anchors": 32,
+    "budget": 64,
+    "grid_cells": 196,
+    "quotas": "counts per frame of KeyDiff ranks 33-64",
+    "max_windows": 64,
+    "window_sampling": "001:42",
+    "methods": [
+      "fixed",
+      "fresh",
+      "oldest"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "history": "all earlier sampled frames; anchors and supplements; reset per video",
+    "coverage_block_frames": 16,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "scope": "excl332",
+    "exclusions": [
+      {
+        "video": "sample_332/video.mp4",
+        "reason": "001 reproducible H.264 InvalidDataError",
+        "question_ids": [
+          "Real-Time Visual Understanding_sample_332_1",
+          "Real-Time Visual Understanding_sample_332_3",
+          "Real-Time Visual Understanding_sample_332_2",
+          "Real-Time Visual Understanding_sample_332_4",
+          "Real-Time Visual Understanding_sample_332_5"
+        ]
+      }
+    ],
+    "annotation_sha256": "12862cca6ff9815ca591feaee9a61d5e50fcffa1973029afbb03a7e990b2af6f"
+  },
+  "run_id": "61fdddc09f4ca7c1e7fdcabbb54c8b83b02e4780cb03e957e0f5eabb63ee1e57",
+  "scores": {
+    "videos": 499,
+    "questions": 2495,
+    "accuracy_pct": {
+      "fixed": 67.17434869739479,
+      "fresh": 68.43019372077488,
+      "oldest": 68.76419505678022
+    },
+    "accuracy_by_seed_pct": {
+      "42": {
+        "fixed": 67.09418837675351,
+        "fresh": 68.57715430861724,
+        "oldest": 68.77755511022045
+      },
+      "43": {
+        "fixed": 66.81362725450902,
+        "fresh": 68.5370741482966,
+        "oldest": 69.13827655310621
+      },
+      "44": {
+        "fixed": 67.61523046092185,
+        "fresh": 68.17635270541082,
+        "oldest": 68.37675350701403
+      }
+    },
+    "paired": {
+      "fresh-fixed": {
+        "delta_pp": 1.2558450233800897,
+        "ci95_pp": [
+          0.4943219772879104,
+          2.0708082832331347
+        ],
+        "by_seed_pp": {
+          "42": 1.4829659318637312,
+          "43": 1.7234468937875818,
+          "44": 0.5611222444889705
+        }
+      },
+      "oldest-fresh": {
+        "delta_pp": 0.3340013360053433,
+        "ci95_pp": [
+          -0.3473613894455248,
+          1.002004008016002
+        ],
+        "by_seed_pp": {
+          "42": 0.20040080160320883,
+          "43": 0.6012024048096123,
+          "44": 0.20040080160320883
+        }
+      },
+      "oldest-fixed": {
+        "delta_pp": 1.589846359385433,
+        "ci95_pp": [
+          0.7615230460921932,
+          2.4849699398797616
+        ],
+        "by_seed_pp": {
+          "42": 1.68336673346694,
+          "43": 2.324649298597194,
+          "44": 0.7615230460921794
+        }
+      }
+    }
+  },
+  "coverage": {
+    "blocks": 31118,
+    "mean_unique_extra_cells": {
+      "fixed": 14.497118495190351,
+      "fresh": 95.47765494783297,
+      "oldest": 127.99743985260406
+    }
+  },
+  "torch": [
+    "2.4.1+cu121"
+  ],
+  "gpus": [
+    "NVIDIA A100-SXM4-80GB"
+  ],
+  "cumulative_worker_seconds": 66431.16699580848
+}

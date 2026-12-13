@@ -17,3 +17,4 @@
 |---|---|
 | 主模型 | 已用于服务器推理，revision `0d50680527681998e456c7b78950205bedd8a068` |
 | streamingbench-excl332-0ffdc842fb | 实际读取 499 个视频，数据 revision `48872fa707124474ce4c5172ddc58efb8bc88058` |
+| 002-streamingbench-excl332-8eaaad5753 | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/002-position-history/results/streamingbench-excl332-8eaaad5753.json) |
