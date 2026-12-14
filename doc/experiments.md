@@ -7,6 +7,7 @@
 | 003 | 视觉历史如何影响准确率？按历史预筛选能否减少开销并保留收益？ | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [809ca7564b](../exp/003-visual-history/README.md) | [预筛平均 / 同位 / 邻域相对池内随机 +0.45 / +0.36 / +0.37 pp](../exp/003-visual-history/results/streamingbench-excl332-809ca7564b.json) |
 | 004 | 用 KeyDiff 标量估计位置的刷新需求，检验动态老化能否改善最久未选策略。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [e5dbcd8802](../exp/004-keydiff-aging/README.md) | [动态老化相对最久未选 -0.68 pp](../exp/004-keydiff-aging/results/streamingbench-excl332-e5dbcd8802.json) |
 | 005 | 固定 Oldest 规则及每帧的锚点和补充名额，比较五种锚点评分。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [66956c3987](../exp/005-anchor-scoring/README.md) | [B / C / D / E 相对 A -0.61 / +0.19 / -0.76 / -0.68 pp](../exp/005-anchor-scoring/results/streamingbench-excl332-66956c3987.json) |
+| 006 | 固定 Oldest，比较 KeyDiff、均匀和全局时间差异三种逐帧预算。 | 代码已就绪，待服务器运行 | [协议与入口](../exp/006-budget-allocation/README.md) | 待验证 |
 
 ## 001 锚点的空间与时间上下文
 
@@ -61,3 +62,12 @@
 | 运行 | 登记日（UTC） | 视频数 / 题数 | A / B / C / D / E 准确率（%） | 代码版本与结果 |
 |---|---|---|---|---|
 | 005-streamingbench-excl332-66956c3987 | 2026-12-14 | 499 / 2495 | 68.76 / 68.15 / 68.95 / 68.00 / 68.08 | [66956c3987](../exp/005-anchor-scoring/results/streamingbench-excl332-66956c3987.json) |
+
+## 006 时间差异全局排序与帧间预算
+
+- **问题**：同样用时间差异选锚点，按窗口全局排序分配名额，能否优于均匀分配、保持 KeyDiff 配额下的准确率，并省去选择阶段的语言模型预填充？
+- **对照**：A、B 用原始 KeyDiff 分配名额，C、D 均匀分配。A、C 用 KeyDiff 选锚点，B、D 用时间差异。E 用时间差异做窗口内全局排序，前 32 名为锚点，第 33–64 名的逐帧计数分给 Oldest。五组均用相同的 Oldest 规则。沿用 499 个视频、2,495 题、种子 42–44，排除 sample_332。
+- **指标**：主比较 E−D、E−B 和 E−A，另列均匀分配及锚点变化的配对对照。按视频重采样 2,000 次，报告准确率差、区间、逐帧名额分布、选择开销和历史状态大小。独立端到端计时另行运行。
+
+| 运行 | 登记日（UTC） | 视频数 / 题数 | A / B / C / D / E 准确率（%） | 代码版本与结果 |
+|---|---|---|---|---|
