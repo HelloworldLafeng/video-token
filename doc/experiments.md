@@ -6,7 +6,7 @@
 | 002 | 固定锚点和每帧补充名额，检验跨帧轮换网格位置及利用选择历史能否提高问答准确率。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [8eaaad5753](../exp/002-position-history/README.md) | [逐帧减固定 +1.26 pp，最久未选减逐帧 +0.33 pp](../exp/002-position-history/results/streamingbench-excl332-8eaaad5753.json) |
 | 003 | 视觉历史如何影响准确率？按历史预筛选能否减少开销并保留收益？ | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [809ca7564b](../exp/003-visual-history/README.md) | [预筛平均 / 同位 / 邻域相对池内随机 +0.45 / +0.36 / +0.37 pp](../exp/003-visual-history/results/streamingbench-excl332-809ca7564b.json) |
 | 004 | 用 KeyDiff 标量估计位置的刷新需求，检验动态老化能否改善最久未选策略。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [e5dbcd8802](../exp/004-keydiff-aging/README.md) | [动态老化相对最久未选 -0.68 pp](../exp/004-keydiff-aging/results/streamingbench-excl332-e5dbcd8802.json) |
-| 005 | 固定 Oldest 规则及每帧的锚点和补充名额，比较五种锚点评分。 | 代码已就绪，待服务器运行 | [协议与入口](../exp/005-anchor-scoring/README.md) | 待验证 |
+| 005 | 固定 Oldest 规则及每帧的锚点和补充名额，比较五种锚点评分。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [66956c3987](../exp/005-anchor-scoring/README.md) | [B / C / D / E 相对 A -0.61 / +0.19 / -0.76 / -0.68 pp](../exp/005-anchor-scoring/results/streamingbench-excl332-66956c3987.json) |
 
 ## 001 锚点的空间与时间上下文
 
@@ -60,3 +60,4 @@
 
 | 运行 | 登记日（UTC） | 视频数 / 题数 | A / B / C / D / E 准确率（%） | 代码版本与结果 |
 |---|---|---|---|---|
+| 005-streamingbench-excl332-66956c3987 | 2026-12-14 | 499 / 2495 | 68.76 / 68.15 / 68.95 / 68.00 / 68.08 | [66956c3987](../exp/005-anchor-scoring/results/streamingbench-excl332-66956c3987.json) |

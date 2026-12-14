@@ -1,0 +1,299 @@
+{
+  "protocol": {
+    "experiment": "005",
+    "code": "66956c398705c5733ec8eb1754ed90e2ce941689",
+    "dataset": "streamingbench",
+    "dataset_revision": "48872fa707124474ce4c5172ddc58efb8bc88058",
+    "model_revision": "0d50680527681998e456c7b78950205bedd8a068",
+    "precision": "bf16",
+    "decoding": "single option token argmax",
+    "fps": 2,
+    "window": 4,
+    "anchors": 32,
+    "budget": 64,
+    "grid_cells": 196,
+    "quotas": "per frame counts from original KeyDiff ranks 1-32 and 33-64 separately",
+    "max_windows": 64,
+    "window_sampling": "001:42",
+    "methods": [
+      "original",
+      "spatial",
+      "temporal",
+      "joint",
+      "change"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "history": "all previously selected anchors and supplements per policy; reset per video",
+    "anchors_by_method": {
+      "original": "001 within-frame row-major adjacent post-RoPE key L2",
+      "spatial": "mean L2 of same keys over valid 2D cardinal neighbors",
+      "temporal": "1-cosine of pooled pre-projector SigLIP at same cell vs previous sample",
+      "joint": "alpha*rank(spatial)+(1-alpha)*rank(temporal), per-frame midranks",
+      "change": "absolute change of original per-frame percentile since previous sample"
+    },
+    "alpha": 0.5,
+    "tie_stream": "002",
+    "anchor_ties": "stable raster order",
+    "cold_start": "temporal, joint, change use original on the first sampled frame",
+    "supplemental_policy": "002 oldest, update each arm with both selected sets",
+    "partial": "preview from last completed window, discard all state changes",
+    "primary_contrasts": [
+      "spatial-original",
+      "temporal-original",
+      "joint-original",
+      "change-original"
+    ],
+    "coverage_block_frames": 16,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "scope": "excl332",
+    "exclusions": [
+      {
+        "video": "sample_332/video.mp4",
+        "reason": "001 reproducible H.264 InvalidDataError",
+        "question_ids": [
+          "Real-Time Visual Understanding_sample_332_1",
+          "Real-Time Visual Understanding_sample_332_3",
+          "Real-Time Visual Understanding_sample_332_2",
+          "Real-Time Visual Understanding_sample_332_4",
+          "Real-Time Visual Understanding_sample_332_5"
+        ]
+      }
+    ],
+    "annotation_sha256": "12862cca6ff9815ca591feaee9a61d5e50fcffa1973029afbb03a7e990b2af6f"
+  },
+  "run_id": "47bbdd2ef8ebda0927d75977a2e852d56b376843f4cf945cfe8083ca836c3f75",
+  "scores": {
+    "videos": 499,
+    "questions": 2495,
+    "accuracy_pct": {
+      "original": 68.76419505678022,
+      "spatial": 68.1496325985304,
+      "temporal": 68.95123580494321,
+      "joint": 68.00267201068804,
+      "change": 68.08283233132933
+    },
+    "accuracy_by_seed_pct": {
+      "42": {
+        "original": 68.77755511022045,
+        "spatial": 67.93587174348697,
+        "temporal": 68.97795591182364,
+        "joint": 67.97595190380761,
+        "change": 68.01603206412825
+      },
+      "43": {
+        "original": 69.13827655310621,
+        "spatial": 68.37675350701403,
+        "temporal": 68.81763527054109,
+        "joint": 68.49699398797596,
+        "change": 68.01603206412825
+      },
+      "44": {
+        "original": 68.37675350701403,
+        "spatial": 68.13627254509018,
+        "temporal": 69.05811623246493,
+        "joint": 67.53507014028057,
+        "change": 68.21643286573146
+      }
+    },
+    "paired": {
+      "spatial-original": {
+        "delta_pp": -0.6145624582498215,
+        "ci95_pp": [
+          -1.4428857715430474,
+          0.21376085504340417
+        ],
+        "by_seed_pp": {
+          "42": -0.8416833667334771,
+          "43": -0.7615230460921794,
+          "44": -0.2404809619238506
+        },
+        "bonferroni_ci98_75_pp": [
+          -1.6767702070808292,
+          0.38760855043422876
+        ]
+      },
+      "temporal-original": {
+        "delta_pp": 0.18704074816298544,
+        "ci95_pp": [
+          -0.8019372077488259,
+          1.2157648630594202
+        ],
+        "by_seed_pp": {
+          "42": 0.20040080160319462,
+          "43": -0.3206412825651199,
+          "44": 0.6813627254508958
+        },
+        "bonferroni_ci98_75_pp": [
+          -1.108884435537746,
+          1.489729458917839
+        ]
+      },
+      "joint-original": {
+        "delta_pp": -0.7615230460921794,
+        "ci95_pp": [
+          -1.6299265197060748,
+          0.13393453573815176
+        ],
+        "by_seed_pp": {
+          "42": -0.8016032064128353,
+          "43": -0.6412825651302541,
+          "44": -0.8416833667334629
+        },
+        "bonferroni_ci98_75_pp": [
+          -1.843854375417524,
+          0.3473613894455669
+        ]
+      },
+      "change-original": {
+        "delta_pp": -0.6813627254508958,
+        "ci95_pp": [
+          -1.5901803607214937,
+          0.30728122912489686
+        ],
+        "by_seed_pp": {
+          "42": -0.7615230460921936,
+          "43": -1.1222444889779553,
+          "44": -0.16032064128256707
+        },
+        "bonferroni_ci98_75_pp": [
+          -1.91048764195056,
+          0.4676018704074994
+        ]
+      },
+      "joint-spatial": {
+        "delta_pp": -0.14696058784235788,
+        "ci95_pp": [
+          -0.9752839011355977,
+          0.6947227788910908
+        ],
+        "by_seed_pp": {
+          "42": 0.04008016032064177,
+          "43": 0.1202404809619253,
+          "44": -0.6012024048096123
+        }
+      },
+      "joint-temporal": {
+        "delta_pp": -0.9485637942551648,
+        "ci95_pp": [
+          -1.8573814295257354,
+          -0.0931863727454623
+        ],
+        "by_seed_pp": {
+          "42": -1.00200400801603,
+          "43": -0.32064128256513413,
+          "44": -1.5230460921843587
+        }
+      },
+      "temporal-spatial": {
+        "delta_pp": 0.8016032064128069,
+        "ci95_pp": [
+          -0.1740146960587957,
+          1.790247160988656
+        ],
+        "by_seed_pp": {
+          "42": 1.0420841683366717,
+          "43": 0.44088176352705943,
+          "44": 0.9218436873747464
+        }
+      },
+      "change-temporal": {
+        "delta_pp": -0.8684034736138813,
+        "ci95_pp": [
+          -1.8440213760855262,
+          0.026720106880376092
+        ],
+        "by_seed_pp": {
+          "42": -0.9619238476953882,
+          "43": -0.8016032064128353,
+          "44": -0.8416833667334629
+        }
+      }
+    }
+  },
+  "efficiency": {
+    "window_calls_including_partial": 126913,
+    "by_method": {
+      "original": {
+        "extra_score_ms": 0.0,
+        "anchor_ranking_ms": 0.06310998587779178,
+        "oldest_ms": 0.24517161525142836,
+        "selector_ms_per_call": 0.30828160112922015,
+        "state_payload_bytes": 1568
+      },
+      "spatial": {
+        "extra_score_ms": 0.3864848891677671,
+        "anchor_ranking_ms": 0.06161097418327987,
+        "oldest_ms": 0.19564175174306803,
+        "selector_ms_per_call": 0.643737615094115,
+        "state_payload_bytes": 1568
+      },
+      "temporal": {
+        "extra_score_ms": 1.4906449228059975,
+        "anchor_ranking_ms": 0.04644660553914493,
+        "oldest_ms": 0.19081512679611964,
+        "selector_ms_per_call": 1.727906655141262,
+        "state_payload_bytes": 904736
+      },
+      "joint": {
+        "extra_score_ms": 2.147657574728341,
+        "anchor_ranking_ms": 0.04913416568333073,
+        "oldest_ms": 0.1914322871066254,
+        "selector_ms_per_call": 2.388224027518297,
+        "state_payload_bytes": 904736
+      },
+      "change": {
+        "extra_score_ms": 0.134624593876226,
+        "anchor_ranking_ms": 0.046676043125591066,
+        "oldest_ms": 0.190563594209686,
+        "selector_ms_per_call": 0.371864231211503,
+        "state_payload_bytes": 2352
+      }
+    }
+  },
+  "coverage": {
+    "blocks": 31118,
+    "mean_unique_extra_cells": {
+      "original": 127.99743985260406,
+      "spatial": 127.99739700494891,
+      "temporal": 127.99882168948304,
+      "joint": 127.9971720547593,
+      "change": 127.99824324613836
+    },
+    "complete_windows": 125233,
+    "changed_vs_original_pct": {
+      "anchors": {
+        "original": 0.0,
+        "spatial": 65.97427395335096,
+        "temporal": 93.73986888439948,
+        "joint": 81.01967931775171,
+        "change": 86.99833510336732
+      },
+      "extras": {
+        "original": 0.0,
+        "spatial": 86.25703355611806,
+        "temporal": 92.62290091269873,
+        "joint": 90.54989000503062,
+        "change": 90.63360895291177
+      },
+      "all": {
+        "original": 0.0,
+        "spatial": 73.43142382598836,
+        "temporal": 88.85914571904637,
+        "joint": 82.30478804175684,
+        "change": 85.0749078717271
+      }
+    }
+  },
+  "torch": [
+    "2.4.1+cu121"
+  ],
+  "gpus": [
+    "NVIDIA A100-SXM4-80GB"
+  ],
+  "cumulative_worker_seconds": 72072.46789801866
+}
