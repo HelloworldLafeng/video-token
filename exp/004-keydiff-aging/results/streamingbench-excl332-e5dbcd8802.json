@@ -1,0 +1,253 @@
+{
+  "protocol": {
+    "experiment": "004",
+    "code": "e5dbcd8802d21a780676594e0f181c453e0c7d62",
+    "dataset": "streamingbench",
+    "dataset_revision": "48872fa707124474ce4c5172ddc58efb8bc88058",
+    "model_revision": "0d50680527681998e456c7b78950205bedd8a068",
+    "precision": "bf16",
+    "decoding": "single option token argmax",
+    "fps": 2,
+    "window": 4,
+    "anchors": 32,
+    "budget": 64,
+    "grid_cells": 196,
+    "quotas": "counts per frame of KeyDiff ranks 33-64",
+    "max_windows": 64,
+    "window_sampling": "001:42",
+    "methods": [
+      "oldest",
+      "current",
+      "previous",
+      "selected",
+      "dynamic"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "history": "all previously selected anchors and supplements per policy; reset per video",
+    "normalization": "per-frame percentile midrank (zero-based rank / 195)",
+    "ticks_per_frame": 390,
+    "weight": 2,
+    "tie_stream": "002",
+    "cold_start": "all never-selected locations first, ties randomly permuted",
+    "rule": {
+      "oldest": "a",
+      "current": "a + weight*r",
+      "previous": "a + weight*abs(r-prev_frame)",
+      "selected": "a + weight*abs(r-last_selected)",
+      "dynamic": "prior effective age + 1 + weight*abs(r-prev_frame)"
+    },
+    "reset": "anchors and extras reset to zero; no commits on partial window preview",
+    "primary_contrast": "dynamic-oldest",
+    "coverage_block_frames": 16,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42,
+    "scope": "excl332",
+    "exclusions": [
+      {
+        "video": "sample_332/video.mp4",
+        "reason": "001 reproducible H.264 InvalidDataError",
+        "question_ids": [
+          "Real-Time Visual Understanding_sample_332_1",
+          "Real-Time Visual Understanding_sample_332_3",
+          "Real-Time Visual Understanding_sample_332_2",
+          "Real-Time Visual Understanding_sample_332_4",
+          "Real-Time Visual Understanding_sample_332_5"
+        ]
+      }
+    ],
+    "annotation_sha256": "12862cca6ff9815ca591feaee9a61d5e50fcffa1973029afbb03a7e990b2af6f"
+  },
+  "run_id": "ce71ef2a2082d5ba021b820ed567fb801f4d776817ab0c84406f34de0fd619b9",
+  "scores": {
+    "videos": 499,
+    "questions": 2495,
+    "accuracy_pct": {
+      "oldest": 68.76419505678022,
+      "current": 68.43019372077488,
+      "previous": 68.21643286573146,
+      "selected": 68.16299265197061,
+      "dynamic": 68.08283233132933
+    },
+    "accuracy_by_seed_pct": {
+      "42": {
+        "oldest": 68.77755511022045,
+        "current": 68.29659318637275,
+        "previous": 68.21643286573146,
+        "selected": 68.29659318637275,
+        "dynamic": 68.09619238476954
+      },
+      "43": {
+        "oldest": 69.13827655310621,
+        "current": 68.41683366733467,
+        "previous": 68.21643286573146,
+        "selected": 68.0561122244489,
+        "dynamic": 68.09619238476954
+      },
+      "44": {
+        "oldest": 68.37675350701403,
+        "current": 68.57715430861724,
+        "previous": 68.21643286573146,
+        "selected": 68.13627254509018,
+        "dynamic": 68.0561122244489
+      }
+    },
+    "paired": {
+      "dynamic-oldest": {
+        "delta_pp": -0.6813627254508958,
+        "ci95_pp": [
+          -1.3493653974615683,
+          -0.04008016032064177
+        ],
+        "by_seed_pp": {
+          "42": -0.68136272545091,
+          "43": -1.0420841683366717,
+          "44": -0.32064128256513413
+        }
+      },
+      "current-oldest": {
+        "delta_pp": -0.3340013360053433,
+        "ci95_pp": [
+          -0.9352037408149559,
+          0.26720106880427
+        ],
+        "by_seed_pp": {
+          "42": -0.4809619238477012,
+          "43": -0.7214428857715376,
+          "44": 0.20040080160320883
+        }
+      },
+      "previous-current": {
+        "delta_pp": -0.21376085504341802,
+        "ci95_pp": [
+          -0.8684034736139097,
+          0.4676018704074639
+        ],
+        "by_seed_pp": {
+          "42": -0.08016032064128353,
+          "43": -0.20040080160320883,
+          "44": -0.3607214428857759
+        }
+      },
+      "selected-previous": {
+        "delta_pp": -0.05344021376085095,
+        "ci95_pp": [
+          -0.7080828323313287,
+          0.6546426185704494
+        ],
+        "by_seed_pp": {
+          "42": 0.08016032064128353,
+          "43": -0.16032064128256707,
+          "44": -0.08016032064128353
+        }
+      },
+      "dynamic-previous": {
+        "delta_pp": -0.13360053440213449,
+        "ci95_pp": [
+          -0.8149632598530445,
+          0.5748162992652108
+        ],
+        "by_seed_pp": {
+          "42": -0.1202404809619253,
+          "43": -0.1202404809619253,
+          "44": -0.16032064128256707
+        }
+      },
+      "previous-oldest": {
+        "delta_pp": -0.5477621910487613,
+        "ci95_pp": [
+          -1.1623246492985977,
+          0.026720106880446792
+        ],
+        "by_seed_pp": {
+          "42": -0.5611222444889847,
+          "43": -0.9218436873747464,
+          "44": -0.16032064128256707
+        }
+      },
+      "selected-oldest": {
+        "delta_pp": -0.6012024048096123,
+        "ci95_pp": [
+          -1.2424849699398668,
+          0.013360053440223752
+        ],
+        "by_seed_pp": {
+          "42": -0.4809619238477012,
+          "43": -1.0821643286573135,
+          "44": -0.2404809619238506
+        }
+      },
+      "dynamic-selected": {
+        "delta_pp": -0.08016032064128353,
+        "ci95_pp": [
+          -0.8283233132932395,
+          0.6279225116900597
+        ],
+        "by_seed_pp": {
+          "42": -0.20040080160320883,
+          "43": 0.04008016032064177,
+          "44": -0.08016032064128353
+        }
+      }
+    }
+  },
+  "efficiency": {
+    "window_calls_including_partial": 126913,
+    "percentile_ms_per_call": 0.1398551637545905,
+    "by_method": {
+      "oldest": {
+        "selector_cpu_ms_per_call": 0.29446103951311053,
+        "selector_plus_rank_ms_per_call": 0.29446103951311053,
+        "state_payload_bytes": 784
+      },
+      "current": {
+        "selector_cpu_ms_per_call": 0.25209903278231705,
+        "selector_plus_rank_ms_per_call": 0.39195419653690755,
+        "state_payload_bytes": 784
+      },
+      "previous": {
+        "selector_cpu_ms_per_call": 0.2573113620165842,
+        "selector_plus_rank_ms_per_call": 0.3971665257711747,
+        "state_payload_bytes": 1568
+      },
+      "selected": {
+        "selector_cpu_ms_per_call": 0.25359820492088725,
+        "selector_plus_rank_ms_per_call": 0.39345336867547775,
+        "state_payload_bytes": 1568
+      },
+      "dynamic": {
+        "selector_cpu_ms_per_call": 0.2559109338909659,
+        "selector_plus_rank_ms_per_call": 0.3957660976455564,
+        "state_payload_bytes": 1568
+      }
+    }
+  },
+  "coverage": {
+    "blocks": 31118,
+    "mean_unique_extra_cells": {
+      "oldest": 127.99743985260406,
+      "current": 127.98716712727897,
+      "previous": 127.98571030700344,
+      "selected": 127.99058422777813,
+      "dynamic": 127.61685626754075
+    },
+    "complete_windows": 125233,
+    "changed_vs_oldest_pct": {
+      "oldest": 0.0,
+      "current": 64.95970677324135,
+      "previous": 60.064290163135915,
+      "selected": 64.00030343439828,
+      "dynamic": 80.70854260990846
+    }
+  },
+  "torch": [
+    "2.4.1+cu121"
+  ],
+  "gpus": [
+    "NVIDIA A100-SXM4-80GB"
+  ],
+  "cumulative_worker_seconds": 71283.93671923131
+}

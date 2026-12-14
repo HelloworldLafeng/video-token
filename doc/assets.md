@@ -19,3 +19,4 @@
 | streamingbench-excl332-0ffdc842fb | 实际读取 499 个视频，数据 revision `48872fa707124474ce4c5172ddc58efb8bc88058` |
 | 002-streamingbench-excl332-8eaaad5753 | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/002-position-history/results/streamingbench-excl332-8eaaad5753.json) |
 | 003-streamingbench-excl332-809ca7564b | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/003-visual-history/results/streamingbench-excl332-809ca7564b.json) |
+| 004-streamingbench-excl332-e5dbcd8802 | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/004-keydiff-aging/results/streamingbench-excl332-e5dbcd8802.json) |
