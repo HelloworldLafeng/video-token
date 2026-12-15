@@ -993,5 +993,51 @@
   "gpus": [
     "NVIDIA A100-SXM4-80GB"
   ],
-  "cumulative_worker_seconds": 78549.54634858668
+  "cumulative_worker_seconds": 78549.54634858668,
+  "isolated_profile": {
+    "code": "80f16fc60fa3a56624bf9220054f23a562083dce",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "videos": [
+      "sample_1/video.mp4",
+      "sample_2/video.mp4",
+      "sample_3/video.mp4",
+      "sample_4/video.mp4",
+      "sample_5/video.mp4"
+    ],
+    "video_seconds": 1277.0,
+    "seed": 42,
+    "torch": "2.4.1+cu121",
+    "summary": {
+      "key_key": {
+        "seconds": 319.34568875283003,
+        "qa_seconds": 4.717888884246349,
+        "seconds_per_video_minute": 15.00449594766625,
+        "peak_cuda_allocated_bytes": 16749005312
+      },
+      "key_time": {
+        "seconds": 319.37001030892134,
+        "qa_seconds": 4.721492573618889,
+        "seconds_per_video_minute": 15.005638698931309,
+        "peak_cuda_allocated_bytes": 16749908480
+      },
+      "uniform_key": {
+        "seconds": 318.1833780258894,
+        "qa_seconds": 4.774590499699116,
+        "seconds_per_video_minute": 14.949884637081725,
+        "peak_cuda_allocated_bytes": 16749005312
+      },
+      "uniform_time": {
+        "seconds": 284.48466685414314,
+        "qa_seconds": 5.184537328779697,
+        "seconds_per_video_minute": 13.366546602387306,
+        "peak_cuda_allocated_bytes": 16749908480
+      },
+      "time_time": {
+        "seconds": 282.1853081956506,
+        "qa_seconds": 5.207608096301556,
+        "seconds_per_video_minute": 13.258510956725948,
+        "peak_cuda_allocated_bytes": 16749908480
+      }
+    }
+  }
 }
