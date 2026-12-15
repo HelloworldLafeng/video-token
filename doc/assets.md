@@ -27,3 +27,4 @@
 | 005-streamingbench-excl332-66956c3987 | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/005-anchor-scoring/results/streamingbench-excl332-66956c3987.json) |
 | 006-streamingbench-excl332-80f16fc60f | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/006-budget-allocation/results/streamingbench-excl332-80f16fc60f.json) |
 | ovo-rt-bt-full-fps0.5-b776f49176 | ReKV / HERMES / MuKV / Ours / Ours + Recent-3 复用主模型，实读 OVO-Bench 512 个视频、1,468 题 · [b776f49176](../exp/007-ovo-baselines/results/ovo-rt-bt-full-fps0.5-b776f49176.json) |
+| 008-ovo-rt-bt-full-fps0.5-BCD-e50072b56f | 复用 007 模型和 OVO 视频，512 个视频、1,468 题 · [e50072b56f](../exp/008-readout-ablation/results/ovo-rt-bt-full-fps0.5-BCD-e50072b56f.json) |
