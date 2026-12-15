@@ -33,7 +33,7 @@ class Frame:
 
 
 class Fake:
-    def reset(self):
+    def reset(self, video):
         self.seen = []
         self.writes = []
         self.calls = []
@@ -49,11 +49,14 @@ class Fake:
         self.calls.append(len(self.seen))
         return "E"
 
+    def read_stats(self):
+        return {}
+
 
 def simulate(qs):
     fake = Fake()
     frames = [(float(i), Frame(i)) for i in range(40)]
-    out = replay(fake, frames, qs, itertools.count().__next__)
+    out = replay(fake, frames, qs, itertools.count().__next__, "video")
     return fake, out
 
 
@@ -74,7 +77,7 @@ class ProtocolTests(unittest.TestCase):
 
     def test_no_future_frame(self):
         with self.assertRaises(ValueError):
-            replay(Fake(), [(1, Frame(1))], [question(1, .3)], itertools.count().__next__)
+            replay(Fake(), [(1, Frame(1))], [question(1, .3)], itertools.count().__next__, "video")
         self.assertEqual(simulate([question(0, 1)])[0].seen, [0, 1])
 
     def test_macro_not_micro(self):
@@ -86,6 +89,8 @@ class ProtocolTests(unittest.TestCase):
         self.assertIsNone(scores(qs[:3])["RT_BT"])
         rows = {m: [dict(questions=qs)] for m in METHODS}
         self.assertEqual(paired(rows, METHODS, 20)["mukv-rekv"]["RT_BT"], [0, 0])
+        rows["ours_recent3"] = [dict(questions=[dict(q, prediction="A") for q in qs])]
+        self.assertEqual(paired(rows, protocol.OURS, 20)["ours_recent3-ours"]["RT_BT"], [50, 50])
 
     def test_verify_and_refuse_mixed_results(self):
         with tempfile.TemporaryDirectory() as folder, patch.object(protocol, "ASSETS", Path(folder)), \
@@ -97,6 +102,10 @@ class ProtocolTests(unittest.TestCase):
                 row.update(video="video", method=method, run=run.identity, peak_bytes=12, gpu="mock")
                 if method != "rekv":
                     row.update(compression_s=.2)
+                if method in protocol.OURS:
+                    extra = 328 if method == "ours_recent3" else 0
+                    row["questions"][0].update(base_tokens=64, extra_tokens=extra,
+                                               visual_tokens=64+extra, base_positions_sha256="b"*64)
                 save(run.path(method, 0), row)
             with contextlib.redirect_stdout(io.StringIO()):
                 res = report(run, METHODS)
@@ -104,6 +113,12 @@ class ProtocolTests(unittest.TestCase):
                 ratio = res["relative_times"]["compression_ms_per_frame_speedup_vs_hermes"]
                 self.assertIsNone(ratio["rekv"])
                 self.assertEqual(ratio["mukv"], 1.)
+                self.assertEqual(res["methods"]["ours_recent3"]["tokens_per_question"]["extra_tokens"]["mean"], 328)
+                row["questions"][0]["base_positions_sha256"] = "a"*64
+                save(run.path("ours_recent3", 0), row)
+                with self.assertRaisesRegex(ValueError, "different base positions"):
+                    report(run, protocol.OURS)
+                row = run.read("mukv", 0)
                 row["questions"][0]["prefix"] = "a"*64
                 save(run.path("mukv", 0), row)
                 with self.assertRaisesRegex(ValueError, "different frames"):

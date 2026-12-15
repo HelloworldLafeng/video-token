@@ -31,10 +31,10 @@ def decode(path, end_time):
             yield stamp, frame
 
 
-def replay(backend, frames, questions, clock):
+def replay(backend, frames, questions, clock, video):
     """Synchronized model service time, excluding waiting for real-time playback."""
     start = clock()
-    backend.reset()
+    backend.reset(video)
     write_s = clock() - start
     pending, rows = [], []
     trace = hashlib.sha256()
@@ -60,7 +60,7 @@ def replay(backend, frames, questions, clock):
             elapsed = clock() - t
             rows.append(dict(id=q["id"], task=q["task"], time=q["time"], answer=q["answer"],
                              prediction=pred, frames=seen, last_pts=last, prefix=trace.hexdigest(),
-                             flush_s=ready-t, response_s=elapsed))
+                             flush_s=ready-t, response_s=elapsed, **backend.read_stats()))
 
     for stamp, frame in frames:
         require(stamp >= last, "Presentation timestamps out of order")

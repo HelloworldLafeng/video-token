@@ -8,7 +8,7 @@ import numpy as np
 import torch
 import transformers
 
-from protocol import CHUNK, MODEL, PARAMS, letters, prompt, require, sources
+from protocol import CHUNK, MODEL, OURS, PARAMS, letters, prompt, require, sources
 
 
 def now():
@@ -36,15 +36,20 @@ class Backend:
     def release(self):
         self.model.clear_cache()
 
-    def reset(self):
+    def reset(self, video):
         self.model.encode_init_prompt()
         self.kv_s = 0.
         self.compression_s = None
 
+    def read_stats(self):
+        return {}
+
+    def format_prompt(self, text):
+        return self.model.get_prompt(text)
+
     def answer(self, q):
         require(2 <= len(q["options"]) <= len(self.labels), "Unsupported option count")
-        model = self.model
-        question = {"question": q["text"], "prompt": model.get_prompt(prompt(q))}
+        question = {"question": q["text"], "prompt": self.format_prompt(prompt(q))}
         logits = self.first_logits(question)
         allowed = logits[self.labels[:len(letters(q))]].float()
         require(torch.isfinite(allowed).all().item(), f"Non-finite logits: {q['id']}")
@@ -127,8 +132,8 @@ class MuKV(Backend):
         self.pending = None
         super().release()
 
-    def reset(self):
-        super().reset()
+    def reset(self, video):
+        super().reset(video)
         self.pending = None
         self.compression_s = 0.
 
@@ -199,10 +204,10 @@ class Hermes(Backend):
         self.view = None
         super().release()
 
-    def reset(self):
+    def reset(self, video):
         self.model.token_activity_cache = [None] * self.model.num_layers
         self.model._layer_position_ids.clear()
-        super().reset()
+        super().reset(video)
         self.compression_s = 0.
         self.seen = 0
         self.view = None
@@ -264,6 +269,9 @@ class Hermes(Backend):
 def load(method):
     require(torch.__version__.split("+")[0] == "2.4.1" and transformers.__version__ == "4.46.3",
             "Please run scripts/setup-env.sh to restore the pinned runtime")
+    if method in OURS:
+        from ours import Ours
+        return Ours(method)
     sys.path.insert(0, str(sources(method)))
     import logzero
     logzero.loglevel(30)

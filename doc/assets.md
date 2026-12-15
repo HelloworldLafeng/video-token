@@ -13,7 +13,7 @@
 
 ## 007 基线准备
 
-三种方法复用上述 7B 模型和 OVO-Bench 原始视频。运行时在 `assets/upstream/<方法>/<提交号>/` 缓存 ReKV、HERMES、MuKV 的必要源码，按[锁定文件](../exp/007-ovo-baselines/upstream.json)逐个校验 SHA-256。尚无 007 服务器运行登记。
+五种方法复用上述 7B 模型和 OVO-Bench 原始视频。Ours 与 Ours + Recent-3 只需仓库内代码。外部方法在 `assets/upstream/<方法>/<提交号>/` 缓存 ReKV、HERMES、MuKV 的必要源码，按[锁定文件](../exp/007-ovo-baselines/upstream.json)逐个校验 SHA-256。尚无 007 服务器运行登记。
 
 ## 服务器读取记录
 

@@ -14,12 +14,17 @@ from data import ASSETS, MODEL, MODEL_REV, OVO_ANN_REV, OVO_REV, dataset_dir, qu
 sys.path.pop(0)
 
 UPSTREAM = json.loads((HERE / "upstream.json").read_text(encoding="utf8"))
-METHODS = tuple(UPSTREAM)
+OURS = ("ours", "ours_recent3")
+METHODS = (*UPSTREAM, *OURS)
+REPORT_GROUPS = (METHODS, tuple(UPSTREAM), OURS)
 TASKS = {"RT": ("OCR", "ACR", "ATR", "STU", "FPD", "OJR"), "BT": ("EPM", "ASI", "HLD")}
 EXPECTED = dict(OCR=149, ACR=109, ATR=116, STU=178, FPD=101, OJR=184, EPM=297, ASI=148, HLD=186)
 ANNOTATION = "dc4a90daf26764dc8ab8b228ea4af864ba2ea50c2833ead8c9af6573f78ccf97"
 DATA = dataset_dir("ovo-bench")
 CHUNK = 16
+SEED = 42
+OUR_PARAMS = dict(policy="006/time_time", seed=SEED, window=4, anchors=32, budget=64,
+                  cells=196, max_windows=64, window_sampling="001:42")
 PARAMS = {
     "rekv": dict(n_local=15000, topk=64, chunk_size=1),
     "hermes": dict(kv_size=4000, streaming=True),
@@ -30,6 +35,8 @@ PARAMS = {
                  attention_weight_196=0.7, attention_weight_784=0.8, attention_layer_strategy="last",
                  use_unified_layer=False, enable_rerank=True, rerank_alpha=0.3, rerank_beta=0.3,
                  rerank_top_n=5, rerank_reverse=False),
+    "ours": dict(OUR_PARAMS, recent_frames=0),
+    "ours_recent3": dict(OUR_PARAMS, recent_frames=3),
 }
 
 
@@ -117,7 +124,7 @@ class Run:
                            tasks=TASKS, methods=PARAMS, chunk=CHUNK, precision="fp16",
                            upstream={m: s["revision"] for m, s in UPSTREAM.items()},
                            sampling="first arrived frame per tick, real PTS <= question",
-                           answer="option-letter logits, official gt index", seed=42,
+                           answer="option-letter logits, official gt index", seed=SEED,
                            torch="2.4.1", transformers="4.46.3")
         self.config = json.loads(json.dumps(self.config))
         self.identity = digest(json.dumps(self.config, sort_keys=True).encode())
@@ -130,6 +137,13 @@ class Run:
 
     def path(self, method, i):
         return self.root / method / f"video-{i:04d}.json"
+
+    def summary_path(self, methods):
+        if methods == METHODS:
+            return self.target
+        if self.full and methods in REPORT_GROUPS:
+            return self.target.with_name(self.target.stem + "-" + "-".join(methods) + ".json")
+        return self.root / ("-".join(methods) + ".json")
 
     def validate(self, method, i, row):
         video = self.videos[i]
@@ -144,6 +158,17 @@ class Run:
                     and 0 <= a["flush_s"] <= a["response_s"] < math.inf,
                     f"Invalid prediction or prefix: {method} {video} {q['id']}")
             prev = a["frames"]
+            if method in OURS:
+                n = a["frames"]
+                recent = min(n, PARAMS[method]["recent_frames"])
+                windows = math.ceil(n / OUR_PARAMS["window"])
+                base = min(windows, OUR_PARAMS["max_windows"]) * OUR_PARAMS["budget"]
+                added = a["extra_tokens"]
+                require(isinstance(added, int) and a["base_tokens"] == base and a["visual_tokens"] == base + added
+                        and 0 <= added <= recent * OUR_PARAMS["cells"]
+                        and recent * OUR_PARAMS["cells"] <= a["visual_tokens"] <= n * OUR_PARAMS["cells"]
+                        and len(a["base_positions_sha256"]) == 64,
+                        f"Invalid Ours token counts: {video} {q['id']}")
         require(prev == row["frames"] and row["gpu"] and row["peak_bytes"] > 0
                 and 0 < row["kv_s"] <= row["write_s"] <= row["wall_s"] < math.inf,
                 f"Incomplete timings: {video}")

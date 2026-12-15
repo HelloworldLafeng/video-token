@@ -5,7 +5,7 @@ import subprocess
 import sys
 import traceback
 
-from protocol import CHUNK, DATA, METHODS, Run, require, save, sources
+from protocol import CHUNK, DATA, METHODS, REPORT_GROUPS, SEED, UPSTREAM, Run, require, save, sources
 from stream import decode, replay, sample
 
 
@@ -14,7 +14,7 @@ def worker(run, method):
     import torch
     from adapters import load, now
 
-    torch.manual_seed(42)
+    torch.manual_seed(SEED)
     backend = None
     failures = 0
     with torch.inference_mode():
@@ -41,13 +41,13 @@ def worker(run, method):
                         from PIL import Image
                         warm = [Image.new("RGB", (384, 384), (i * 11, 64, 128)) for i in range(CHUNK)]
                         backend.release()
-                        backend.reset()
+                        backend.reset("warmup")
                         backend.write(warm)
                         backend.answer(dict(id="warmup", text="Is it red?", options=["Yes", "No"]))
                         now()
                     backend.release()
                     torch.cuda.reset_peak_memory_stats()
-                    row = replay(backend, sample(decode(file, qs[-1]["time"]), run.fps), qs, now)
+                    row = replay(backend, sample(decode(file, qs[-1]["time"]), run.fps), qs, now, video)
                     row.update(method=method, run=run.identity, video=video,
                                peak_bytes=torch.cuda.max_memory_allocated(), gpu=torch.cuda.get_device_name(),
                                device=os.environ["CUDA_VISIBLE_DEVICES"], torch=str(torch.__version__))
@@ -106,7 +106,7 @@ def main():
     run = Run(args.revision, float(os.getenv("FPS", "0.5")), int(limit) if limit else None)
     print(run.root, flush=True)
     if args.action in ("submit", "register"):
-        require(run.full and methods == METHODS, "Cannot submit a subset")
+        require(run.full and methods in REPORT_GROUPS, "Submit all five, the three baselines or the Ours pair")
     if args.action == "status":
         status(run, methods)
         return
@@ -116,7 +116,8 @@ def main():
         return
     if args.action in ("prepare", "run"):
         for method in methods:
-            sources(method, download=True)
+            if method in UPSTREAM:
+                sources(method, download=True)
         if args.action == "prepare":
             return
         launch(run, methods)

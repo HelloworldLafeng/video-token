@@ -8,7 +8,7 @@
 | 004 | 用 KeyDiff 标量估计位置的刷新需求，检验动态老化能否改善最久未选策略。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [e5dbcd8802](../exp/004-keydiff-aging/README.md) | [动态老化相对最久未选 -0.68 pp](../exp/004-keydiff-aging/results/streamingbench-excl332-e5dbcd8802.json) |
 | 005 | 固定 Oldest 规则及每帧的锚点和补充名额，比较五种锚点评分。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [66956c3987](../exp/005-anchor-scoring/README.md) | [B / C / D / E 相对 A -0.61 / +0.19 / -0.76 / -0.68 pp](../exp/005-anchor-scoring/results/streamingbench-excl332-66956c3987.json) |
 | 006 | 固定 Oldest，比较 KeyDiff、均匀和全局时间差异三种逐帧预算。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [80f16fc60f](../exp/006-budget-allocation/README.md) | [E 相对 D / B / A +0.81 / -0.05 / +0.08 pp](../exp/006-budget-allocation/results/streamingbench-excl332-80f16fc60f.json) |
-| 007 | 统一评测 ReKV、HERMES、MuKV 在问题未知的 OVO 视频流中的准确率和分阶段开销。 | 入口已实现，服务器未运行 | [协议与入口](../exp/007-ovo-baselines/README.md) | 待验证（007） |
+| 007 | 在 OVO 视频流上检验 Ours 额外保留最近三个完整采样帧的收益和开销，与 ReKV、HERMES、MuKV 对照。 | 入口已实现，服务器未运行 | [协议与入口](../exp/007-ovo-baselines/README.md) | 待验证（007） |
 
 ## 001 锚点的空间与时间上下文
 
@@ -79,6 +79,7 @@
 ## 007 OVO-Bench 流式系统基线
 
 - **问题**：在相同视频流、骨干和选项读出下，经典检索、分层压缩和多粒度压缩检索的准确率、写入和回答成本分别是多少？
-- **对照**：首批固定 ReKV、HERMES、MuKV 三个作者实现，保留各自的记忆与检索机制。冻结 LLaVA-OneVision Qwen2 7B OV，在 512 个源视频上按时间顺序评测 837 道实时感知题与 631 道回溯题。此次不改动或评测 006 的方法。
+- **对照**：保留 ReKV、HERMES、MuKV 三个作者实现，新增 006 E 的 Ours 和 Ours + Recent-3。在 512 个源视频上按时间顺序评测 837 道实时感知题和 631 道回溯题。两组 Ours 共用时间差异全局排序、32 个锚点、32 个 Oldest 补充位置与最多 64 窗的历史抽样。新组额外保留最近三个已到达采样帧的完整视觉网格，按帧号和坐标去重，不占用原预算，不改变位置历史。
+- **新增主比较**：Recent-3 减 Ours，报告两类均分、RT、BT 的配对差与按视频重采样的 95% 区间，逐题核对基础位置并统计实际增加的 token 数、问后响应和端到端代价。该比较允许增加上下文长度。
 - **指标**：分别等权平均 RT 六项和 BT 三项，再取两类均分，另报逐题准确率。按同一视频前缀记录压缩阶段、持续编码、问后首个选项、端到端时间和峰值显存。没有独立压缩步骤的系统标为不适用。主结果不依赖额外诊断。
 - **主配置**：0.5 FPS、FP16、单卡单进程，各自保留原生预算。代码版本、三份上游修订和配置随汇总保存。2 FPS 可单独评测，结果分目录存放。
