@@ -13,7 +13,7 @@
 
 ## 007 基线准备
 
-五种方法复用上述 7B 模型和 OVO-Bench 原始视频。Ours 与 Ours + Recent-3 只需仓库内代码。外部方法在 `assets/upstream/<方法>/<提交号>/` 缓存 ReKV、HERMES、MuKV 的必要源码，按[锁定文件](../exp/007-ovo-baselines/upstream.json)逐个校验 SHA-256。尚无 007 服务器运行登记。
+五种方法复用上述 7B 模型和 OVO-Bench 原始视频。Ours 与 Ours + Recent-3 只需仓库内代码。外部方法在 `assets/upstream/<方法>/<提交号>/` 缓存 ReKV、HERMES、MuKV 的必要源码，按[锁定文件](../exp/007-ovo-baselines/upstream.json)逐个校验 SHA-256。已验证范围见下表。
 
 ## 服务器读取记录
 
@@ -26,3 +26,4 @@
 | 004-streamingbench-excl332-e5dbcd8802 | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/004-keydiff-aging/results/streamingbench-excl332-e5dbcd8802.json) |
 | 005-streamingbench-excl332-66956c3987 | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/005-anchor-scoring/results/streamingbench-excl332-66956c3987.json) |
 | 006-streamingbench-excl332-80f16fc60f | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/006-budget-allocation/results/streamingbench-excl332-80f16fc60f.json) |
+| ovo-rt-bt-full-fps0.5-b776f49176 | ReKV / HERMES / MuKV / Ours / Ours + Recent-3 复用主模型，实读 OVO-Bench 512 个视频、1,468 题 · [b776f49176](../exp/007-ovo-baselines/results/ovo-rt-bt-full-fps0.5-b776f49176.json) |
