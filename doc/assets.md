@@ -21,3 +21,4 @@
 | 003-streamingbench-excl332-809ca7564b | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/003-visual-history/results/streamingbench-excl332-809ca7564b.json) |
 | 004-streamingbench-excl332-e5dbcd8802 | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/004-keydiff-aging/results/streamingbench-excl332-e5dbcd8802.json) |
 | 005-streamingbench-excl332-66956c3987 | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/005-anchor-scoring/results/streamingbench-excl332-66956c3987.json) |
+| 006-streamingbench-excl332-80f16fc60f | 复用 001 主模型与 StreamingBench，读取 499 个视频，排除 sample_332，版本见[汇总](../exp/006-budget-allocation/results/streamingbench-excl332-80f16fc60f.json) |

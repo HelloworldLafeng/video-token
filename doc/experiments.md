@@ -7,7 +7,7 @@
 | 003 | 视觉历史如何影响准确率？按历史预筛选能否减少开销并保留收益？ | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [809ca7564b](../exp/003-visual-history/README.md) | [预筛平均 / 同位 / 邻域相对池内随机 +0.45 / +0.36 / +0.37 pp](../exp/003-visual-history/results/streamingbench-excl332-809ca7564b.json) |
 | 004 | 用 KeyDiff 标量估计位置的刷新需求，检验动态老化能否改善最久未选策略。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [e5dbcd8802](../exp/004-keydiff-aging/README.md) | [动态老化相对最久未选 -0.68 pp](../exp/004-keydiff-aging/results/streamingbench-excl332-e5dbcd8802.json) |
 | 005 | 固定 Oldest 规则及每帧的锚点和补充名额，比较五种锚点评分。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [66956c3987](../exp/005-anchor-scoring/README.md) | [B / C / D / E 相对 A -0.61 / +0.19 / -0.76 / -0.68 pp](../exp/005-anchor-scoring/results/streamingbench-excl332-66956c3987.json) |
-| 006 | 固定 Oldest，比较 KeyDiff、均匀和全局时间差异三种逐帧预算。 | 代码已就绪，待服务器运行 | [协议与入口](../exp/006-budget-allocation/README.md) | 待验证 |
+| 006 | 固定 Oldest，比较 KeyDiff、均匀和全局时间差异三种逐帧预算。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [80f16fc60f](../exp/006-budget-allocation/README.md) | [E 相对 D / B / A +0.81 / -0.05 / +0.08 pp](../exp/006-budget-allocation/results/streamingbench-excl332-80f16fc60f.json) |
 
 ## 001 锚点的空间与时间上下文
 
@@ -71,3 +71,4 @@
 
 | 运行 | 登记日（UTC） | 视频数 / 题数 | A / B / C / D / E 准确率（%） | 代码版本与结果 |
 |---|---|---|---|---|
+| 006-streamingbench-excl332-80f16fc60f | 2026-12-15 | 499 / 2495 | 68.76 / 68.90 / 68.00 / 68.03 / 68.84 | [80f16fc60f](../exp/006-budget-allocation/results/streamingbench-excl332-80f16fc60f.json) |
