@@ -9,6 +9,7 @@
 | 005 | 固定 Oldest 规则及每帧的锚点和补充名额，比较五种锚点评分。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [66956c3987](../exp/005-anchor-scoring/README.md) | [B / C / D / E 相对 A -0.61 / +0.19 / -0.76 / -0.68 pp](../exp/005-anchor-scoring/results/streamingbench-excl332-66956c3987.json) |
 | 006 | 固定 Oldest，比较 KeyDiff、均匀和全局时间差异三种逐帧预算。 | StreamingBench 已评测 499/500 个视频，排除 sample_332 | [80f16fc60f](../exp/006-budget-allocation/README.md) | [E 相对 D / B / A +0.81 / -0.05 / +0.08 pp](../exp/006-budget-allocation/results/streamingbench-excl332-80f16fc60f.json) |
 | 007 | 在 OVO 视频流上检验 Ours 额外保留最近三个完整采样帧的收益和开销，与 ReKV、HERMES、MuKV 对照。 | 已评测 512 个视频、1,468 题 | [协议与入口](../exp/007-ovo-baselines/README.md) | 见 007 服务器记录 |
+| 008 | 固定 Recent-3 视觉记忆，检验系统消息与视频结束向量对 HLD 和其他任务的影响。 | 008 入口已实现，服务器未运行 | [协议与入口](../exp/008-readout-ablation/README.md) | 待验证（008） |
 
 ## 001 锚点的空间与时间上下文
 
@@ -84,3 +85,10 @@
 - **指标**：分别等权平均 RT 六项和 BT 三项，再取两类均分，另报逐题准确率。按同一视频前缀记录压缩阶段、持续编码、问后首个选项、端到端时间和峰值显存。没有独立压缩步骤的系统标为不适用。主结果不依赖额外诊断。
 - **主配置**：0.5 FPS、FP16、单卡单进程，各自保留原生预算。代码版本、三份上游修订和配置随汇总保存。2 FPS 可单独评测，结果分目录存放。
 - 2026-12-15 UTC · ovo-rt-bt-full-fps0.5-b776f49176 · RT+BT 两类均分（%）ReKV / HERMES / MuKV / Ours / Ours + Recent-3 为 56.37 / 61.34 / 48.80 / 49.22 / 53.87 · [b776f49176](../exp/007-ovo-baselines/results/ovo-rt-bt-full-fps0.5-b776f49176.json) · Recent-3 相对 Ours +4.65 pp
+
+## 008 Recent-3 读出消融
+
+- **问题**：在同一批视频和问题上，改变系统消息和视觉序列结束向量后，Recent-3 会不会更常在 HLD 题中正确选择“无法回答”？其他八项准确率是否受影响？
+- **基线**：只读复用 007 的 `ours_recent3` 结果（A，无系统消息、有 `image_newline`）。沿用 0.5 FPS、FP16、种子 42 和同一套 512 个视频、1,468 题，保持采样、记忆、题干、选项、打分不变。每个源视频只回放一次，不重跑 007 的任何旧方法。
+- **三个新读出**：B 只加系统消息，C 只去掉视觉结束向量，D 同时做两处改动。系统消息与 007 外部方法一致。主比较为 HLD 上的 B−A、C−A、D−A，另看 D−C、D−B 和交互项。三组共享每题同一次视觉记忆读取。
+- **指标**：主看 HLD 命中数与准确率差，同时报告九项任务、RT、BT、两类均分、逐题准确率及其余八项表现。保存新增读出的逐选项 logits。原明细齐全时校验前缀、视觉位置和 token 数，统计同题翻转与按视频配对的 95% 区间。旧明细缺失时仅用已提交的汇总作点估计，不补跑 A。
