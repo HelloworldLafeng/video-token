@@ -1,82 +1,83 @@
 """Prepare only the requested assets. Publish each extracted video atomically."""
 import argparse
-import fcntl
+import hashlib
 import json
 import os
-import re
 import shutil
 import subprocess
 import tarfile
-import time
-import urllib.request
 import zipfile
-from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+import requests
 from huggingface_hub import hf_hub_download
-from requests.exceptions import ChunkedEncodingError, ReadTimeout
 
 from data import (ASSETS, MODEL, MODEL_REV, OVO_ANN_REV, OVO_REV, ROOT, SB_CSV, SB_REV,
                   check_local_assets, dataset_dir, questions, ready, video_list)
+from transfers import OVO_PARTS, ovo_part, retry, sha256
 
 HUB_ENDPOINT = (os.environ.get("HF_ENDPOINT") or (ROOT / "scripts/hf-endpoint").read_text().strip()).rstrip("/")
+ANNOTATION_SHA256 = "dc4a90daf26764dc8ab8b228ea4af864ba2ea50c2833ead8c9af6573f78ccf97"
 
 
-def copy_video(stream, target):
+def copy_video(stream, target, expected_size):
     target.parent.mkdir(parents=True, exist_ok=True)
     partial = target.with_suffix(".mp4.part")
     with partial.open("wb") as output:
         shutil.copyfileobj(stream, output, length=1024 * 1024)
-    if not partial.stat().st_size:
-        raise IOError(f"Empty member: {target}")
+    if not expected_size or partial.stat().st_size != expected_size:
+        raise IOError(f"Incomplete archive member: {target}")
     os.replace(partial, target)
 
 
-def rate_limit_response(error):
-    # Hub 0.27 can wrap the resolver's 429 inside LocalEntryNotFoundError.
-    while error is not None:
-        response = getattr(error, "response", None)
-        if response is not None and response.status_code == 429:
-            return response
-        error = error.__cause__ or error.__context__
-    return None
-
-
-def cooldown(headers, fallback):
-    value = headers.get("Retry-After", "").strip()
-    if value.isdigit():
-        return max(1, int(value))
-    if value:
-        try:
-            return max(1, int(parsedate_to_datetime(value).timestamp() - time.time()) + 1)
-        except (ValueError, TypeError, OverflowError):
-            pass
-    reset = re.search(r"(?:^|;)\s*t=(\d+)\b", headers.get("RateLimit", ""))
-    return int(reset[1]) + 1 if reset else fallback
-
-
 def download(repo, rev, name, directory, repo_type="dataset"):
-    fallback = 300
-    transfer_delay = 10
-    while True:
+    def fetch():
+        return Path(hf_hub_download(repo, name, repo_type=repo_type, revision=rev,
+                                    local_dir=directory, endpoint=HUB_ENDPOINT, token=False))
+
+    return retry(name, fetch)
+
+
+def ovo_annotation(directory):
+    """Use the verified server copy first, including the existing Git SSH cache."""
+    path = directory / "ovo_bench_new.json"
+    if path.is_file() and sha256(path) == ANNOTATION_SHA256:
+        return
+    cache = ASSETS / "ovo-annotation.git"
+
+    def from_git():
+        return subprocess.check_output(
+            ["git", "-C", str(cache), "show", f"{OVO_ANN_REV}:data/{path.name}"],
+            stderr=subprocess.DEVNULL, timeout=30)
+
+    def from_raw():
+        url = f"https://raw.githubusercontent.com/JoeLeelyf/OVO-Bench/{OVO_ANN_REV}/data/{path.name}"
+        response = requests.get(url, timeout=(15, 30))
+        response.raise_for_status()
+        return response.content
+
+    content = None
+    if (cache / "HEAD").is_file():
         try:
-            return Path(hf_hub_download(repo, name, repo_type=repo_type, revision=rev,
-                                        local_dir=directory, endpoint=HUB_ENDPOINT, token=False))
-        except (ChunkedEncodingError, ReadTimeout) as error:
-            # Re-enter the Hub client with the same destination and revision. Its
-            # on-disk .incomplete length is the authoritative resume offset.
-            seconds = transfer_delay
-            transfer_delay = min(300, transfer_delay * 2)
-            reason = type(error).__name__
-        except Exception as error:
-            response = rate_limit_response(error)
-            if response is None:
-                raise
-            seconds = cooldown(response.headers, fallback)
-            fallback = min(1800, fallback * 2)
-            reason = "HTTP 429"
-        print(f"{reason}: waiting {seconds}s before retrying {name}", flush=True)
-        time.sleep(seconds)
+            content = from_git()
+        except subprocess.CalledProcessError:
+            pass
+    if content is None:
+        try:
+            content = retry(path.name, from_raw, max_retries=2)
+        except requests.RequestException:
+            print("OVO annotation: GitHub Raw unavailable, trying pinned Git SSH revision", flush=True)
+            if not (cache / "HEAD").is_file():
+                subprocess.run(["git", "init", "--bare", "-q", str(cache)], check=True)
+            subprocess.run(["git", "-C", str(cache), "fetch", "--depth=1", "--no-tags",
+                            "git@github.com:JoeLeelyf/OVO-Bench.git", OVO_ANN_REV],
+                           check=True, timeout=180, stdin=subprocess.DEVNULL)
+            content = from_git()
+    if hashlib.sha256(content).hexdigest() != ANNOTATION_SHA256:
+        raise IOError(f"OVO annotation does not match {OVO_ANN_REV}")
+    part = path.with_suffix(".part")
+    part.write_bytes(content)
+    os.replace(part, path)
 
 
 def prepare_model():
@@ -99,13 +100,7 @@ def prepare(dataset, limit):
     if dataset == "streamingbench":
         download("mjuicem/StreamingBench", SB_REV, SB_CSV, directory)
     else:
-        annotation = directory / "ovo_bench_new.json"
-        if not annotation.exists():
-            url = f"https://raw.githubusercontent.com/JoeLeelyf/OVO-Bench/{OVO_ANN_REV}/data/{annotation.name}"
-            part = annotation.with_suffix(".part")
-            urllib.request.urlretrieve(url, part)
-            json.loads(part.read_text())
-            os.replace(part, annotation)
+        ovo_annotation(directory)
 
     wanted = video_list(questions(dataset), dataset, limit)
     videos = directory / "videos"
@@ -127,24 +122,29 @@ def prepare(dataset, limit):
                     key = f"sample_{i}/video.mp4"
                     if not ready(videos / key):
                         with z.open(key) as member:
-                            copy_video(member, videos / key)
+                            copy_video(member, videos / key, z.getinfo(key).file_size)
             archive.unlink()
             print(f"Ready: videos {group*50+1}-{group*50+50}", flush=True)
     else:
-        parts = [download("JoeLeelyf/OVO-Bench", OVO_REV, "src_videos.tar.parta" + c, staging)
-                 for c in "abcde"]
+        print(f"OVO-Bench {OVO_REV}: preparing {len(OVO_PARTS)} volumes", flush=True)
+        parts = [ovo_part(staging, name, HUB_ENDPOINT) for name in OVO_PARTS]
+        print(f"Extracting {len(missing)} missing videos", flush=True)
         # Match the annotation path, retaining dataset subdirectories with duplicate basenames.
         with subprocess.Popen(["cat", *parts], stdout=subprocess.PIPE) as pipe:
             with tarfile.open(fileobj=pipe.stdout, mode="r|*") as tar:
                 for member in tar:
                     if not member.isfile():
                         continue
-                    path = Path(member.name)
-                    match = next((str(Path(*path.parts[i:])) for i in range(len(path.parts))
-                                  if str(Path(*path.parts[i:])) in missing), None)
+                    # Both annotations and tar member names use POSIX separators.
+                    suffixes = member.name.split("/")
+                    match = next((key for i in range(len(suffixes))
+                                  if (key := "/".join(suffixes[i:])) in missing), None)
                     if match is not None:
                         with tar.extractfile(member) as src:
-                            copy_video(src, videos / match)
+                            copy_video(src, videos / match, member.size)
+                        missing.remove(match)
+                        if len(missing) % 25 == 0:
+                            print(f"OVO-Bench: {len(missing)} videos left to extract", flush=True)
             # tar may stop at its end marker before cat finishes the block padding.
             while pipe.stdout.read(1024 * 1024):
                 pass
@@ -160,6 +160,8 @@ def prepare(dataset, limit):
 
 
 if __name__ == "__main__":
+    import fcntl
+
     p = argparse.ArgumentParser()
     p.add_argument("dataset", choices=["streamingbench", "ovo-bench"])
     p.add_argument("--limit-videos", type=int)

@@ -16,7 +16,7 @@ export HF_ENDPOINT="$endpoint" PYTHONNOUSERSITE=1 PYTHONUNBUFFERED=1 PYTHONDONTW
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
 unset PYTHONPATH
 files=("$exp/*.py" "$exp/run.sh" "$exp/upstream.json" "exp/001-anchor-context/data.py"
-       "exp/001-anchor-context/prepare.py" "exp/001-anchor-context/requirements.txt"
+       "exp/001-anchor-context/prepare.py" "exp/001-anchor-context/transfers.py" "exp/001-anchor-context/requirements.txt"
        "exp/001-anchor-context/download.sh" "scripts/setup-env.sh")
 git diff --exit-code HEAD -- "${files[@]}"
 revision=$(git log -1 --format=%H -- "${files[@]}")

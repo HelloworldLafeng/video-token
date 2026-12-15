@@ -32,7 +32,27 @@ bash "$EXP/download.sh" ovo-bench && GPU_IDS=0 bash "$EXP/run.sh" ovo-bench
 - 若公开阿里 Conda 索引无法访问，脚本优先尝试阿里 Miniconda 安装包，其次使用 Anaconda 官方固定安装包，校验 SHA-256 后在同一前缀离线引导 Python。实验依赖始终从阿里 PyPI 安装。固定 torch 2.4.1、torchvision 0.19.1、Transformers 4.46.3，单卡使用 BF16 和 SDPA。
 - 权重、标注、视频、缓存和逐题结果均在 `assets/`。模型与数据源固定到公开修订。模型和托管在 Hugging Face 上的数据默认经 `https://hf-mirror.com` 获取，下载前会打印端点。已有环境拉取代码后可直接重试；如需指定其他端点，可在启动前设置 `HF_ENDPOINT`。OVO 的独立标注来自官方 GitHub 仓库，源视频分卷来自 Hub，只跑 9 类选择题。
 - 下载中断后重跑相同的下载命令。StreamingBench 打印已就绪视频数，仅处理有缺失的分包，逐包解压后清理该包；OVO 需要同时容纳源视频分卷和已解压视频，完整准备后清理分卷。
-- 镜像返回 429 时优先遵守 `Retry-After` 或 `RateLimit`，缺少有效提示时从 5 分钟起退避至 30 分钟。文件传输中遇到 `ChunkedEncodingError` 或 `ReadTimeout` 时从 10 秒起退避至 5 分钟，重试同一文件。保留 `.archives/.cache/huggingface/`，客户端发现半成品时会在日志打印 `resume from` 和本地字节偏移。其余未处理的错误照常报告。
+- 模型和 StreamingBench 沿用 Hub 客户端。解析客户端多层异常，HTTP 408、5xx、网络超时和连接中断默认从 10 秒开始重试，等待时间逐次翻倍，最长 5 分钟。遇到 429 时优先遵守 `Retry-After` 或 `RateLimit`，缺少有效提示时从 5 分钟起退避至 30 分钟。默认持续重试临时故障，可设置 `DOWNLOAD_MAX_RETRIES=12` 限制每次请求失败后的重试次数。权限不足、磁盘写满、证书校验失败等需要处理的错误会退出。
+
+## 单独准备 OVO-Bench
+
+服务器上已有仓库和 video-token 环境时执行。只下载与解压，不启动评测。脚本自动激活环境，默认通过 HF-Mirror 匿名访问公开分卷。
+
+```bash
+cd /workspace/experiment
+git pull --ff-only
+unset LIMIT_VIDEOS
+nohup bash exp/001-anchor-context/download.sh ovo-bench >>download_ovo.log 2>&1 </dev/null &
+echo "PID $!"
+tail -n 20 -f download_ovo.log
+```
+
+1. 优先复用 SHA-256 匹配的标注文件或 `assets/ovo-annotation.git` 中的锁定版本。若两者均缺失，先尝试 GitHub Raw，网络请求连续失败后通过 Git SSH 获取相同提交。
+2. [分卷清单](transfers.py)锁定 [OVO 视频修订](https://huggingface.co/datasets/JoeLeelyf/OVO-Bench/tree/fec29e3385747b5642d995370143ba92d2819bd2)的五个文件大小和 SHA-256。视频文件直接从选定端点的版本 URL 发起 GET，跟随正常下载重定向，省去逐卷 HEAD。下载过程中每分钟显示字节数。重试会重新请求原始 URL。
+3. 进程中断后重复同一下载命令，不要清理 `assets/datasets/ovo-bench/.archives/`。脚本读取原 Hub 缓存中的 `.incomplete` 文件长度，以 `Range` 续传。若服务器返回完整文件，先跳过已保留的前缀。若返回的分段位置异常，停止写入并保留已有字节。文件收齐后逐卷校验，不匹配时单独重下该卷一次。
+4. 全部分卷校验通过后只解压缺失的视频。单个视频先写临时文件，大小与归档记录一致后再替换。完整准备会在全部视频到位后删除分卷。以最后的 `Download complete: ovo-bench` 为完成标志。
+
+本地合成检查用 `python exp/001-anchor-context/test_download.py -v`，仅访问回环 HTTP 服务并使用临时文件。
 
 ## 协议与对照
 

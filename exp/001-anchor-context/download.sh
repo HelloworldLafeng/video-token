@@ -8,6 +8,7 @@ source /opt/conda/etc/profile.d/conda.sh
 conda activate "${VIDEO_TOKEN_CONDA_ROOT:-/workspace/conda}/envs/video-token"
 export HF_ENDPOINT="$hub_endpoint" HF_HOME="${HF_HOME:-$PWD/assets/.hf}"
 export HF_HUB_ENABLE_HF_TRANSFER=0 HF_HUB_VERBOSITY="${HF_HUB_VERBOSITY:-info}"
+export HF_HUB_ETAG_TIMEOUT="${HF_HUB_ETAG_TIMEOUT:-30}" HF_HUB_DOWNLOAD_TIMEOUT="${HF_HUB_DOWNLOAD_TIMEOUT:-90}"
 export PYTHONNOUSERSITE=1 PYTHONUNBUFFERED=1
 unset PYTHONPATH
 limit=()
