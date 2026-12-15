@@ -1,0 +1,40 @@
+{
+  "rekv": {
+    "repo": "Becomebright/ReKV",
+    "revision": "5a17285d5e1a7488228eb0098b5e586d72a73e3a",
+    "sha256": {
+      "model/abstract_rekv.py": "5e9664d0e5fe49406c2b3ffcd1f22a24fa10b29a91be6ef0b053e0466e62b87a",
+      "model/attention/__init__.py": "9f0977d08f1d975fd77e13911b814ba333547c273cc0c96a86210b6bb547f502",
+      "model/attention/dot_production_attention/__init__.py": "4c6a3b66ea0ce484667d175479a3a5f7bfe64636d9b90c7c773e78f146bf5c42",
+      "model/attention/dot_production_attention/base.py": "4752c3ed00050b1578efc94e1a793dc1d9068270dd594dfef1255ee1c0503ca5",
+      "model/attention/dot_production_attention/torch_impl.py": "bee5d5ca5b02114bacb2b724944b4b260c2417e583019edb28022caa24955257",
+      "model/attention/dot_production_attention/triton_impl.py": "0661adae5ecf4658cfcdeb8bad7a175cc5b967f1181fdf66c3101745f551b2c9",
+      "model/attention/kv_cache_manager.py": "f4432f3ad42b522df61839bc2a47133ecbd58ab34488254ef7ba0e74a6274255",
+      "model/attention/rekv_attention.py": "e2571eb9c0af213b889fc8a38334d8895179467129a812b0bf3f256d3b1b8595",
+      "model/attention/rope.py": "5b57c0dbe3d4266c04612eeb4e37c46d5f5f79fb0847a8a9e5eb97db629fe9ef",
+      "model/attention/utils.py": "2f1c6a4c703665991d38559565345721dbccbbedd0d71533dfa73e22581dbcd8",
+      "model/llava_onevision_rekv.py": "c204c1f06aa98738e4d4e5af03e840798d5ec729a6f5bb437cfbe0b2216d644b",
+      "model/patch.py": "f82612502114bdc7e3a381c1291fafc88c83c92882212461ebfceb25166a0067"
+    }
+  },
+  "hermes": {
+    "repo": "haowei-freesky/HERMES",
+    "revision": "8d699b16a6bedb9086c1b39ec4253c6a1d1ce789",
+    "sha256": {
+      "inference/abstract_hermes.py": "cbf62ad9f6dada32db598d7c37c27f995bbb37375e12a282a88cf4426f495dc0",
+      "inference/llavaov_hermes.py": "45fee483fbc37fe65433c84146eba42fc18dae40f6878c7a2f50fd8e55a387f0",
+      "inference/reindex_1d.py": "22ca0dee63cd7a4d00161f1fc0485143a57145862b081555598b904bbc95e0b0"
+    }
+  },
+  "mukv": {
+    "repo": "IMBALDY/MuKV",
+    "revision": "2127b875ea1c2d91e4349324edbd779168a3da9e",
+    "sha256": {
+      "model/__init__.py": "eb41ddd6208ab1f028ba5950e92fbaae30bfb7f29daf64c85ab7d65efa984ccc",
+      "model/abstract_mukv.py": "bca82a8e41c25c20a1f1e323716a67e169d0cde1d36a8d296e63219b1b50a6b6",
+      "model/mukv_dualsignal_compression.py": "0ebed98bbb9068a0505f3e7436a1688940c4445b1e4978ac6bfb9bea76c611c5",
+      "model/mukv_multigrain_kvcache.py": "8997bc95ecbcbf222d24c939c9eedf8ffad37226f97bb1cbef7a029e5a959733",
+      "model/mukv_rerank.py": "0a12ed3f156a5c9c474c98435e8457d3af5996f2e989040d15b485f98598d464"
+    }
+  }
+}
