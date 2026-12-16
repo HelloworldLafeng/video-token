@@ -32,3 +32,4 @@
 | 009-ovo-rt-bt-full-fps0.5-D-8bc6d6c56c | 复用 008 D 模型与 OVO 原视频，512 个视频、1,468 题 · [8bc6d6c56c](../exp/009-d-timing/results/ovo-rt-bt-full-fps0.5-D-8bc6d6c56c.json) · [CSV](../exp/009-d-timing/results/ovo-rt-bt-full-fps0.5-D-8bc6d6c56c.csv) |
 | 010-ovo-rt-bt-full-fps0.5-EFG-b80a4034b8 | 复用主模型和 OVO 视频，512 个视频、1,468 题 · [b80a4034b8](../exp/010-temporal-cues/results/ovo-rt-bt-full-fps0.5-EFG-b80a4034b8.json) |
 | 011-ovo-rt-bt-full-fps0.5-fluxmem-ov-918d756b1b | FluxMem 6fdbf65b6f · 主模型和 OVO 原视频，512 视频、1,468 题 · [918d756b1b](../exp/011-fluxmem/results/ovo-rt-bt-full-fps0.5-fluxmem-ov-918d756b1b.json) · [CSV](../exp/011-fluxmem/results/ovo-rt-bt-full-fps0.5-fluxmem-ov-918d756b1b.csv) |
+| 012-ovo-rt-bt-full-fps0.5-E-858dd063d2 | Recent-3 E · 主模型和 OVO 原视频，512 视频、1,468 题 · [858dd063d2](../exp/012-e-timing/results/ovo-rt-bt-full-fps0.5-E-858dd063d2.json) · [CSV](../exp/012-e-timing/results/ovo-rt-bt-full-fps0.5-E-858dd063d2.csv) |
