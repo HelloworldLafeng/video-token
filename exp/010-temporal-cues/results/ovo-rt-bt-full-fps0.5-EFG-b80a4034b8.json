@@ -1,0 +1,10202 @@
+{
+  "config": {
+    "experiment": "010",
+    "code": "b80a4034b85df42d75eb241cf641715a7bde0aa8",
+    "fps": 0.5,
+    "scope": "full",
+    "videos": [
+      "AutoEvalMetaData/1.mp4",
+      "AutoEvalMetaData/10.mp4",
+      "AutoEvalMetaData/100.mp4",
+      "AutoEvalMetaData/101.mp4",
+      "AutoEvalMetaData/102.mp4",
+      "AutoEvalMetaData/105.mp4",
+      "AutoEvalMetaData/106.mp4",
+      "AutoEvalMetaData/107.mp4",
+      "AutoEvalMetaData/110.mp4",
+      "AutoEvalMetaData/111.mp4",
+      "AutoEvalMetaData/113.mp4",
+      "AutoEvalMetaData/114.mp4",
+      "AutoEvalMetaData/115.mp4",
+      "AutoEvalMetaData/116.mp4",
+      "AutoEvalMetaData/117.mp4",
+      "AutoEvalMetaData/118.mp4",
+      "AutoEvalMetaData/119.mp4",
+      "AutoEvalMetaData/12.mp4",
+      "AutoEvalMetaData/120.mp4",
+      "AutoEvalMetaData/122.mp4",
+      "AutoEvalMetaData/124.mp4",
+      "AutoEvalMetaData/129.mp4",
+      "AutoEvalMetaData/13.mp4",
+      "AutoEvalMetaData/130.mp4",
+      "AutoEvalMetaData/132.mp4",
+      "AutoEvalMetaData/135.mp4",
+      "AutoEvalMetaData/14.mp4",
+      "AutoEvalMetaData/141.mp4",
+      "AutoEvalMetaData/142.mp4",
+      "AutoEvalMetaData/145.mp4",
+      "AutoEvalMetaData/149.mp4",
+      "AutoEvalMetaData/15.mp4",
+      "AutoEvalMetaData/150.mp4",
+      "AutoEvalMetaData/152.mp4",
+      "AutoEvalMetaData/153.mp4",
+      "AutoEvalMetaData/158.mp4",
+      "AutoEvalMetaData/159.mp4",
+      "AutoEvalMetaData/16.mp4",
+      "AutoEvalMetaData/161.mp4",
+      "AutoEvalMetaData/17.mp4",
+      "AutoEvalMetaData/171.mp4",
+      "AutoEvalMetaData/172.mp4",
+      "AutoEvalMetaData/176.mp4",
+      "AutoEvalMetaData/180.mp4",
+      "AutoEvalMetaData/181.mp4",
+      "AutoEvalMetaData/185.mp4",
+      "AutoEvalMetaData/187.mp4",
+      "AutoEvalMetaData/19.mp4",
+      "AutoEvalMetaData/192.mp4",
+      "AutoEvalMetaData/194.mp4",
+      "AutoEvalMetaData/195.mp4",
+      "AutoEvalMetaData/197.mp4",
+      "AutoEvalMetaData/198.mp4",
+      "AutoEvalMetaData/201.mp4",
+      "AutoEvalMetaData/203.mp4",
+      "AutoEvalMetaData/204.mp4",
+      "AutoEvalMetaData/214.mp4",
+      "AutoEvalMetaData/215.mp4",
+      "AutoEvalMetaData/216.mp4",
+      "AutoEvalMetaData/217.mp4",
+      "AutoEvalMetaData/219.mp4",
+      "AutoEvalMetaData/224.mp4",
+      "AutoEvalMetaData/226.mp4",
+      "AutoEvalMetaData/227.mp4",
+      "AutoEvalMetaData/229.mp4",
+      "AutoEvalMetaData/23.mp4",
+      "AutoEvalMetaData/231.mp4",
+      "AutoEvalMetaData/233.mp4",
+      "AutoEvalMetaData/234.mp4",
+      "AutoEvalMetaData/235.mp4",
+      "AutoEvalMetaData/236.mp4",
+      "AutoEvalMetaData/24.mp4",
+      "AutoEvalMetaData/240.mp4",
+      "AutoEvalMetaData/241.mp4",
+      "AutoEvalMetaData/242.mp4",
+      "AutoEvalMetaData/243.mp4",
+      "AutoEvalMetaData/247.mp4",
+      "AutoEvalMetaData/248.mp4",
+      "AutoEvalMetaData/249.mp4",
+      "AutoEvalMetaData/250.mp4",
+      "AutoEvalMetaData/252.mp4",
+      "AutoEvalMetaData/254.mp4",
+      "AutoEvalMetaData/255.mp4",
+      "AutoEvalMetaData/256.mp4",
+      "AutoEvalMetaData/257.mp4",
+      "AutoEvalMetaData/258.mp4",
+      "AutoEvalMetaData/259.mp4",
+      "AutoEvalMetaData/26.mp4",
+      "AutoEvalMetaData/260.mp4",
+      "AutoEvalMetaData/263.mp4",
+      "AutoEvalMetaData/269.mp4",
+      "AutoEvalMetaData/270.mp4",
+      "AutoEvalMetaData/272.mp4",
+      "AutoEvalMetaData/274.mp4",
+      "AutoEvalMetaData/275.mp4",
+      "AutoEvalMetaData/279.mp4",
+      "AutoEvalMetaData/280.mp4",
+      "AutoEvalMetaData/282.mp4",
+      "AutoEvalMetaData/286.mp4",
+      "AutoEvalMetaData/29.mp4",
+      "AutoEvalMetaData/290.mp4",
+      "AutoEvalMetaData/291.mp4",
+      "AutoEvalMetaData/292.mp4",
+      "AutoEvalMetaData/294.mp4",
+      "AutoEvalMetaData/30.mp4",
+      "AutoEvalMetaData/305.mp4",
+      "AutoEvalMetaData/308.mp4",
+      "AutoEvalMetaData/309.mp4",
+      "AutoEvalMetaData/31.mp4",
+      "AutoEvalMetaData/311.mp4",
+      "AutoEvalMetaData/32.mp4",
+      "AutoEvalMetaData/320.mp4",
+      "AutoEvalMetaData/322.mp4",
+      "AutoEvalMetaData/326.mp4",
+      "AutoEvalMetaData/34.mp4",
+      "AutoEvalMetaData/35.mp4",
+      "AutoEvalMetaData/37.mp4",
+      "AutoEvalMetaData/38.mp4",
+      "AutoEvalMetaData/4.mp4",
+      "AutoEvalMetaData/40.mp4",
+      "AutoEvalMetaData/42.mp4",
+      "AutoEvalMetaData/43.mp4",
+      "AutoEvalMetaData/44.mp4",
+      "AutoEvalMetaData/45.mp4",
+      "AutoEvalMetaData/48.mp4",
+      "AutoEvalMetaData/49.mp4",
+      "AutoEvalMetaData/53.mp4",
+      "AutoEvalMetaData/54.mp4",
+      "AutoEvalMetaData/59.mp4",
+      "AutoEvalMetaData/6.mp4",
+      "AutoEvalMetaData/60.mp4",
+      "AutoEvalMetaData/61.mp4",
+      "AutoEvalMetaData/62.mp4",
+      "AutoEvalMetaData/64.mp4",
+      "AutoEvalMetaData/65.mp4",
+      "AutoEvalMetaData/66.mp4",
+      "AutoEvalMetaData/67.mp4",
+      "AutoEvalMetaData/68.mp4",
+      "AutoEvalMetaData/7.mp4",
+      "AutoEvalMetaData/72.mp4",
+      "AutoEvalMetaData/79.mp4",
+      "AutoEvalMetaData/8.mp4",
+      "AutoEvalMetaData/80.mp4",
+      "AutoEvalMetaData/81.mp4",
+      "AutoEvalMetaData/82.mp4",
+      "AutoEvalMetaData/84.mp4",
+      "AutoEvalMetaData/87.mp4",
+      "AutoEvalMetaData/88.mp4",
+      "AutoEvalMetaData/89.mp4",
+      "AutoEvalMetaData/9.mp4",
+      "AutoEvalMetaData/94.mp4",
+      "AutoEvalMetaData/95.mp4",
+      "AutoEvalMetaData/97.mp4",
+      "AutoEvalMetaData/99.mp4",
+      "COIN/1-arcrelDCQ.mp4",
+      "COIN/3AlMZFGwegE.mp4",
+      "COIN/8jRoZSWibM0.mp4",
+      "COIN/C4P8VCekA3Y.mp4",
+      "COIN/Hf2AisK1wHY.mp4",
+      "COIN/OyLTCe_FWrQ.mp4",
+      "COIN/Q-uCII9Rtz0.mp4",
+      "COIN/TGB9fz9acp0.mp4",
+      "COIN/Wd3ihpZqOck.mp4",
+      "COIN/_ymPcF51eHg.mp4",
+      "COIN/fHv947jR_6U.mp4",
+      "COIN/qV3Yd1hJKZU.mp4",
+      "COIN/vZitG-lUUiY.mp4",
+      "COIN/xCJmXGMl54I.mp4",
+      "COIN/xcpffGBVi8Y.mp4",
+      "Ego4D/clips/00d9a297-d967-4d28-8e5a-6b891814ec65.mp4",
+      "Ego4D/clips/07cc6e65-df8c-46fb-b4be-b808d777454f.mp4",
+      "Ego4D/clips/0aca0078-b6ab-41fb-9dc5-a70b8ad137b2.mp4",
+      "Ego4D/clips/0b20e242-a496-4662-a3e7-645bcecdbe55.mp4",
+      "Ego4D/clips/17bb68e6-328e-428d-8f1c-9fbf8b2471f2.mp4",
+      "Ego4D/clips/18dc6a76-ae84-415f-9283-c1e35809b9ec.mp4",
+      "Ego4D/clips/1945d70d-bb9d-4523-aa31-7cfedb76b6c6.mp4",
+      "Ego4D/clips/194b473e-025a-4494-addc-1896341d0164.mp4",
+      "Ego4D/clips/1c597fc1-7bd0-4325-abbc-645e3ec71866.mp4",
+      "Ego4D/clips/1c865785-9ac6-4f16-baa4-97405aacad6a.mp4",
+      "Ego4D/clips/1cac2aa7-4f65-4a50-88b9-e1f6e5c927f8.mp4",
+      "Ego4D/clips/1d019e7e-e300-4fbc-a7b3-4edf317c1798.mp4",
+      "Ego4D/clips/1ff34d9f-1c5a-40d8-98ee-8d3cbf48ebc3.mp4",
+      "Ego4D/clips/20d3b630-8bbe-4ea4-9e42-c8fba057b72d.mp4",
+      "Ego4D/clips/245f3b76-ef46-48d1-b37c-afe73efbf1cf.mp4",
+      "Ego4D/clips/2b19ee03-d94f-4c1f-822d-d4c00a2066cc.mp4",
+      "Ego4D/clips/2c1724ce-f438-4d63-a699-8a7f65e3cbd9.mp4",
+      "Ego4D/clips/2c2bda8d-69a3-4a90-9ad6-f6715bc99f39.mp4",
+      "Ego4D/clips/3231822a-fc8b-4207-b0b8-5cbb1344cb2f.mp4",
+      "Ego4D/clips/3341648c-88b4-433a-87ac-1fcc9619a4dc.mp4",
+      "Ego4D/clips/33c3f556-cf99-45ae-9d01-9051b9b1f19e.mp4",
+      "Ego4D/clips/37440fa1-f1a7-4781-b89b-e0dd385af2eb.mp4",
+      "Ego4D/clips/383dcbdb-917f-4ed7-805b-826c75d548b1.mp4",
+      "Ego4D/clips/38a0d090-c67f-4197-b2a6-65cb56c356c5.mp4",
+      "Ego4D/clips/3ef4d3b5-2a79-42f0-9609-509f886e7f93.mp4",
+      "Ego4D/clips/43db99a3-61ce-4548-ba5a-faf4c91c72f1.mp4",
+      "Ego4D/clips/453bf120-65a3-4616-bbd7-51bafdaac44d.mp4",
+      "Ego4D/clips/4a37144f-63cd-4729-809c-f05ec1839036.mp4",
+      "Ego4D/clips/4a9a6049-61cf-47b1-b384-0a22556e88e0.mp4",
+      "Ego4D/clips/4ab42038-79a6-433c-905d-f1426561b9f8.mp4",
+      "Ego4D/clips/4ba774a8-cd2a-4889-9971-cc91f5c1afd4.mp4",
+      "Ego4D/clips/4c4d7210-b39d-4659-b433-befd181482c2.mp4",
+      "Ego4D/clips/4ecd1707-cce9-46bf-9846-11d031f79556.mp4",
+      "Ego4D/clips/51a81cd9-5534-47a1-8e53-cd7ab530aeb4.mp4",
+      "Ego4D/clips/534d9bf8-bdc5-4236-8dba-dd7b894218d2.mp4",
+      "Ego4D/clips/53c86be4-190d-4410-8750-179a7edc70b3.mp4",
+      "Ego4D/clips/5a93f209-59d4-4950-80d2-c8e43cc2fe7f.mp4",
+      "Ego4D/clips/5e1a8326-b006-423e-8294-0f9559c8eb18.mp4",
+      "Ego4D/clips/60e7e14d-cbed-46d1-924d-6ce451ea7d7c.mp4",
+      "Ego4D/clips/616f5047-e92f-477f-b7a3-7ccb6b43d682.mp4",
+      "Ego4D/clips/642703e6-d639-40f6-8dfb-86e53e30db53.mp4",
+      "Ego4D/clips/6c2849cb-d6bb-432e-b4ae-8b8c4837ad8b.mp4",
+      "Ego4D/clips/6e73e4ca-d147-40ea-8587-035e8f2850c7.mp4",
+      "Ego4D/clips/70cef020-51e7-429e-af75-f87747b3daad.mp4",
+      "Ego4D/clips/71e0d3e7-4706-4eb3-9a7a-85d01f46259f.mp4",
+      "Ego4D/clips/740a9d13-cf77-4e7d-91b5-a3ebf6d270ec.mp4",
+      "Ego4D/clips/742355b3-3123-4671-99e9-8a4612204b9c.mp4",
+      "Ego4D/clips/755ac5c3-b6cd-42da-ac72-c413d0be986a.mp4",
+      "Ego4D/clips/75958c37-1002-4b2d-a455-168b0ebcaf8a.mp4",
+      "Ego4D/clips/780f7a41-3573-4dd6-8658-d1c8c02ef0ba.mp4",
+      "Ego4D/clips/78c1036f-8cb9-48b3-8e57-bb07518b6533.mp4",
+      "Ego4D/clips/7bf24899-4a05-46d4-b47d-36ce045643d8.mp4",
+      "Ego4D/clips/7db32b15-9ea6-4a44-a103-cc04471ce4f7.mp4",
+      "Ego4D/clips/84aae2af-1a45-4e2a-ac52-eb7aeffe212d.mp4",
+      "Ego4D/clips/88aeae01-c4c4-4ffe-aae7-0ff35851ae63.mp4",
+      "Ego4D/clips/88dcb32f-a537-47de-b3bf-f9149352bbb9.mp4",
+      "Ego4D/clips/89193dbc-0ffa-4ee2-9ea8-c434ce177310.mp4",
+      "Ego4D/clips/8a855547-3574-4e67-a7ac-41b072984e3b.mp4",
+      "Ego4D/clips/8acaf6f6-5396-4df6-98e6-13baea8f8af8.mp4",
+      "Ego4D/clips/8c788340-5a9c-420d-8c29-ed7880d5d9ab.mp4",
+      "Ego4D/clips/8d3f5b12-ac2c-4315-80ed-bb827aa91bd4.mp4",
+      "Ego4D/clips/9018ea50-bda8-4bb5-a3c1-da81c24d2018.mp4",
+      "Ego4D/clips/9093c341-5f95-4402-a2dd-6a84aa42bf1f.mp4",
+      "Ego4D/clips/93231c7e-1cf4-4a20-b1f8-9cc9428915b2.mp4",
+      "Ego4D/clips/956488d0-1b28-41b5-a13f-7f1b72e1c2c7.mp4",
+      "Ego4D/clips/99679e4d-1396-4248-97f4-97c9b0ed5336.mp4",
+      "Ego4D/clips/9a13aee2-0dca-49f8-968f-8f53c5a62963.mp4",
+      "Ego4D/clips/a40dce18-488d-4acc-b754-fcd56c204db1.mp4",
+      "Ego4D/clips/a538b7bc-5ec2-496a-8bbe-9d6d38381a39.mp4",
+      "Ego4D/clips/a99baf07-ce1c-4f73-ab20-ed0dfc079510.mp4",
+      "Ego4D/clips/aa2afb03-41d8-42fc-a111-982d9319f1c4.mp4",
+      "Ego4D/clips/ab094ea2-9251-4f10-945b-c2ab00c5282e.mp4",
+      "Ego4D/clips/b01fdd44-357c-4566-b487-d9ff21e56c2e.mp4",
+      "Ego4D/clips/b069f58c-c69a-45e3-b6c9-367113727cd6.mp4",
+      "Ego4D/clips/b1bd830a-a738-4ebe-9e88-c348def0de90.mp4",
+      "Ego4D/clips/b352dc19-c601-4740-9559-6db99ea782e9.mp4",
+      "Ego4D/clips/ba5b8b24-2335-40c0-86c9-bfd76620e1fa.mp4",
+      "Ego4D/clips/bccb07af-db56-4deb-9a5c-4fb2ee8a356f.mp4",
+      "Ego4D/clips/bccc3bde-d9b2-4edb-9b1f-a3f42dd07b3e.mp4",
+      "Ego4D/clips/c0a634a9-3dbe-44f8-9a04-7718d2a2762e.mp4",
+      "Ego4D/clips/c6470548-81a3-4d9c-8bee-87a955948d5c.mp4",
+      "Ego4D/clips/c8f4c698-167f-44f8-b624-3fb69660a7ce.mp4",
+      "Ego4D/clips/c9885f38-fa92-42f0-b998-42b1139b5b5f.mp4",
+      "Ego4D/clips/cc2a687e-e871-4319-85c9-c0161678903d.mp4",
+      "Ego4D/clips/cf1470f1-9a03-4944-95dd-7f8410bb6cc8.mp4",
+      "Ego4D/clips/d3413a15-c30d-4cd7-ac2e-e56af6790754.mp4",
+      "Ego4D/clips/d37ab6fe-4f57-41ef-b6ff-cb193be15303.mp4",
+      "Ego4D/clips/d7b8f461-db42-4365-9f89-83f923528293.mp4",
+      "Ego4D/clips/d87b96a7-09f5-419d-84fc-f916bd68ae1b.mp4",
+      "Ego4D/clips/da074982-6ab1-4d82-a35b-20d08e9bbe0b.mp4",
+      "Ego4D/clips/ec4a3ba3-eb00-4aa8-9b41-36043ece98f7.mp4",
+      "Ego4D/clips/f04e8671-a8f1-4bf8-965b-38f45679ac0a.mp4",
+      "Ego4D/clips/f31e8020-1bdb-4885-90f6-a84ad8a392c9.mp4",
+      "Ego4D/clips/f32cb53d-4a80-499c-bb32-cefef3abe205.mp4",
+      "Ego4D/clips/f748feb9-9a15-4f2b-9b65-186f90107c7c.mp4",
+      "Ego4D/clips/f800514a-5fb0-4620-beb3-69d6c73ddb3f.mp4",
+      "Ego4D/clips/fcd878ee-7f8c-44fb-8939-1aec6c77ba72.mp4",
+      "Ego4D/video/005efbab-c314-48d8-8dd9-bfc1263ec5df.mp4",
+      "Ego4D/video/045fcc4d-ad1b-441c-a28c-45bebb88f9bf.mp4",
+      "Ego4D/video/08a7fe30-3f6c-42f7-8b92-88df11e59175.mp4",
+      "Ego4D/video/09b7cb24-5d39-47ef-bf45-1ae0284abdb6.mp4",
+      "Ego4D/video/0b0f7069-ef6b-4d6e-bb84-6eaa151e739e.mp4",
+      "Ego4D/video/0bc8996b-85d5-4800-b840-f7ef647a21ee.mp4",
+      "Ego4D/video/151dbdab-9705-4641-a8f7-9f432cec8c2e.mp4",
+      "Ego4D/video/15929976-8630-46c5-ae6b-84a4dacd2634.mp4",
+      "Ego4D/video/16ba692f-cb3a-4998-be66-f7e5e74b49f2.mp4",
+      "Ego4D/video/1b2f1101-b3d9-4be5-bc92-393c983be9b4.mp4",
+      "Ego4D/video/22969066-24e1-4711-b808-bb89e0a84c9c.mp4",
+      "Ego4D/video/26bfc767-548a-43de-9631-0598a32411a7.mp4",
+      "Ego4D/video/342f509b-4aa9-47f0-8fb2-1efd1f3bdbfa.mp4",
+      "Ego4D/video/3979214f-15fc-4f89-8226-eca1a9579a5e.mp4",
+      "Ego4D/video/44045866-ed5e-4758-a136-10cc3719f75b.mp4",
+      "Ego4D/video/474d78c1-5350-4271-828c-c68687bc7651.mp4",
+      "Ego4D/video/47b77375-1ac1-4d11-8c6f-9cbef488770f.mp4",
+      "Ego4D/video/4921fa23-9b0a-4bed-b6d0-2255e9615132.mp4",
+      "Ego4D/video/513f88ec-6ae0-4c52-9908-8e2bafffa588.mp4",
+      "Ego4D/video/62a88600-ba3e-4d10-ab9a-79f6306d630c.mp4",
+      "Ego4D/video/6774ba16-a7dc-4104-8d95-6feb6058b3e1.mp4",
+      "Ego4D/video/67dce8e0-ea5f-44dd-a2fe-a8f8ed157625.mp4",
+      "Ego4D/video/68e54307-c0d1-4ed3-9c67-45827293c21e.mp4",
+      "Ego4D/video/697177fa-49e3-439d-9492-6a9810860572.mp4",
+      "Ego4D/video/6a7972a1-4984-4680-b91c-3326dbbe97aa.mp4",
+      "Ego4D/video/740202e6-5d33-45d3-a088-cbd310a14187.mp4",
+      "Ego4D/video/75048701-73b6-4e63-a861-09111bcc246c.mp4",
+      "Ego4D/video/7548cced-9bce-4606-b513-5b019813e1ab.mp4",
+      "Ego4D/video/760a2d62-d580-4422-b32f-2c4fc9a35c7c.mp4",
+      "Ego4D/video/77975a87-6cb3-45fa-ac8b-a503b6b7c9b5.mp4",
+      "Ego4D/video/779d8772-d716-4db2-883e-831d822e721f.mp4",
+      "Ego4D/video/7a0cbfad-7cb3-44bd-9f0a-926faf5b3479.mp4",
+      "Ego4D/video/7eb6abcd-443e-4354-9742-6f5bf5bd9626.mp4",
+      "Ego4D/video/80c835c8-d7ec-4c6d-b1af-58315c333cbf.mp4",
+      "Ego4D/video/8693853d-e39d-4af7-a702-11ba9129db50.mp4",
+      "Ego4D/video/8918b804-75aa-4bc2-b35b-c22f7fd4a9cd.mp4",
+      "Ego4D/video/8989a6e3-bb75-420e-ac76-cb444b08bdd1.mp4",
+      "Ego4D/video/8ccb4f1d-d0ce-48a4-8eca-339084de7366.mp4",
+      "Ego4D/video/94d1b58c-cca3-4509-a217-f30c481ea63b.mp4",
+      "Ego4D/video/982458ba-0e25-4fec-9b11-d0b378b6e922.mp4",
+      "Ego4D/video/9c20c227-5f30-45c3-8c7c-4d556c24eaed.mp4",
+      "Ego4D/video/a27fc25f-d008-4e1c-aa22-a1c3f4286481.mp4",
+      "Ego4D/video/a4385c9b-84f0-4d8f-9227-1efe9f264d50.mp4",
+      "Ego4D/video/aef3563d-4a20-4283-a97b-e51e4836c11d.mp4",
+      "Ego4D/video/b5bd7bfa-271f-4237-ac6e-f42348adc2a4.mp4",
+      "Ego4D/video/b62fc89b-9bd2-4f79-b0cb-b3895a05f454.mp4",
+      "Ego4D/video/bd66979f-2921-420c-98ed-3512e67f79a4.mp4",
+      "Ego4D/video/c41634ed-20ee-4c2e-9776-47d4445f0f1e.mp4",
+      "Ego4D/video/c60dc185-49ca-42c2-8ba1-be359bcfb57b.mp4",
+      "Ego4D/video/c66c30dd-f7c1-492a-9649-84e9147a3fd2.mp4",
+      "Ego4D/video/c85d9006-00b3-450e-be12-cc3a1a0ca070.mp4",
+      "Ego4D/video/c984e958-2f3a-4260-b155-d59a443350bf.mp4",
+      "Ego4D/video/ccf8a14a-e815-4a2d-8ddc-8863b4e158a6.mp4",
+      "Ego4D/video/d2ebfa5c-961b-4759-a243-0ea66d074362.mp4",
+      "Ego4D/video/d62f9c1c-7d01-4350-a0fb-ec553dad8cf2.mp4",
+      "Ego4D/video/e1fa5de2-eb21-41a3-85b3-882a3652df42.mp4",
+      "Ego4D/video/e2508048-e8d3-4e48-8129-a1b6abebba74.mp4",
+      "Ego4D/video/ebc98edd-f56e-431a-acb5-9d40fea9d4c6.mp4",
+      "Ego4D/video/ec2d6927-d5d4-4c8a-9da7-3e40345cf78f.mp4",
+      "Ego4D/video/f43e2a97-b81b-4271-befd-569552d8129c.mp4",
+      "Ego4D/video/f4e2d43a-9fd2-48c0-b1d3-ca32c82ec2c4.mp4",
+      "Ego4D/video/f5613680-1dbc-4945-8a77-949098bc13dd.mp4",
+      "Ego4D/video/f801d038-60b9-4957-bd9d-87263202cbb7.mp4",
+      "Ego4D/video/f84f7484-5109-43bc-a54c-7e66478dfb6f.mp4",
+      "Ego4D/video/f93e485e-9ec3-4856-809d-f050c6439b7b.mp4",
+      "Ego4D/video/faff3741-7e3b-443f-93ba-f8a5199c1c59.mp4",
+      "OpenEQA/000-hm3d-BFRyYbPCCPE.mp4",
+      "OpenEQA/001-hm3d-TPhiubUHKcP.mp4",
+      "OpenEQA/002-hm3d-wcojb4TFT35.mp4",
+      "OpenEQA/003-hm3d-c5eTyR3Rxyh.mp4",
+      "OpenEQA/004-hm3d-66seV3BWPoX.mp4",
+      "OpenEQA/005-hm3d-yZME6UR9dUN.mp4",
+      "OpenEQA/006-hm3d-q3hn1WQ12rz.mp4",
+      "OpenEQA/007-hm3d-bxsVRursffK.mp4",
+      "OpenEQA/008-hm3d-SiKqEZx7Ejt.mp4",
+      "OpenEQA/010-hm3d-5cdEh9F2hJL.mp4",
+      "OpenEQA/011-hm3d-bzCsHPLDztK.mp4",
+      "OpenEQA/012-hm3d-XB4GS9ShBRE.mp4",
+      "OpenEQA/013-hm3d-svBbv1Pavdk.mp4",
+      "OpenEQA/014-hm3d-rsggHU7g7dh.mp4",
+      "OpenEQA/015-hm3d-5jp3fCRSRjc.mp4",
+      "OpenEQA/016-hm3d-nrA1tAA17Yp.mp4",
+      "OpenEQA/017-hm3d-Dd4bFSTQ8gi.mp4",
+      "OpenEQA/018-hm3d-dHwjuKfkRUR.mp4",
+      "OpenEQA/021-hm3d-LT9Jq6dN3Ea.mp4",
+      "OpenEQA/023-hm3d-VBzV5z6i1WS.mp4",
+      "OpenEQA/024-hm3d-c3WKCnkEdha.mp4",
+      "OpenEQA/025-hm3d-ziup5kvtCCR.mp4",
+      "OpenEQA/026-hm3d-tQ5s4ShP627.mp4",
+      "OpenEQA/029-hm3d-mv2HUxq3B53.mp4",
+      "OpenEQA/031-hm3d-Nfvxx8J5NCo.mp4",
+      "OpenEQA/032-hm3d-6s7QHgap2fW.mp4",
+      "OpenEQA/033-hm3d-vd3HHTEpmyA.mp4",
+      "OpenEQA/035-hm3d-BAbdmeyTvMZ.mp4",
+      "OpenEQA/036-hm3d-rJhMRvNn4DS.mp4",
+      "OpenEQA/037-hm3d-FnSn2KSrALj.mp4",
+      "YouTube_Games/8gtpP2Toigg&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk&index=2.mp4",
+      "YouTube_Games/Bu0z7pxeIes&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk&index=3.mp4",
+      "YouTube_Games/KN9AaPgGkPI&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk&index=7.mp4",
+      "YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=1.mp4",
+      "YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=2.mp4",
+      "YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=3.mp4",
+      "YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=4.mp4",
+      "YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=5.mp4",
+      "YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=6.mp4",
+      "YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=7.mp4",
+      "YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=8.mp4",
+      "YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=9.mp4",
+      "YouTube_Games/QRJDDR_z3Lk&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk&index=5.mp4",
+      "YouTube_Games/RiIYSrrwjuU&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk&index=6.mp4",
+      "YouTube_Games/fu2ANlxm7i8&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk.mp4",
+      "YouTube_Games/lhL3SUb078g&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk&index=9.mp4",
+      "YouTube_Games/m-7k8KfT9s8&list=PL3bIgEVl_gDzIfuotDjHjcXzUkB6ZvMXk&index=8.mp4",
+      "cross_task/0mnuAqJCg5c.mp4",
+      "cross_task/3kIs5YyLd_M.mp4",
+      "cross_task/3zv8EjVGTPs.mp4",
+      "cross_task/70jQPy4UQ9M.mp4",
+      "cross_task/88QX6nH21fw.mp4",
+      "cross_task/DLrZYkn8zBU.mp4",
+      "cross_task/EUt-0DS2GGU.mp4",
+      "cross_task/J6ZYt9Jv84s.mp4",
+      "cross_task/LReec2a4XeQ.mp4",
+      "cross_task/O6UjkyccfVM.mp4",
+      "cross_task/U8WsB25zQR0.mp4",
+      "cross_task/VS4zWF9hQpQ.mp4",
+      "cross_task/WtBh0I9Lmmk.mp4",
+      "cross_task/a8JKu4Pqe4E.mp4",
+      "cross_task/bBDF0QpJmjU.mp4",
+      "cross_task/bQBNnsExUlg.mp4",
+      "cross_task/h68TQJz8PqY.mp4",
+      "cross_task/k5_89KhvpK4.mp4",
+      "cross_task/qiHp18HzLsU.mp4",
+      "cross_task/ysHXDXqi4mc.mp4",
+      "hirest/2YZHJOLuA8o_63_216.mp4",
+      "hirest/2nkCdciXDa8_55_423.mp4",
+      "hirest/38H8OKlNA9g_55_178.mp4",
+      "hirest/5JpT5RcuFUk_115_251.mp4",
+      "hirest/6C0mL9n9Nko_11_116.mp4",
+      "hirest/8KWG-HxHcbE_126_412.mp4",
+      "hirest/9pybtCnEqEQ_28_125.mp4",
+      "hirest/FcRrnEpE4x8_165_439.mp4",
+      "hirest/HjEf_JHzqe8_40_157.mp4",
+      "hirest/LFufa6Nfc6Y_68_189.mp4",
+      "hirest/NULTB33w3Bw_56_282.mp4",
+      "hirest/e76KWpbPdfY_107_465.mp4",
+      "hirest/gWR8Nsf_Z_g_61_221.mp4",
+      "hirest/iKRdPAsOPPk_19_256.mp4",
+      "hirest/lpyvvneQImU_81_236.mp4",
+      "hirest/oDRoXgINJAU_108_288.mp4",
+      "hirest/vxDNQjk75dU_56_168.mp4",
+      "hirest/wfiAtfED4K8_41_159.mp4",
+      "hirest/yH3p_oMRyns_144_498.mp4",
+      "hirest/yWpSs787IRI_55_220.mp4",
+      "star/0JB3D.mp4",
+      "star/3B81O.mp4",
+      "star/43FG9.mp4",
+      "star/4P13T.mp4",
+      "star/52MV9.mp4",
+      "star/5OIQ7.mp4",
+      "star/5V5EL.mp4",
+      "star/6PL9Z.mp4",
+      "star/6ZWSU.mp4",
+      "star/9X208.mp4",
+      "star/AWGMW.mp4",
+      "star/BWG9B.mp4",
+      "star/DGMDT.mp4",
+      "star/DHFA6.mp4",
+      "star/DRGKV.mp4",
+      "star/EDXBD.mp4",
+      "star/F3O37.mp4",
+      "star/F5TL0.mp4",
+      "star/H41MY.mp4",
+      "star/ICL1M.mp4",
+      "star/JLGLU.mp4",
+      "star/KLP7V.mp4",
+      "star/KXCSL.mp4",
+      "star/LSVHK.mp4",
+      "star/MNC10.mp4",
+      "star/NLWBW.mp4",
+      "star/NVGDG.mp4",
+      "star/OVFR0.mp4",
+      "star/P2UBC.mp4",
+      "star/P4DL9.mp4",
+      "star/PDRVY.mp4",
+      "star/PV745.mp4",
+      "star/R971Z.mp4",
+      "star/RAQNI.mp4",
+      "star/STAFD.mp4",
+      "star/TAZGF.mp4",
+      "star/VUOQF.mp4",
+      "star/VVTJJ.mp4",
+      "star/WJ1E7.mp4",
+      "star/WRW74.mp4",
+      "star/X4DOF.mp4",
+      "star/X8XQE.mp4",
+      "star/ZCH1J.mp4",
+      "youcook2/-Ju39A-G0Dk.mp4",
+      "youcook2/-dh_uGahzYo.mp4",
+      "youcook2/2heP32bqOV0.mp4",
+      "youcook2/2iWUUcW08ac.mp4",
+      "youcook2/3V4MxH2GuIU.mp4",
+      "youcook2/3meb_5kcPFg.mp4",
+      "youcook2/DBgap0YANhs.mp4",
+      "youcook2/DpuofwnCI8A.mp4",
+      "youcook2/E9O9-6TQUw0.mp4",
+      "youcook2/HBUz55JRRm8.mp4",
+      "youcook2/LQDP3xm8aRk.mp4",
+      "youcook2/NRovp9c9e-4.mp4",
+      "youcook2/NXnQys_ejeg.mp4",
+      "youcook2/OF-Zh5FrxGc.mp4",
+      "youcook2/PQ97HXmsFR0.mp4",
+      "youcook2/PYjrGqPHGhY.mp4",
+      "youcook2/R-EnNr_oH8A.mp4",
+      "youcook2/TMpt-41UTOk.mp4",
+      "youcook2/T_fPNAK5Ecg.mp4",
+      "youcook2/T_o_T3LEYLY.mp4",
+      "youcook2/UmJk0WSl9Uc.mp4",
+      "youcook2/VPFmudvabUg.mp4",
+      "youcook2/We2CzpjPD3k.mp4",
+      "youcook2/XAHNVoKV1Bc.mp4",
+      "youcook2/_mL1gihKDw0.mp4",
+      "youcook2/_xIIpW8iMps.mp4",
+      "youcook2/a5FoLWnEiAI.mp4",
+      "youcook2/bAC0cZIQVOk.mp4",
+      "youcook2/bY4_F8J8HOM.mp4",
+      "youcook2/btikV_DUoCM.mp4",
+      "youcook2/bxgdUWKOwtQ.mp4",
+      "youcook2/cQ8mt5ACO0A.mp4",
+      "youcook2/iq7aiv9MPvA.mp4",
+      "youcook2/jnewhlK2USg.mp4",
+      "youcook2/ljyO7IaGWLY.mp4",
+      "youcook2/luDzsPatsGw.mp4",
+      "youcook2/noS_n5k3oxM.mp4",
+      "youcook2/nuwCjQVlBrg.mp4",
+      "youcook2/nz_LHDf0uqE.mp4",
+      "youcook2/oYLrSflCI2g.mp4",
+      "youcook2/pTjoGIvSfE8.mp4",
+      "youcook2/paiJGvLILKE.mp4",
+      "youcook2/sGzBQrg1adY.mp4",
+      "youcook2/sSO2wO-yaHw.mp4",
+      "youcook2/so-RuJQY1d0.mp4",
+      "youcook2/vVZsj1t9R70.mp4",
+      "youcook2/vp_dOhmfGcs.mp4",
+      "youcook2/xPiv3hP5888.mp4",
+      "youcook2/ysRLGUndzgg.mp4",
+      "youcook2/ysUibvVCpP8.mp4"
+    ],
+    "model": "llava-onevision-qwen2-7b-ov-hf",
+    "model_revision": "0d50680527681998e456c7b78950205bedd8a068",
+    "dataset_revision": "fec29e3385747b5642d995370143ba92d2819bd2",
+    "annotation_revision": "c34093f9a072d93f9e1c6b923446dfba71f4528e",
+    "annotation_sha256": "dc4a90daf26764dc8ab8b228ea4af864ba2ea50c2833ead8c9af6573f78ccf97",
+    "tasks": {
+      "RT": [
+        "OCR",
+        "ACR",
+        "ATR",
+        "STU",
+        "FPD",
+        "OJR"
+      ],
+      "BT": [
+        "EPM",
+        "ASI",
+        "HLD"
+      ]
+    },
+    "methods": {
+      "ours_recent3": {
+        "policy": "006/time_time",
+        "seed": 42,
+        "window": 4,
+        "anchors": 32,
+        "budget": 64,
+        "cells": 196,
+        "max_windows": 64,
+        "window_sampling": "001:42",
+        "recent_frames": 3
+      }
+    },
+    "chunk": 16,
+    "precision": "fp16",
+    "upstream": {},
+    "sampling": "first arrived frame per tick, real PTS <= question",
+    "answer": "option-letter logits, official gt index",
+    "seed": 42,
+    "torch": "2.4.1",
+    "transformers": "4.46.3",
+    "baseline_code": "8bc6d6c56cfff6bc1489774eff07d8204927a24c",
+    "baseline_file": "ovo-rt-bt-full-fps0.5-D-8bc6d6c56c.json",
+    "readouts": {
+      "E": "D + one text LF between nonempty frames",
+      "F": "D + floor(first PTS)s: before each sparse 4-frame window and each dense recent frame",
+      "G": "D + descending luminance gradient for equal Oldest timestamps; random secondary tie"
+    },
+    "video_passes": 1,
+    "common": {
+      "system": "You are a helpful assistant.",
+      "image_newline": false
+    },
+    "lf_id": 198,
+    "gradient": "PIL L, bilinear 224, L1",
+    "read_order": "rotate by video index and question index",
+    "bootstrap": 2000
+  },
+  "videos": 512,
+  "baseline_source": "009",
+  "arms": {
+    "D": {
+      "scores": {
+        "questions": 1468,
+        "tasks_pct": {
+          "ACR": 63.30275229357798,
+          "ASI": 52.7027027027027,
+          "ATR": 70.6896551724138,
+          "EPM": 58.92255892255892,
+          "FPD": 68.31683168316832,
+          "HLD": 38.17204301075269,
+          "OCR": 70.46979865771812,
+          "OJR": 69.56521739130434,
+          "STU": 48.31460674157304
+        },
+        "RT": 65.1098103232926,
+        "BT": 49.93243487867144,
+        "RT_BT": 57.521122600982025,
+        "micro_pct": 58.787465940054496
+      },
+      "hld_correct": 71,
+      "hld_count": 186,
+      "other_correct": 792,
+      "other_count": 1282,
+      "hld_predicted_letters": {
+        "D": 35,
+        "C": 51,
+        "A": 44,
+        "B": 56
+      },
+      "hld_margin_mean": -0.5352822580645161,
+      "hld_margin_median": -0.4453125
+    },
+    "E": {
+      "scores": {
+        "questions": 1468,
+        "tasks_pct": {
+          "ACR": 65.13761467889908,
+          "ASI": 53.37837837837838,
+          "ATR": 74.13793103448276,
+          "EPM": 63.2996632996633,
+          "FPD": 69.3069306930693,
+          "HLD": 34.40860215053763,
+          "OCR": 70.46979865771812,
+          "OJR": 69.56521739130434,
+          "STU": 50.561797752808985
+        },
+        "RT": 66.52988170138043,
+        "BT": 50.36221460952644,
+        "RT_BT": 58.44604815545344,
+        "micro_pct": 60.013623978201636
+      },
+      "hld_correct": 64,
+      "hld_count": 186,
+      "other_correct": 817,
+      "other_count": 1282,
+      "hld_predicted_letters": {
+        "A": 47,
+        "D": 31,
+        "C": 51,
+        "B": 57
+      },
+      "hld_margin_mean": -0.7680611559139785,
+      "hld_margin_median": -0.7421875,
+      "added_mean": 96.31948228882834,
+      "added_max": 252,
+      "inputs_mean": 2297.1634877384195,
+      "read_ms_mean": 207.3043036282225,
+      "read_ms_p95": 459.1035857796669
+    },
+    "F": {
+      "scores": {
+        "questions": 1468,
+        "tasks_pct": {
+          "ACR": 66.97247706422019,
+          "ASI": 54.729729729729726,
+          "ATR": 72.41379310344827,
+          "EPM": 59.93265993265993,
+          "FPD": 69.3069306930693,
+          "HLD": 37.096774193548384,
+          "OCR": 69.12751677852349,
+          "OJR": 66.84782608695652,
+          "STU": 50.0
+        },
+        "RT": 65.7780906210363,
+        "BT": 50.58638795197934,
+        "RT_BT": 58.18223928650782,
+        "micro_pct": 59.264305177111716
+      },
+      "hld_correct": 69,
+      "hld_count": 186,
+      "other_correct": 801,
+      "other_count": 1282,
+      "hld_predicted_letters": {
+        "A": 43,
+        "D": 32,
+        "C": 54,
+        "B": 57
+      },
+      "hld_margin_mean": -0.6529737903225806,
+      "hld_margin_median": -0.7109375,
+      "added_mean": 130.10286103542234,
+      "added_max": 361,
+      "inputs_mean": 2330.9468664850137,
+      "read_ms_mean": 209.9807177104401,
+      "read_ms_p95": 448.5040299594396
+    },
+    "G": {
+      "scores": {
+        "questions": 1468,
+        "tasks_pct": {
+          "ACR": 65.13761467889908,
+          "ASI": 53.37837837837838,
+          "ATR": 75.86206896551724,
+          "EPM": 58.58585858585859,
+          "FPD": 64.35643564356435,
+          "HLD": 36.55913978494624,
+          "OCR": 72.48322147651007,
+          "OJR": 67.93478260869566,
+          "STU": 48.87640449438202
+        },
+        "RT": 65.77508797792807,
+        "BT": 49.507792249727736,
+        "RT_BT": 57.6414401138279,
+        "micro_pct": 58.92370572207084
+      },
+      "hld_correct": 68,
+      "hld_count": 186,
+      "other_correct": 797,
+      "other_count": 1282,
+      "hld_predicted_letters": {
+        "D": 34,
+        "C": 47,
+        "A": 46,
+        "B": 59
+      },
+      "hld_margin_mean": -0.5530073924731183,
+      "hld_margin_median": -0.59375,
+      "added_mean": 0.0,
+      "added_max": 0,
+      "inputs_mean": 2200.8440054495914,
+      "read_ms_mean": 197.35264214268335,
+      "read_ms_p95": 418.3020286262034
+    }
+  },
+  "comparisons": {
+    "E-D": {
+      "delta_pp": {
+        "ACR": 1.8348623853211024,
+        "ASI": 0.6756756756756772,
+        "ATR": 3.448275862068968,
+        "EPM": 4.377104377104381,
+        "FPD": 0.9900990099009874,
+        "HLD": -3.7634408602150557,
+        "OCR": 0.0,
+        "OJR": 0.0,
+        "STU": 2.247191011235948,
+        "RT": 1.420071378087826,
+        "BT": 0.4297797308550031,
+        "RT_BT": 0.9249255544714146,
+        "micro_pct": 1.2261580381471404
+      },
+      "paired": true,
+      "flips": {
+        "all": {
+          "gained": 52,
+          "lost": 34,
+          "both_correct": 829,
+          "both_wrong": 553
+        },
+        "other_than_HLD": {
+          "gained": 50,
+          "lost": 25,
+          "both_correct": 767,
+          "both_wrong": 440
+        },
+        "OCR": {
+          "gained": 2,
+          "lost": 2,
+          "both_correct": 103,
+          "both_wrong": 42
+        },
+        "ACR": {
+          "gained": 4,
+          "lost": 2,
+          "both_correct": 67,
+          "both_wrong": 36
+        },
+        "ATR": {
+          "gained": 5,
+          "lost": 1,
+          "both_correct": 81,
+          "both_wrong": 29
+        },
+        "STU": {
+          "gained": 9,
+          "lost": 5,
+          "both_correct": 81,
+          "both_wrong": 83
+        },
+        "FPD": {
+          "gained": 2,
+          "lost": 1,
+          "both_correct": 68,
+          "both_wrong": 30
+        },
+        "OJR": {
+          "gained": 6,
+          "lost": 6,
+          "both_correct": 122,
+          "both_wrong": 50
+        },
+        "EPM": {
+          "gained": 20,
+          "lost": 7,
+          "both_correct": 168,
+          "both_wrong": 102
+        },
+        "ASI": {
+          "gained": 2,
+          "lost": 1,
+          "both_correct": 77,
+          "both_wrong": 68
+        },
+        "HLD": {
+          "gained": 2,
+          "lost": 9,
+          "both_correct": 62,
+          "both_wrong": 113
+        }
+      },
+      "ci95_pp": {
+        "RT": [
+          -0.2016352090980277,
+          2.9657630209016106
+        ],
+        "OCR": [
+          -2.919708029197082,
+          3.5467325227963413
+        ],
+        "ACR": [
+          -2.5994318181818197,
+          6.452359617682196
+        ],
+        "ATR": [
+          -0.01724137931034386,
+          7.407407407407405
+        ],
+        "STU": [
+          -2.1582733812949613,
+          7.0436165379373
+        ],
+        "FPD": [
+          -2.1978021978021904,
+          4.211195361284569
+        ],
+        "OJR": [
+          -3.5502958579881607,
+          3.6084026828965348
+        ],
+        "BT": [
+          -1.2569771916644437,
+          2.0740916146292014
+        ],
+        "EPM": [
+          1.630324319547536,
+          7.4203116457080345
+        ],
+        "ASI": [
+          -1.4388489208633075,
+          3.030303030303031
+        ],
+        "HLD": [
+          -7.106711787930061,
+          -0.5375625323443176
+        ],
+        "RT_BT": [
+          -0.25553810957099665,
+          2.0843639818977766
+        ]
+      },
+      "rt_bt_bonferroni_ci_pp": [
+        -0.44788342378876966,
+        2.2925534370993104
+      ]
+    },
+    "F-D": {
+      "delta_pp": {
+        "ACR": 3.6697247706422047,
+        "ASI": 2.0270270270270245,
+        "ATR": 1.7241379310344769,
+        "EPM": 1.0101010101010104,
+        "FPD": 0.9900990099009874,
+        "HLD": -1.0752688172043037,
+        "OCR": -1.3422818791946298,
+        "OJR": -2.717391304347828,
+        "STU": 1.6853932584269629,
+        "RT": 0.6682802977436921,
+        "BT": 0.6539530733079033,
+        "RT_BT": 0.6611166855257977,
+        "micro_pct": 0.4768392370572201
+      },
+      "paired": true,
+      "flips": {
+        "all": {
+          "gained": 33,
+          "lost": 26,
+          "both_correct": 837,
+          "both_wrong": 572
+        },
+        "other_than_HLD": {
+          "gained": 30,
+          "lost": 21,
+          "both_correct": 771,
+          "both_wrong": 460
+        },
+        "OCR": {
+          "gained": 1,
+          "lost": 3,
+          "both_correct": 102,
+          "both_wrong": 43
+        },
+        "ACR": {
+          "gained": 4,
+          "lost": 0,
+          "both_correct": 69,
+          "both_wrong": 36
+        },
+        "ATR": {
+          "gained": 4,
+          "lost": 2,
+          "both_correct": 80,
+          "both_wrong": 30
+        },
+        "STU": {
+          "gained": 4,
+          "lost": 1,
+          "both_correct": 85,
+          "both_wrong": 88
+        },
+        "FPD": {
+          "gained": 2,
+          "lost": 1,
+          "both_correct": 68,
+          "both_wrong": 30
+        },
+        "OJR": {
+          "gained": 2,
+          "lost": 7,
+          "both_correct": 121,
+          "both_wrong": 54
+        },
+        "EPM": {
+          "gained": 9,
+          "lost": 6,
+          "both_correct": 169,
+          "both_wrong": 113
+        },
+        "ASI": {
+          "gained": 4,
+          "lost": 1,
+          "both_correct": 77,
+          "both_wrong": 66
+        },
+        "HLD": {
+          "gained": 3,
+          "lost": 5,
+          "both_correct": 66,
+          "both_wrong": 112
+        }
+      },
+      "ci95_pp": {
+        "RT": [
+          -0.526080428437951,
+          1.9158316808660358
+        ],
+        "OCR": [
+          -4.03260768226738,
+          1.1631326949384302
+        ],
+        "ACR": [
+          0.8262769272456272,
+          7.619249394673117
+        ],
+        "ATR": [
+          -1.6260162601626007,
+          5.26315789473685
+        ],
+        "STU": [
+          -0.649456752397931,
+          4.166666666666664
+        ],
+        "FPD": [
+          -2.197802197802204,
+          4.465038121990366
+        ],
+        "OJR": [
+          -5.445769576957702,
+          0.0
+        ],
+        "BT": [
+          -0.8615827340261223,
+          2.2795448038481676
+        ],
+        "EPM": [
+          -1.5673981191222595,
+          3.6442982456140296
+        ],
+        "ASI": [
+          -0.6993006993007,
+          5.07304070894489
+        ],
+        "HLD": [
+          -4.11815415821501,
+          2.0100502512562812
+        ],
+        "RT_BT": [
+          -0.3059022292244101,
+          1.6795783882096578
+        ]
+      },
+      "rt_bt_bonferroni_ci_pp": [
+        -0.5935082401683445,
+        1.9681014509190613
+      ]
+    },
+    "G-D": {
+      "delta_pp": {
+        "ACR": 1.8348623853211024,
+        "ASI": 0.6756756756756772,
+        "ATR": 5.172413793103445,
+        "EPM": -0.33670033670033206,
+        "FPD": -3.960396039603964,
+        "HLD": -1.6129032258064484,
+        "OCR": 2.013422818791952,
+        "OJR": -1.6304347826086882,
+        "STU": 0.5617977528089853,
+        "RT": 0.6652776546354602,
+        "BT": -0.4246426289437011,
+        "RT_BT": 0.12031751284587244,
+        "micro_pct": 0.13623978201634657
+      },
+      "paired": true,
+      "flips": {
+        "all": {
+          "gained": 35,
+          "lost": 33,
+          "both_correct": 830,
+          "both_wrong": 570
+        },
+        "other_than_HLD": {
+          "gained": 30,
+          "lost": 25,
+          "both_correct": 767,
+          "both_wrong": 460
+        },
+        "OCR": {
+          "gained": 6,
+          "lost": 3,
+          "both_correct": 102,
+          "both_wrong": 38
+        },
+        "ACR": {
+          "gained": 2,
+          "lost": 0,
+          "both_correct": 69,
+          "both_wrong": 38
+        },
+        "ATR": {
+          "gained": 6,
+          "lost": 0,
+          "both_correct": 82,
+          "both_wrong": 28
+        },
+        "STU": {
+          "gained": 1,
+          "lost": 0,
+          "both_correct": 86,
+          "both_wrong": 91
+        },
+        "FPD": {
+          "gained": 1,
+          "lost": 5,
+          "both_correct": 64,
+          "both_wrong": 31
+        },
+        "OJR": {
+          "gained": 4,
+          "lost": 7,
+          "both_correct": 121,
+          "both_wrong": 52
+        },
+        "EPM": {
+          "gained": 7,
+          "lost": 8,
+          "both_correct": 167,
+          "both_wrong": 115
+        },
+        "ASI": {
+          "gained": 3,
+          "lost": 2,
+          "both_correct": 76,
+          "both_wrong": 67
+        },
+        "HLD": {
+          "gained": 5,
+          "lost": 8,
+          "both_correct": 63,
+          "both_wrong": 110
+        }
+      },
+      "ci95_pp": {
+        "RT": [
+          -0.825984499128781,
+          2.2001115884168385
+        ],
+        "OCR": [
+          -2.0982714468630053,
+          6.034482758620683
+        ],
+        "ACR": [
+          0.0,
+          4.902868554829338
+        ],
+        "ATR": [
+          1.0101010101010104,
+          9.629629629629619
+        ],
+        "STU": [
+          0.0,
+          1.8988848704038563
+        ],
+        "FPD": [
+          -8.42105263157896,
+          0.8547008547008517
+        ],
+        "OJR": [
+          -5.128205128205124,
+          1.4566676185037208
+        ],
+        "BT": [
+          -2.185266415187079,
+          1.3202570734461052
+        ],
+        "EPM": [
+          -3.071803622998166,
+          2.4484203739522834
+        ],
+        "ASI": [
+          -2.0979020979021,
+          3.636695421366956
+        ],
+        "HLD": [
+          -5.555555555555554,
+          2.1742100261344692
+        ],
+        "RT_BT": [
+          -1.003787499237822,
+          1.2708526489033087
+        ]
+      },
+      "rt_bt_bonferroni_ci_pp": [
+        -1.2468858542124535,
+        1.5002390749149717
+      ]
+    }
+  },
+  "bootstrap_replicates": 2000,
+  "shared_run": {
+    "frames": 71688,
+    "forwards": 4404,
+    "worker_s": 10458.317244537175,
+    "workers": {
+      "gpu-6-2": 79,
+      "gpu-0-1": 72,
+      "gpu-5-1": 71,
+      "gpu-7-1": 66,
+      "gpu-6-1": 74,
+      "gpu-7-2": 74,
+      "gpu-5-2": 76
+    },
+    "peak_bytes": 17096611328,
+    "peak_reserved_bytes": 23267901440
+  },
+  "gradient": {
+    "complete_windows": 17738,
+    "changes": 384567,
+    "extra_replacement_fraction": 0.6775126141616867,
+    "questions_with_changes": 1446,
+    "mean_changed_positions": 559.1205722070845,
+    "image_ms_per_frame": 3.5377056293722484,
+    "selection_ms_per_frame": 0.4349085141167472
+  },
+  "launches": [
+    {
+      "snapshots": [
+        {
+          "0": {
+            "index": "0",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 34415,
+            "used": 46635,
+            "load": 0
+          },
+          "1": {
+            "index": "1",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 21439,
+            "used": 59611,
+            "load": 0
+          },
+          "2": {
+            "index": "2",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 21443,
+            "used": 59607,
+            "load": 0
+          },
+          "3": {
+            "index": "3",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 21443,
+            "used": 59607,
+            "load": 0
+          },
+          "4": {
+            "index": "4",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 21443,
+            "used": 59607,
+            "load": 0
+          },
+          "5": {
+            "index": "5",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 81046,
+            "used": 4,
+            "load": 0
+          },
+          "6": {
+            "index": "6",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 81046,
+            "used": 4,
+            "load": 0
+          },
+          "7": {
+            "index": "7",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 81046,
+            "used": 4,
+            "load": 0
+          }
+        },
+        {
+          "0": {
+            "index": "0",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 34415,
+            "used": 46635,
+            "load": 0
+          },
+          "1": {
+            "index": "1",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 21439,
+            "used": 59611,
+            "load": 0
+          },
+          "2": {
+            "index": "2",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 21443,
+            "used": 59607,
+            "load": 0
+          },
+          "3": {
+            "index": "3",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 21443,
+            "used": 59607,
+            "load": 0
+          },
+          "4": {
+            "index": "4",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 21443,
+            "used": 59607,
+            "load": 0
+          },
+          "5": {
+            "index": "5",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 81046,
+            "used": 4,
+            "load": 0
+          },
+          "6": {
+            "index": "6",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 81046,
+            "used": 4,
+            "load": 0
+          },
+          "7": {
+            "index": "7",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 81046,
+            "used": 4,
+            "load": 0
+          }
+        }
+      ],
+      "workers": [
+        {
+          "name": "1797406842665524482-0-gpu-5-1",
+          "code": 0,
+          "completed": 71,
+          "reason": "finished",
+          "admission": {
+            "index": "5",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 81046,
+            "used": 4,
+            "load": 0
+          }
+        },
+        {
+          "name": "1797406842665524482-0-gpu-6-1",
+          "code": 0,
+          "completed": 74,
+          "reason": "finished",
+          "admission": {
+            "index": "6",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 63819,
+            "used": 17231,
+            "load": 0
+          }
+        },
+        {
+          "name": "1797406842665524482-0-gpu-7-1",
+          "code": 0,
+          "completed": 66,
+          "reason": "finished",
+          "admission": {
+            "index": "7",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 81046,
+            "used": 4,
+            "load": 0
+          }
+        },
+        {
+          "name": "1797406842665524482-0-gpu-0-1",
+          "code": 0,
+          "completed": 72,
+          "reason": "finished",
+          "admission": {
+            "index": "0",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 34415,
+            "used": 46635,
+            "load": 0
+          }
+        },
+        {
+          "name": "1797406842665524482-0-gpu-5-2",
+          "code": 0,
+          "completed": 76,
+          "reason": "finished",
+          "admission": {
+            "index": "5",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 65075,
+            "used": 15975,
+            "load": 0
+          }
+        },
+        {
+          "name": "1797406842665524482-0-gpu-6-2",
+          "code": 0,
+          "completed": 79,
+          "reason": "finished",
+          "admission": {
+            "index": "6",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 81046,
+            "used": 4,
+            "load": 0
+          }
+        },
+        {
+          "name": "1797406842665524482-0-gpu-7-2",
+          "code": 0,
+          "completed": 74,
+          "reason": "finished",
+          "admission": {
+            "index": "7",
+            "name": "NVIDIA A100-SXM4-80GB",
+            "free": 63819,
+            "used": 17231,
+            "load": 0
+          }
+        }
+      ],
+      "pending": 512,
+      "remaining": 0,
+      "elapsed_from_start_s": 1520.1032213419676
+    }
+  ],
+  "predictions_by_id": {
+    "761": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "760": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "762": {
+      "D": "C",
+      "E": "D",
+      "F": "C",
+      "G": "C"
+    },
+    "763": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "764": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1051": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1052": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1053": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "934": {
+      "D": "C",
+      "E": "A",
+      "F": "A",
+      "G": "C"
+    },
+    "936": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1394": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "937": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "938": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "D"
+    },
+    "935": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1395": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "939": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "940": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "941": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1383": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "1384": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1385": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1386": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1063": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "884": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "885": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1319": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1288": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1320": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1321": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1322": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1313": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "766": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "767": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1314": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "765": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1312": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1275": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1276": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1277": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "894": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "895": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "896": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "898": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "897": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1370": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1371": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "729": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "730": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "731": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "732": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1274": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1273": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1305": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1304": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1245": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1246": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1248": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1247": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1249": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1417": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1415": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1416": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "798": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "797": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1098": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1257": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1258": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "870": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1259": {
+      "D": "B",
+      "E": "C",
+      "F": "C",
+      "G": "B"
+    },
+    "1260": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "871": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1256": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "B"
+    },
+    "1055": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1336": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1337": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1339": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "C"
+    },
+    "1338": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "B"
+    },
+    "931": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "927": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "928": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "929": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "930": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1266": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1267": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1096": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1097": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "921": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "C"
+    },
+    "1091": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "920": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1034": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1033": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "735": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "736": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1400": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "949": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1073": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "911": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "912": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "910": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "908": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "909": {
+      "D": "D",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1364": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1081": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1082": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1365": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1362": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1363": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "751": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1459": {
+      "D": "A",
+      "E": "C",
+      "F": "C",
+      "G": "A"
+    },
+    "1460": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1461": {
+      "D": "A",
+      "E": "C",
+      "F": "A",
+      "G": "C"
+    },
+    "1462": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "752": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "753": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "754": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "778": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1420": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1421": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "779": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1279": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1278": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1280": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "918": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1048": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1442": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1297": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1441": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1074": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1075": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1325": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1323": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "D"
+    },
+    "1324": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1076": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1037": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1240": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "803": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "802": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1241": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1242": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1366": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1367": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1369": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1368": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "C"
+    },
+    "737": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "738": {
+      "D": "B",
+      "E": "B",
+      "F": "A",
+      "G": "B"
+    },
+    "886": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "739": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "887": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "889": {
+      "D": "A",
+      "E": "B",
+      "F": "A",
+      "G": "A"
+    },
+    "888": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "740": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "C"
+    },
+    "785": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "786": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "903": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "916": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "915": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "913": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "914": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1307": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1306": {
+      "D": "B",
+      "E": "B",
+      "F": "A",
+      "G": "A"
+    },
+    "712": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "713": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "714": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "716": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "715": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "717": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "919": {
+      "D": "C",
+      "E": "C",
+      "F": "D",
+      "G": "D"
+    },
+    "1069": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1070": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1038": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1039": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1407": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1405": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1404": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1406": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1418": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1419": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1454": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1456": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1455": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1457": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1458": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1084": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1085": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1086": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1049": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1317": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1316": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1315": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "923": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "A"
+    },
+    "924": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "925": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "926": {
+      "D": "C",
+      "E": "C",
+      "F": "D",
+      "G": "C"
+    },
+    "1036": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "872": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "874": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "873": {
+      "D": "B",
+      "E": "B",
+      "F": "A",
+      "G": "B"
+    },
+    "875": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "876": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "792": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "793": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "794": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "795": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1350": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1349": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1351": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1281": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1282": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1283": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1411": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1410": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1412": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1413": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1414": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1463": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1464": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1101": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1102": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1043": {
+      "D": "C",
+      "E": "A",
+      "F": "C",
+      "G": "C"
+    },
+    "890": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "892": {
+      "D": "C",
+      "E": "B",
+      "F": "C",
+      "G": "C"
+    },
+    "891": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "893": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "804": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "805": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "D"
+    },
+    "808": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "806": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "807": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1392": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "C"
+    },
+    "1393": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1380": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1381": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1378": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1379": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1382": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1445": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1341": {
+      "D": "B",
+      "E": "C",
+      "F": "B",
+      "G": "B"
+    },
+    "877": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "878": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1467": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1342": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1340": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1040": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1041": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "869": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1078": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1301": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1302": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1303": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1433": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "774": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "775": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "859": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "776": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "858": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "777": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1434": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1435": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1044": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1045": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1436": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1437": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1046": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "866": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "867": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "868": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1422": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1423": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1077": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "899": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "900": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "901": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "902": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1311": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "950": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "951": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "800": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "799": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "801": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1440": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1035": {
+      "D": "B",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1295": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1296": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1438": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1439": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1100": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1284": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1285": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "1286": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1287": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "847": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "745": {
+      "D": "C",
+      "E": "D",
+      "F": "C",
+      "G": "C"
+    },
+    "746": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "748": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "747": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "749": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1408": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1409": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "917": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1095": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1331": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1334": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1335": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1332": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1333": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1465": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "733": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1466": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "734": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "769": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "770": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "771": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "772": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "773": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "768": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1357": {
+      "D": "B",
+      "E": "B",
+      "F": "A",
+      "G": "A"
+    },
+    "1358": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1359": {
+      "D": "D",
+      "E": "B",
+      "F": "D",
+      "G": "D"
+    },
+    "1360": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1372": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1373": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1243": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1244": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1308": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1309": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1310": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1424": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1425": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1426": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "882": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "883": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "D"
+    },
+    "1352": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1353": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1428": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1427": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1429": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1430": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1431": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1432": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1031": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1032": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1065": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "844": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "750": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "742": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "743": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "744": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "787": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "788": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "789": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "790": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "791": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1326": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1327": {
+      "D": "D",
+      "E": "B",
+      "F": "D",
+      "G": "B"
+    },
+    "945": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "946": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1298": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1300": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1299": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "904": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1107": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "905": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1108": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "906": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "907": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1254": {
+      "D": "D",
+      "E": "C",
+      "F": "C",
+      "G": "D"
+    },
+    "1255": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "922": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1397": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1398": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1399": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "B"
+    },
+    "1061": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1062": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1029": {
+      "D": "D",
+      "E": "A",
+      "F": "A",
+      "G": "D"
+    },
+    "848": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "849": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1060": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1447": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1448": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1446": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1064": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1450": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1449": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "942": {
+      "D": "D",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "943": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "944": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "718": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "719": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "720": {
+      "D": "C",
+      "E": "D",
+      "F": "C",
+      "G": "C"
+    },
+    "721": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "722": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "723": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "864": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "865": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "724": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "725": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "726": {
+      "D": "B",
+      "E": "D",
+      "F": "D",
+      "G": "B"
+    },
+    "727": {
+      "D": "D",
+      "E": "D",
+      "F": "B",
+      "G": "D"
+    },
+    "728": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1396": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1093": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1092": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1289": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1290": {
+      "D": "C",
+      "E": "B",
+      "F": "B",
+      "G": "C"
+    },
+    "1291": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "782": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "780": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "781": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "783": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "784": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1089": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1090": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "697": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "698": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "699": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "700": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "701": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "702": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "703": {
+      "D": "A",
+      "E": "C",
+      "F": "A",
+      "G": "A"
+    },
+    "852": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "704": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "705": {
+      "D": "B",
+      "E": "A",
+      "F": "B",
+      "G": "B"
+    },
+    "853": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "854": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "706": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "707": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "708": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1292": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1293": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1294": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "755": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "756": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1361": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1354": {
+      "D": "A",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "1355": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1356": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1343": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1103": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1104": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1346": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1347": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1344": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1271": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1272": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1348": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1345": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1047": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1094": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1377": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1376": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1374": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "796": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1375": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "709": {
+      "D": "D",
+      "E": "C",
+      "F": "C",
+      "G": "D"
+    },
+    "710": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "711": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1030": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "846": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "845": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1071": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1072": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "741": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1261": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1262": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1263": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1264": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1265": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1389": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1387": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1388": {
+      "D": "A",
+      "E": "A",
+      "F": "B",
+      "G": "A"
+    },
+    "1057": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1390": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1391": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1058": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1059": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1042": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "879": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "880": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "881": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "850": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "851": {
+      "D": "C",
+      "E": "A",
+      "F": "C",
+      "G": "C"
+    },
+    "1079": {
+      "D": "A",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1080": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1318": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1099": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1443": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1444": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "855": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1087": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1088": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "857": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "856": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1068": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1054": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1050": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1056": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "932": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "933": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1453": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1451": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1452": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "B"
+    },
+    "1268": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1270": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "947": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1269": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "948": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1330": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "A"
+    },
+    "1329": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1328": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1402": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1401": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1083": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1403": {
+      "D": "B",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "757": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "759": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "758": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1066": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1067": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1250": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1251": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1252": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1253": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "860": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "861": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1105": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "863": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1106": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "862": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "486": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "490": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "491": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "488": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "483": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "494": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "495": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "484": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "489": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "496": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "497": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "493": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "487": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "485": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "492": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "312": {
+      "D": "D",
+      "E": "A",
+      "F": "A",
+      "G": "D"
+    },
+    "311": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "370": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "371": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "192": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "193": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "194": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "168": {
+      "D": "C",
+      "E": "C",
+      "F": "A",
+      "G": "C"
+    },
+    "169": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "195": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "170": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "171": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "407": {
+      "D": "A",
+      "E": "B",
+      "F": "B",
+      "G": "A"
+    },
+    "408": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "369": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "342": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "58": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "59": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "60": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "362": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "61": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "382": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "381": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "98": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "99": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "101": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "100": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "386": {
+      "D": "A",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "355": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "356": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "322": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "321": {
+      "D": "A",
+      "E": "C",
+      "F": "A",
+      "G": "A"
+    },
+    "383": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "301": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "B"
+    },
+    "70": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "71": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "72": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "73": {
+      "D": "D",
+      "E": "A",
+      "F": "A",
+      "G": "D"
+    },
+    "160": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "161": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "162": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "163": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "387": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "388": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "400": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "399": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "317": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "316": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "380": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "379": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "333": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "334": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "82": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "83": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "340": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "84": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "85": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "104": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "105": {
+      "D": "D",
+      "E": "C",
+      "F": "C",
+      "G": "D"
+    },
+    "367": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "102": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "103": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "345": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "346": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "309": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "310": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "19": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "20": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "21": {
+      "D": "A",
+      "E": "A",
+      "F": "B",
+      "G": "B"
+    },
+    "22": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "110": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "113": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "111": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "112": {
+      "D": "B",
+      "E": "A",
+      "F": "B",
+      "G": "B"
+    },
+    "402": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "338": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "90": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "91": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "92": {
+      "D": "B",
+      "E": "D",
+      "F": "D",
+      "G": "B"
+    },
+    "93": {
+      "D": "D",
+      "E": "B",
+      "F": "B",
+      "G": "D"
+    },
+    "35": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "36": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "37": {
+      "D": "B",
+      "E": "C",
+      "F": "B",
+      "G": "B"
+    },
+    "38": {
+      "D": "B",
+      "E": "A",
+      "F": "B",
+      "G": "B"
+    },
+    "300": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "34": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "31": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "32": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "33": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "357": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "341": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "4": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "5": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "6": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "7": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "401": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "329": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "330": {
+      "D": "A",
+      "E": "A",
+      "F": "C",
+      "G": "A"
+    },
+    "347": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "148": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "149": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "150": {
+      "D": "B",
+      "E": "B",
+      "F": "C",
+      "G": "B"
+    },
+    "151": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "315": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "8": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "9": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "10": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "122": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "123": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "124": {
+      "D": "D",
+      "E": "D",
+      "F": "C",
+      "G": "D"
+    },
+    "125": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "325": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "324": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "176": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "177": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "178": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "179": {
+      "D": "A",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "393": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "56": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "57": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "23": {
+      "D": "B",
+      "E": "A",
+      "F": "B",
+      "G": "B"
+    },
+    "54": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "24": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "55": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "25": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "26": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "188": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "189": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "190": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "299": {
+      "D": "A",
+      "E": "D",
+      "F": "A",
+      "G": "A"
+    },
+    "191": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "378": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "377": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "360": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "361": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "319": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "320": {
+      "D": "D",
+      "E": "B",
+      "F": "A",
+      "G": "B"
+    },
+    "308": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "307": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "114": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "115": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "116": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "326": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "A"
+    },
+    "117": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "372": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "373": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "358": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "365": {
+      "D": "B",
+      "E": "A",
+      "F": "A",
+      "G": "B"
+    },
+    "142": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "143": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "141": {
+      "D": "B",
+      "E": "A",
+      "F": "B",
+      "G": "A"
+    },
+    "134": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "137": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "135": {
+      "D": "C",
+      "E": "A",
+      "F": "A",
+      "G": "C"
+    },
+    "136": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "140": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "331": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "332": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "403": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "343": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "B"
+    },
+    "39": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "27": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "28": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "29": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "40": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "30": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "41": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "42": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "62": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "156": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "63": {
+      "D": "D",
+      "E": "B",
+      "F": "B",
+      "G": "D"
+    },
+    "157": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "158": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "64": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "65": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "159": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "11": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "12": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "13": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "14": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "79": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "78": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "80": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "81": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "43": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "44": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "45": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "339": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "46": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "364": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "363": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "349": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "348": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "89": {
+      "D": "C",
+      "E": "D",
+      "F": "C",
+      "G": "C"
+    },
+    "392": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "86": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "87": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "88": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "167": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "164": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "165": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "166": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "398": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "409": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "410": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "305": {
+      "D": "D",
+      "E": "B",
+      "F": "D",
+      "G": "B"
+    },
+    "304": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "A"
+    },
+    "297": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "298": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "106": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "107": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "108": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "306": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "109": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "303": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "302": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "314": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "D"
+    },
+    "313": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "126": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "18": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "17": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "127": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "16": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "15": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "128": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "129": {
+      "D": "B",
+      "E": "B",
+      "F": "A",
+      "G": "B"
+    },
+    "351": {
+      "D": "B",
+      "E": "C",
+      "F": "C",
+      "G": "B"
+    },
+    "350": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "172": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "173": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "174": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "A"
+    },
+    "175": {
+      "D": "A",
+      "E": "D",
+      "F": "A",
+      "G": "A"
+    },
+    "184": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "185": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "152": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "154": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "186": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "155": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "187": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "153": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "74": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "75": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "76": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "77": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "130": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "A"
+    },
+    "131": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "68": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "69": {
+      "D": "C",
+      "E": "D",
+      "F": "C",
+      "G": "C"
+    },
+    "67": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "66": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "132": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "133": {
+      "D": "C",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "384": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "390": {
+      "D": "B",
+      "E": "A",
+      "F": "B",
+      "G": "A"
+    },
+    "389": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "406": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "391": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "375": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "374": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "397": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "396": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "352": {
+      "D": "D",
+      "E": "D",
+      "F": "C",
+      "G": "D"
+    },
+    "353": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "A"
+    },
+    "118": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "119": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "121": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "A"
+    },
+    "120": {
+      "D": "C",
+      "E": "B",
+      "F": "C",
+      "G": "C"
+    },
+    "318": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "180": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "181": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "366": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "182": {
+      "D": "C",
+      "E": "B",
+      "F": "C",
+      "G": "C"
+    },
+    "183": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "405": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "404": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "A"
+    },
+    "47": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "48": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "49": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "323": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "359": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "335": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "336": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "337": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "C"
+    },
+    "344": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "394": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "395": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "0": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "2": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "385": {
+      "D": "C",
+      "E": "A",
+      "F": "C",
+      "G": "C"
+    },
+    "3": {
+      "D": "A",
+      "E": "B",
+      "F": "A",
+      "G": "A"
+    },
+    "50": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "51": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "52": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "354": {
+      "D": "A",
+      "E": "A",
+      "F": "C",
+      "G": "A"
+    },
+    "53": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "A"
+    },
+    "144": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "145": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "147": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "146": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "368": {
+      "D": "A",
+      "E": "A",
+      "F": "C",
+      "G": "B"
+    },
+    "376": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "328": {
+      "D": "A",
+      "E": "B",
+      "F": "A",
+      "G": "B"
+    },
+    "327": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "139": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "138": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "94": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "95": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "96": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "97": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1111": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1109": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1110": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1150": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1151": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1152": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1202": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1204": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1203": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1114": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1113": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1112": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1154": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1153": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1028": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1155": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1205": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1232": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1115": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1231": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "982": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1156": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1157": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "983": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1206": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1207": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1208": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1225": {
+      "D": "D",
+      "E": "C",
+      "F": "D",
+      "G": "D"
+    },
+    "1227": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1226": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1209": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "677": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1117": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "679": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1116": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "984": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "985": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1118": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1158": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "D"
+    },
+    "1160": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1159": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "981": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1121": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1120": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1119": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1162": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "979": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1161": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "980": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1123": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "1122": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1124": {
+      "D": "D",
+      "E": "C",
+      "F": "A",
+      "G": "D"
+    },
+    "1165": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1164": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1235": {
+      "D": "C",
+      "E": "B",
+      "F": "C",
+      "G": "C"
+    },
+    "1163": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1234": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "956": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1219": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1220": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1221": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "957": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "975": {
+      "D": "C",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "976": {
+      "D": "C",
+      "E": "C",
+      "F": "A",
+      "G": "A"
+    },
+    "1126": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1125": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1239": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1167": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1228": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1229": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1222": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1166": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "676": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1230": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1223": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1224": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "978": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "977": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1168": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "954": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "955": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "953": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "952": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1027": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "694": {
+      "D": "A",
+      "E": "B",
+      "F": "A",
+      "G": "A"
+    },
+    "695": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "696": {
+      "D": "A",
+      "E": "A",
+      "F": "B",
+      "G": "A"
+    },
+    "1128": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1129": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1127": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1171": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1170": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "B"
+    },
+    "1169": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "958": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "959": {
+      "D": "B",
+      "E": "C",
+      "F": "B",
+      "G": "B"
+    },
+    "960": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1130": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "961": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "962": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1131": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "963": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1132": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "964": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "A"
+    },
+    "965": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1172": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "A"
+    },
+    "1173": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "990": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "991": {
+      "D": "B",
+      "E": "D",
+      "F": "D",
+      "G": "B"
+    },
+    "1174": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "992": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1238": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1216": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1217": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1218": {
+      "D": "A",
+      "E": "B",
+      "F": "A",
+      "G": "A"
+    },
+    "1021": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "969": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "970": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "971": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "972": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "973": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "691": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "692": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "693": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "688": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "689": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "690": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1175": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1177": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1176": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1233": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "686": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "685": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "687": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1134": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1133": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1178": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1179": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1236": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1237": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1181": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1180": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1184": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1183": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "989": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1182": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "988": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "674": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "675": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1135": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1137": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1136": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1187": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1185": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1186": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "987": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "986": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1138": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1139": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1140": {
+      "D": "A",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "1190": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1188": {
+      "D": "D",
+      "E": "C",
+      "F": "C",
+      "G": "D"
+    },
+    "1189": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "678": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1014": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1015": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1143": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1141": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1018": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1020": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1019": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1022": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1142": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1023": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1193": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1192": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1191": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "974": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "680": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1145": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1144": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1146": {
+      "D": "C",
+      "E": "A",
+      "F": "C",
+      "G": "D"
+    },
+    "1210": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1212": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1211": {
+      "D": "C",
+      "E": "B",
+      "F": "B",
+      "G": "C"
+    },
+    "1149": {
+      "D": "A",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1147": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1148": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1194": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1195": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "966": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "967": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "968": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1215": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1213": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1214": {
+      "D": "D",
+      "E": "D",
+      "F": "A",
+      "G": "A"
+    },
+    "1197": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1198": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1196": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1016": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1017": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1011": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1012": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "C"
+    },
+    "1013": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1025": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1026": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1024": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "C"
+    },
+    "682": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "684": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "683": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1199": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1201": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1200": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "681": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "239": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "244": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "240": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "262": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "438": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "473": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "255": {
+      "D": "A",
+      "E": "C",
+      "F": "A",
+      "G": "A"
+    },
+    "266": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "474": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "254": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "414": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "B"
+    },
+    "241": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "C"
+    },
+    "445": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "454": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "B"
+    },
+    "292": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "420": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "265": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "251": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "215": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "200": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "274": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "480": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "470": {
+      "D": "C",
+      "E": "C",
+      "F": "B",
+      "G": "B"
+    },
+    "291": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "482": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "238": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "280": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "209": {
+      "D": "B",
+      "E": "D",
+      "F": "D",
+      "G": "B"
+    },
+    "272": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "293": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "270": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "273": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "418": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "419": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "440": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "286": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "222": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "284": {
+      "D": "D",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "472": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "233": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "228": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "258": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "211": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "227": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "263": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "475": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "477": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "476": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "452": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "235": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "223": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "203": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "224": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "451": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "268": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "285": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "230": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "199": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "433": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "479": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "458": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "457": {
+      "D": "D",
+      "E": "C",
+      "F": "D",
+      "G": "D"
+    },
+    "431": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "234": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "411": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "441": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "281": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "261": {
+      "D": "E",
+      "E": "E",
+      "F": "E",
+      "G": "E"
+    },
+    "267": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "A"
+    },
+    "202": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "443": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "210": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "468": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "226": {
+      "D": "A",
+      "E": "B",
+      "F": "A",
+      "G": "A"
+    },
+    "197": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "B"
+    },
+    "413": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "453": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "435": {
+      "D": "C",
+      "E": "A",
+      "F": "A",
+      "G": "C"
+    },
+    "444": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "219": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "245": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "289": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "B"
+    },
+    "276": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "196": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "287": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "461": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "442": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "427": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "463": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "415": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "424": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "467": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "214": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "469": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "256": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "242": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "225": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "283": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "247": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "201": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "229": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "465": {
+      "D": "C",
+      "E": "A",
+      "F": "C",
+      "G": "C"
+    },
+    "464": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "478": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "439": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "437": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "278": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "275": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "249": {
+      "D": "C",
+      "E": "B",
+      "F": "B",
+      "G": "C"
+    },
+    "221": {
+      "D": "D",
+      "E": "B",
+      "F": "D",
+      "G": "D"
+    },
+    "213": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "208": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "248": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "295": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "C"
+    },
+    "450": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "459": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "447": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "455": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "462": {
+      "D": "B",
+      "E": "A",
+      "F": "B",
+      "G": "B"
+    },
+    "252": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "220": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "260": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "471": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "417": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "279": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "446": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "246": {
+      "D": "A",
+      "E": "C",
+      "F": "A",
+      "G": "A"
+    },
+    "204": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "296": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "A"
+    },
+    "253": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "412": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "264": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "D"
+    },
+    "205": {
+      "D": "E",
+      "E": "E",
+      "F": "E",
+      "G": "E"
+    },
+    "449": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "434": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "456": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "236": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "432": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "269": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "216": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "288": {
+      "D": "B",
+      "E": "A",
+      "F": "A",
+      "G": "B"
+    },
+    "218": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "277": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "243": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "421": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "428": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "425": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "271": {
+      "D": "A",
+      "E": "C",
+      "F": "A",
+      "G": "A"
+    },
+    "430": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "259": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "237": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "290": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "282": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "198": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "206": {
+      "D": "B",
+      "E": "D",
+      "F": "D",
+      "G": "B"
+    },
+    "481": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "416": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "422": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "257": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "231": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "423": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "426": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "429": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "436": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "A"
+    },
+    "448": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "466": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "217": {
+      "D": "A",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "232": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "207": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "250": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "460": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "294": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "212": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "826": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "656": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "827": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "657": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "828": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "829": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "658": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "830": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "659": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "831": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "832": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "660": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "838": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "839": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "669": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "668": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "670": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "633": {
+      "D": "D",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "631": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "809": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "993": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "634": {
+      "D": "A",
+      "E": "B",
+      "F": "A",
+      "G": "A"
+    },
+    "632": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "996": {
+      "D": "A",
+      "E": "A",
+      "F": "D",
+      "G": "A"
+    },
+    "812": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "810": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "813": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "635": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "811": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "994": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "998": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "639": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "638": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "637": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "997": {
+      "D": "A",
+      "E": "A",
+      "F": "C",
+      "G": "C"
+    },
+    "636": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "999": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "995": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "640": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "1000": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "814": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "815": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "B"
+    },
+    "641": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "642": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "816": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1001": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1002": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1003": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "643": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "644": {
+      "D": "C",
+      "E": "D",
+      "F": "D",
+      "G": "C"
+    },
+    "817": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1004": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1005": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "645": {
+      "D": "D",
+      "E": "B",
+      "F": "D",
+      "G": "D"
+    },
+    "646": {
+      "D": "A",
+      "E": "B",
+      "F": "A",
+      "G": "A"
+    },
+    "1006": {
+      "D": "C",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "647": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "648": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "649": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "1007": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "818": {
+      "D": "A",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "1008": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "819": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "D"
+    },
+    "820": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "1009": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "650": {
+      "D": "B",
+      "E": "C",
+      "F": "B",
+      "G": "B"
+    },
+    "1010": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "651": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "835": {
+      "D": "B",
+      "E": "C",
+      "F": "C",
+      "G": "B"
+    },
+    "836": {
+      "D": "D",
+      "E": "D",
+      "F": "B",
+      "G": "D"
+    },
+    "662": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "663": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "833": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "834": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "661": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "665": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "664": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "837": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "667": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "666": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "822": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "821": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "652": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "653": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "823": {
+      "D": "B",
+      "E": "D",
+      "F": "B",
+      "G": "D"
+    },
+    "824": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "654": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "825": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "655": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "673": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "671": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "842": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "672": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "843": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "841": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "840": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "506": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "514": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "507": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "508": {
+      "D": "A",
+      "E": "D",
+      "F": "B",
+      "G": "B"
+    },
+    "512": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "513": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "505": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "499": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "511": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "515": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "516": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "510": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "498": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "517": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "502": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "509": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "500": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "501": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "503": {
+      "D": "A",
+      "E": "B",
+      "F": "A",
+      "G": "A"
+    },
+    "504": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "529": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "518": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "531": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "530": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "536": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "521": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "537": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "522": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "534": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "532": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "524": {
+      "D": "A",
+      "E": "C",
+      "F": "C",
+      "G": "A"
+    },
+    "519": {
+      "D": "D",
+      "E": "D",
+      "F": "C",
+      "G": "D"
+    },
+    "527": {
+      "D": "A",
+      "E": "C",
+      "F": "C",
+      "G": "A"
+    },
+    "523": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "528": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "525": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "535": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "533": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "520": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "526": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "613": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "617": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "589": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "621": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "596": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "592": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "601": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "600": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "620": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "607": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "626": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "614": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "593": {
+      "D": "B",
+      "E": "A",
+      "F": "B",
+      "G": "C"
+    },
+    "619": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "628": {
+      "D": "B",
+      "E": "C",
+      "F": "B",
+      "G": "A"
+    },
+    "623": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "618": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "599": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "608": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "627": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "595": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "616": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "609": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "606": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "604": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "598": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "597": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "588": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "612": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "594": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "625": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "630": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "610": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "590": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "591": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "615": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "603": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "602": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "629": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "611": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "A"
+    },
+    "624": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "605": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "622": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "583": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "564": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "546": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "577": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "574": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "569": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "575": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "543": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "562": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "540": {
+      "D": "A",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "549": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "541": {
+      "D": "D",
+      "E": "A",
+      "F": "D",
+      "G": "B"
+    },
+    "565": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "576": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "580": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "560": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "548": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "563": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "C"
+    },
+    "568": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "587": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "578": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "567": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "542": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "539": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "566": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "545": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "552": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "579": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "561": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "551": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "550": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "582": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "553": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "585": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "586": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "558": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "570": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "559": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "556": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "544": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "572": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "571": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "538": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    },
+    "547": {
+      "D": "C",
+      "E": "A",
+      "F": "A",
+      "G": "D"
+    },
+    "554": {
+      "D": "D",
+      "E": "D",
+      "F": "D",
+      "G": "D"
+    },
+    "581": {
+      "D": "A",
+      "E": "D",
+      "F": "D",
+      "G": "A"
+    },
+    "557": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "573": {
+      "D": "A",
+      "E": "A",
+      "F": "A",
+      "G": "A"
+    },
+    "555": {
+      "D": "B",
+      "E": "B",
+      "F": "B",
+      "G": "B"
+    },
+    "584": {
+      "D": "C",
+      "E": "C",
+      "F": "C",
+      "G": "C"
+    }
+  }
+}

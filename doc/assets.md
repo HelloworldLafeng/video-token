@@ -29,3 +29,4 @@
 | ovo-rt-bt-full-fps0.5-b776f49176 | ReKV / HERMES / MuKV / Ours / Ours + Recent-3 复用主模型，实读 OVO-Bench 512 个视频、1,468 题 · [b776f49176](../exp/007-ovo-baselines/results/ovo-rt-bt-full-fps0.5-b776f49176.json) |
 | 008-ovo-rt-bt-full-fps0.5-BCD-e50072b56f | 复用 007 模型和 OVO 视频，512 个视频、1,468 题 · [e50072b56f](../exp/008-readout-ablation/results/ovo-rt-bt-full-fps0.5-BCD-e50072b56f.json) |
 | 009-ovo-rt-bt-full-fps0.5-D-8bc6d6c56c | 复用 008 D 模型与 OVO 原视频，512 个视频、1,468 题 · [8bc6d6c56c](../exp/009-d-timing/results/ovo-rt-bt-full-fps0.5-D-8bc6d6c56c.json) · [CSV](../exp/009-d-timing/results/ovo-rt-bt-full-fps0.5-D-8bc6d6c56c.csv) |
+| 010-ovo-rt-bt-full-fps0.5-EFG-b80a4034b8 | 复用主模型和 OVO 视频，512 个视频、1,468 题 · [b80a4034b8](../exp/010-temporal-cues/results/ovo-rt-bt-full-fps0.5-EFG-b80a4034b8.json) |
