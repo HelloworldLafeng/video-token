@@ -1,0 +1,9 @@
+{
+  "repo": "ShareLab-SII/FluxMem",
+  "revision": "6fdbf65b6f2af1a94ca41d542be5be86a565d338",
+  "directory": "models/qwen2-5-vl/src/qwen2_5_vl_fluxmem",
+  "sha256": {
+    "fluxmem.py": "3358ef383ce2e5d3acf5f23ce44153fc30401b99c4c7ccc3c2af8eb9594f9e53",
+    "utils.py": "20f58271a4daa23d745ffba2a124e21250bd21d8a77df4eafa82071d791512db"
+  }
+}
