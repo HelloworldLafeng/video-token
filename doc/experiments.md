@@ -16,7 +16,7 @@
 | 012 | 独立测量 010 E 的写入、问后读出及端到端耗时，替换此前估算。 | 已独立测量 512 个视频、1,468 题 | [协议与入口](../exp/012-e-timing/README.md) | 见 012 服务器记录 |
 | 013 | 保持逐题采样和 RGB 完全一致时，多线程及 NVDEC 对视频输入有多大加速？ | 已测 16 个视频，2,550 个采样帧 | [协议与入口](../exp/013-decode/README.md) | 见 013 服务器记录 |
 | 014 | 全量验证 AUTO-8 采样与 RGB 后，仅对五个主方法统一独立测速。 | 已通过全量验证并完成五方法测速 | [协议与入口](../exp/014-auto8/README.md) | 见 014 服务器记录 |
-| 015 | 固定每窗 64 个位置与逐帧配额，比较 Anchor / Oldest 的 16+48 和 48+16。复用 014 的 32+32，按同题准确率、翻转与独立耗时对照。 | 015 入口已实现，服务器未运行 | [协议与入口](../exp/015-anchor-ratio/README.md) | 待验证（015） |
+| 015 | 固定每窗 64 个位置与逐帧配额，比较 Anchor / Oldest 的 16+48 和 48+16。复用 014 的 32+32，按同题准确率、翻转与独立耗时对照。 | 已完成两组新增比例，复用 014 对照 | [协议与入口](../exp/015-anchor-ratio/README.md) | 见 015 服务器记录 |
 
 ## 001 锚点的空间与时间上下文
 
@@ -142,3 +142,6 @@
 - **顺序**　先在全部 512 个视频上对照 007 原始解码和 013 AUTO-8，核对 71,688 个采样帧的 PTS、尺寸和 RGB 字节摘要以及 1,468 题的可见前缀。全部通过后，按方法分开运行 ReKV、HERMES、MuKV、FluxMem（011 同骨干移植）和 Ours（012 E）。不运行消融组。
 - **指标**　统一使用 0.5 FPS、FP16、16 帧批次、每卡一进程。每次测速重新解码，独立记录解码采样、写入、读出、完整响应、端到端、显存和 RT/BT。报告同轮八个口径的加速比、固定子集和历史对照变化。
 - 2026-12-17 UTC · ovo-rt-bt-full-fps0.5-auto8-2d0b7bb010 · AUTO-8 全量通过 · Ours 两类均分 58.45% · 端到端 1.897 s/分钟视频 · 相对 ReKV / HERMES / MuKV / FluxMem 的端到端加速依次为 1.895× / 1.469× / 3.623× / 1.200× · [2d0b7bb010](../exp/014-auto8/results/ovo-rt-bt-full-fps0.5-auto8-2d0b7bb010.json) · [CSV](../exp/014-auto8/results/ovo-rt-bt-full-fps0.5-auto8-2d0b7bb010.csv)
+
+## 015 Anchor 与 Oldest 的预算比例
+- 2026-12-17 UTC · ovo-rt-bt-full-fps0.5-auto8-split-deed277442 · 16+48 / 32+32（014） / 48+16 两类均分分别为 57.56% / 58.45% / 58.00% · [deed277442](../exp/015-anchor-ratio/results/ovo-rt-bt-full-fps0.5-auto8-split-deed277442.json) · [CSV](../exp/015-anchor-ratio/results/ovo-rt-bt-full-fps0.5-auto8-split-deed277442.csv)
