@@ -1,0 +1,4434 @@
+{
+  "config": {
+    "experiment": "013",
+    "code": "78b6820fd96cb37210b110fb2527e2a29f5448c8",
+    "name": "ovo-panel-fps0.5-main-78b6820fd9",
+    "panel": [
+      {
+        "index": 139,
+        "video": "AutoEvalMetaData/72.mp4",
+        "questions": [
+          {
+            "id": "1079",
+            "time": 40.6
+          },
+          {
+            "id": "1080",
+            "time": 41.6
+          },
+          {
+            "id": "1318",
+            "time": 49.16
+          }
+        ],
+        "frames": 25
+      },
+      {
+        "index": 74,
+        "video": "AutoEvalMetaData/242.mp4",
+        "questions": [
+          {
+            "id": "774",
+            "time": 4.04
+          },
+          {
+            "id": "775",
+            "time": 13.04
+          },
+          {
+            "id": "859",
+            "time": 22.04
+          },
+          {
+            "id": "776",
+            "time": 24.04
+          },
+          {
+            "id": "858",
+            "time": 62.47999999999999
+          },
+          {
+            "id": "777",
+            "time": 124.8
+          }
+        ],
+        "frames": 63
+      },
+      {
+        "index": 55,
+        "video": "AutoEvalMetaData/204.mp4",
+        "questions": [
+          {
+            "id": "1036",
+            "time": 206.97
+          }
+        ],
+        "frames": 104
+      },
+      {
+        "index": 137,
+        "video": "AutoEvalMetaData/68.mp4",
+        "questions": [
+          {
+            "id": "879",
+            "time": 40.03
+          },
+          {
+            "id": "880",
+            "time": 287.47
+          },
+          {
+            "id": "881",
+            "time": 288.47
+          }
+        ],
+        "frames": 145
+      },
+      {
+        "index": 115,
+        "video": "AutoEvalMetaData/35.mp4",
+        "questions": [
+          {
+            "id": "1093",
+            "time": 485.85
+          }
+        ],
+        "frames": 243
+      },
+      {
+        "index": 148,
+        "video": "AutoEvalMetaData/89.mp4",
+        "questions": [
+          {
+            "id": "1268",
+            "time": 439.94
+          },
+          {
+            "id": "1270",
+            "time": 445.95
+          },
+          {
+            "id": "947",
+            "time": 490.29
+          },
+          {
+            "id": "1269",
+            "time": 539.94
+          },
+          {
+            "id": "948",
+            "time": 844.58
+          }
+        ],
+        "frames": 423
+      },
+      {
+        "index": 273,
+        "video": "Ego4D/video/15929976-8630-46c5-ae6b-84a4dacd2634.mp4",
+        "questions": [
+          {
+            "id": "982",
+            "time": 37.97
+          },
+          {
+            "id": "1156",
+            "time": 81.13
+          },
+          {
+            "id": "1157",
+            "time": 98.4
+          },
+          {
+            "id": "983",
+            "time": 110.97
+          }
+        ],
+        "frames": 56
+      },
+      {
+        "index": 274,
+        "video": "Ego4D/video/16ba692f-cb3a-4998-be66-f7e5e74b49f2.mp4",
+        "questions": [
+          {
+            "id": "1206",
+            "time": 27.13
+          },
+          {
+            "id": "1207",
+            "time": 134.5
+          },
+          {
+            "id": "1208",
+            "time": 200.43
+          }
+        ],
+        "frames": 101
+      },
+      {
+        "index": 318,
+        "video": "Ego4D/video/ccf8a14a-e815-4a2d-8ddc-8863b4e158a6.mp4",
+        "questions": [
+          {
+            "id": "1193",
+            "time": 38.7
+          },
+          {
+            "id": "1192",
+            "time": 161.6
+          },
+          {
+            "id": "1191",
+            "time": 278.3
+          }
+        ],
+        "frames": 140
+      },
+      {
+        "index": 248,
+        "video": "Ego4D/clips/c0a634a9-3dbe-44f8-9a04-7718d2a2762e.mp4",
+        "questions": [
+          {
+            "id": "352",
+            "time": 267.0
+          },
+          {
+            "id": "353",
+            "time": 361.0
+          }
+        ],
+        "frames": 181
+      },
+      {
+        "index": 174,
+        "video": "Ego4D/clips/18dc6a76-ae84-415f-9283-c1e35809b9ec.mp4",
+        "questions": [
+          {
+            "id": "342",
+            "time": 412.0
+          }
+        ],
+        "frames": 207
+      },
+      {
+        "index": 192,
+        "video": "Ego4D/clips/38a0d090-c67f-4197-b2a6-65cb56c356c5.mp4",
+        "questions": [
+          {
+            "id": "19",
+            "time": 297.0
+          },
+          {
+            "id": "20",
+            "time": 304.0
+          },
+          {
+            "id": "21",
+            "time": 317.0
+          },
+          {
+            "id": "22",
+            "time": 377.0
+          },
+          {
+            "id": "110",
+            "time": 466.0
+          },
+          {
+            "id": "113",
+            "time": 466.0
+          },
+          {
+            "id": "111",
+            "time": 467.0
+          },
+          {
+            "id": "112",
+            "time": 467.0
+          }
+        ],
+        "frames": 234
+      },
+      {
+        "index": 496,
+        "video": "youcook2/ljyO7IaGWLY.mp4",
+        "questions": [
+          {
+            "id": "586",
+            "time": 181.0
+          }
+        ],
+        "frames": 91
+      },
+      {
+        "index": 498,
+        "video": "youcook2/noS_n5k3oxM.mp4",
+        "questions": [
+          {
+            "id": "570",
+            "time": 368.0
+          }
+        ],
+        "frames": 184
+      },
+      {
+        "index": 367,
+        "video": "YouTube_Games/PLJ3VIGhVd3r8Int6IZT_v3S_BzG9RVfiG&index=3.mp4",
+        "questions": [
+          {
+            "id": "640",
+            "time": 12.0
+          },
+          {
+            "id": "1000",
+            "time": 222.0
+          },
+          {
+            "id": "814",
+            "time": 393.0
+          },
+          {
+            "id": "815",
+            "time": 605.0
+          },
+          {
+            "id": "641",
+            "time": 685.0
+          }
+        ],
+        "frames": 343
+      },
+      {
+        "index": 452,
+        "video": "star/RAQNI.mp4",
+        "questions": [
+          {
+            "id": "590",
+            "time": 18.0
+          }
+        ],
+        "frames": 10
+      }
+    ],
+    "fps": 0.5,
+    "dataset_revision": "fec29e3385747b5642d995370143ba92d2819bd2",
+    "annotation_sha256": "dc4a90daf26764dc8ab8b228ea4af864ba2ea50c2833ead8c9af6573f78ccf97",
+    "reference": "ovo-rt-bt-full-fps0.5-E-858dd063d2.json",
+    "cpu": {
+      "default": null,
+      "auto2": 2,
+      "auto4": 4,
+      "auto8": 8
+    },
+    "cpu_av": "13.1.0",
+    "gpu_av": "16.0.1",
+    "rounds": 2,
+    "bootstrap": 2000,
+    "seed": 42,
+    "timing": "007 next(sample) + selected frame to_image RGB, exclude SHA and subprocess startup"
+  },
+  "runtime": {
+    "cpu_av": "13.1.0",
+    "cpu_libs": {
+      "libavutil": [
+        59,
+        8,
+        100
+      ],
+      "libavcodec": [
+        61,
+        3,
+        100
+      ],
+      "libavformat": [
+        61,
+        1,
+        100
+      ],
+      "libavdevice": [
+        61,
+        1,
+        100
+      ],
+      "libavfilter": [
+        10,
+        1,
+        100
+      ],
+      "libswscale": [
+        8,
+        1,
+        100
+      ],
+      "libswresample": [
+        5,
+        1,
+        100
+      ]
+    },
+    "python": "3.11.10",
+    "platform": "Linux-5.4.54-1.0.0.std7c.el7.2.x86_64-x86_64-with-glibc2.31",
+    "cpu_count": 128,
+    "available_cpus": 128,
+    "gpu": {
+      "index": "5",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "free": 81046,
+      "load": 0,
+      "driver": "535.54.03"
+    },
+    "gpu_av": "16.0.1"
+  },
+  "videos": 16,
+  "questions": 48,
+  "frames": 2550,
+  "minutes": 84.69216666666667,
+  "verified_012": 16,
+  "methods": {
+    "default": {
+      "coverage": {
+        "exact": 16,
+        "mismatch": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "eligible": true,
+      "speedups": {
+        "decode_sample": 1.0,
+        "rgb": 1.0,
+        "decode_to_rgb": 1.0
+      },
+      "matched_only": {
+        "baseline_s": {
+          "decode_sample": 266.82590340077877,
+          "rgb": 18.658217377960682,
+          "decode_to_rgb": 285.48412077873945
+        },
+        "measured_s": {
+          "decode_sample": 266.82590340077877,
+          "rgb": 18.658217377960682,
+          "decode_to_rgb": 285.48412077873945
+        },
+        "ratios": {
+          "decode_sample": 1.0,
+          "rgb": 1.0,
+          "decode_to_rgb": 1.0
+        },
+        "per_pass_input_speedup": [
+          1.0,
+          1.0
+        ],
+        "input_wins": 0,
+        "ci95": {
+          "decode_sample": [
+            1.0,
+            1.0
+          ],
+          "rgb": [
+            1.0,
+            1.0
+          ],
+          "decode_to_rgb": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "auto2": {
+      "coverage": {
+        "exact": 16,
+        "mismatch": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "eligible": true,
+      "speedups": {
+        "decode_sample": 1.1362879783330018,
+        "rgb": 0.9953360711769459,
+        "decode_to_rgb": 1.125867760734944
+      },
+      "matched_only": {
+        "baseline_s": {
+          "decode_sample": 266.82590340077877,
+          "rgb": 18.658217377960682,
+          "decode_to_rgb": 285.48412077873945
+        },
+        "measured_s": {
+          "decode_sample": 234.82242925092578,
+          "rgb": 18.745645735412836,
+          "decode_to_rgb": 253.56807498633862
+        },
+        "ratios": {
+          "decode_sample": 1.1362879783330018,
+          "rgb": 0.9953360711769459,
+          "decode_to_rgb": 1.125867760734944
+        },
+        "per_pass_input_speedup": [
+          1.125519269318692,
+          1.1262164071092473
+        ],
+        "input_wins": 10,
+        "ci95": {
+          "decode_sample": [
+            0.8957510778416793,
+            1.462348058091194
+          ],
+          "rgb": [
+            0.9641688711274499,
+            1.0304287560239513
+          ],
+          "decode_to_rgb": [
+            0.9022514963156325,
+            1.4265963648476092
+          ]
+        }
+      }
+    },
+    "auto4": {
+      "coverage": {
+        "exact": 16,
+        "mismatch": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "eligible": true,
+      "speedups": {
+        "decode_sample": 1.9949887298326905,
+        "rgb": 1.0075610358877798,
+        "decode_to_rgb": 1.8749005226923376
+      },
+      "matched_only": {
+        "baseline_s": {
+          "decode_sample": 266.82590340077877,
+          "rgb": 18.658217377960682,
+          "decode_to_rgb": 285.48412077873945
+        },
+        "measured_s": {
+          "decode_sample": 133.74807557091117,
+          "rgb": 18.51820059865713,
+          "decode_to_rgb": 152.2662761695683
+        },
+        "ratios": {
+          "decode_sample": 1.9949887298326905,
+          "rgb": 1.0075610358877798,
+          "decode_to_rgb": 1.8749005226923376
+        },
+        "per_pass_input_speedup": [
+          1.8717503958866921,
+          1.878060717709834
+        ],
+        "input_wins": 16,
+        "ci95": {
+          "decode_sample": [
+            1.5428595296489374,
+            2.635985606168328
+          ],
+          "rgb": [
+            0.9754005507194299,
+            1.046109632806324
+          ],
+          "decode_to_rgb": [
+            1.474990914268954,
+            2.4343857304828025
+          ]
+        }
+      }
+    },
+    "auto8": {
+      "coverage": {
+        "exact": 16,
+        "mismatch": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "eligible": true,
+      "speedups": {
+        "decode_sample": 3.241561036082911,
+        "rgb": 0.9962528345810769,
+        "decode_to_rgb": 2.825389050908624
+      },
+      "matched_only": {
+        "baseline_s": {
+          "decode_sample": 266.82590340077877,
+          "rgb": 18.658217377960682,
+          "decode_to_rgb": 285.48412077873945
+        },
+        "measured_s": {
+          "decode_sample": 82.31401489302516,
+          "rgb": 18.728395774960518,
+          "decode_to_rgb": 101.04241066798568
+        },
+        "ratios": {
+          "decode_sample": 3.241561036082911,
+          "rgb": 0.9962528345810769,
+          "decode_to_rgb": 2.825389050908624
+        },
+        "per_pass_input_speedup": [
+          2.8215097042382724,
+          2.82927839958801
+        ],
+        "input_wins": 16,
+        "ci95": {
+          "decode_sample": [
+            2.4686732755504925,
+            4.387322264482177
+          ],
+          "rgb": [
+            0.9620077789647532,
+            1.0350282950293312
+          ],
+          "decode_to_rgb": [
+            2.1930203014269067,
+            3.7345771215747496
+          ]
+        }
+      }
+    },
+    "nvdec": {
+      "coverage": {
+        "exact": 14,
+        "mismatch": 1,
+        "error": 1,
+        "skipped": 0
+      },
+      "eligible": false,
+      "speedups": null,
+      "diagnostic_not_rgb_exact": {
+        "videos": 15,
+        "decode_ratio": 1.1621135407793706,
+        "input_ratio": 1.1852777796653169
+      },
+      "matched_only": {
+        "baseline_s": {
+          "decode_sample": 244.64818021282554,
+          "rgb": 16.628799229860306,
+          "decode_to_rgb": 261.27697944268584
+        },
+        "measured_s": {
+          "decode_sample": 205.82408104091883,
+          "rgb": 9.68966194242239,
+          "decode_to_rgb": 215.51374298334122
+        },
+        "ratios": {
+          "decode_sample": 1.1886275841755771,
+          "rgb": 1.7161382232601554,
+          "decode_to_rgb": 1.2123448640715317
+        },
+        "per_pass_input_speedup": [
+          1.207711644637225,
+          1.2170143106389713
+        ],
+        "input_wins": 8,
+        "ci95": {
+          "decode_sample": [
+            0.8872363702286058,
+            1.6055569667312166
+          ],
+          "rgb": [
+            1.6293684571590599,
+            1.8115492131616684
+          ],
+          "decode_to_rgb": [
+            0.9257925851732937,
+            1.6103835297538145
+          ]
+        }
+      }
+    }
+  },
+  "fastest_exact": "auto8",
+  "details": [
+    {
+      "index": 139,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "h264",
+        "size": [
+          1280,
+          720
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "b0ce6147240121dde2da404a2edd035cbbad8fa9b86f96489e6f5826d546628d",
+      "trials": [
+        {
+          "decode_s": 3.3169975355267525,
+          "rgb_s": 0.14289557188749313,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 25
+        },
+        {
+          "decode_s": 1.8564736396074295,
+          "rgb_s": 0.14904425293207169,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 25
+        },
+        {
+          "decode_s": 1.033169612288475,
+          "rgb_s": 0.15457718819379807,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 25
+        },
+        {
+          "decode_s": 0.6232792660593987,
+          "rgb_s": 0.1434253305196762,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 25
+        },
+        {
+          "decode_s": 1.3403185904026031,
+          "rgb_s": 0.0718877762556076,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 25
+        },
+        {
+          "decode_s": 1.3159074559807777,
+          "rgb_s": 0.07227788865566254,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 25
+        },
+        {
+          "decode_s": 0.5963967964053154,
+          "rgb_s": 0.1477513685822487,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 25
+        },
+        {
+          "decode_s": 1.030950665473938,
+          "rgb_s": 0.15248774737119675,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 25
+        },
+        {
+          "decode_s": 1.8695740029215813,
+          "rgb_s": 0.15021966397762299,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 25
+        },
+        {
+          "decode_s": 3.326033964753151,
+          "rgb_s": 0.14961660653352737,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 25
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "h264",
+        "size": [
+          1280,
+          720
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "665abe504bfb9bfb538a04fffb215df4807270ad457cdfef1a3cc4ee498959cc",
+      "trials": [
+        {
+          "decode_s": 2.418681353330612,
+          "rgb_s": 0.391924686729908,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 63
+        },
+        {
+          "decode_s": 1.4425576031208038,
+          "rgb_s": 0.35722044110298157,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 63
+        },
+        {
+          "decode_s": 0.9156005010008812,
+          "rgb_s": 0.3562430813908577,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 63
+        },
+        {
+          "decode_s": 3.655636638402939,
+          "rgb_s": 0.1707402467727661,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 63
+        },
+        {
+          "decode_s": 4.297110930085182,
+          "rgb_s": 0.32348282635211945,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 63
+        },
+        {
+          "decode_s": 4.461310096085072,
+          "rgb_s": 0.37032846361398697,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 63
+        },
+        {
+          "decode_s": 3.7529934868216515,
+          "rgb_s": 0.1755748614668846,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 63
+        },
+        {
+          "decode_s": 0.8859234750270844,
+          "rgb_s": 0.3463429883122444,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 63
+        },
+        {
+          "decode_s": 1.4469096511602402,
+          "rgb_s": 0.3506866320967674,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 63
+        },
+        {
+          "decode_s": 2.4231071770191193,
+          "rgb_s": 0.3937079682946205,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 63
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "h264",
+        "size": [
+          1280,
+          720
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "4628d658310b65565c065c1e400a3c223f93421fa1d212428437f989e1ae38b3",
+      "trials": [
+        {
+          "decode_s": 3.3278117924928665,
+          "rgb_s": 0.5996407195925713,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 104
+        },
+        {
+          "decode_s": 1.8986434414982796,
+          "rgb_s": 0.5937232375144958,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 104
+        },
+        {
+          "decode_s": 7.7511416375637054,
+          "rgb_s": 0.636549562215805,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 104
+        },
+        {
+          "decode_s": 11.99954716861248,
+          "rgb_s": 0.5511733442544937,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 104
+        },
+        {
+          "decode_s": 6.42996221780777,
+          "rgb_s": 0.6074863448739052,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 104
+        },
+        {
+          "decode_s": 6.508221700787544,
+          "rgb_s": 0.6015984863042831,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 104
+        },
+        {
+          "decode_s": 12.065805993974209,
+          "rgb_s": 0.617809921503067,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 104
+        },
+        {
+          "decode_s": 7.222016878426075,
+          "rgb_s": 0.2924809604883194,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 104
+        },
+        {
+          "decode_s": 1.9456226378679276,
+          "rgb_s": 0.6178172081708908,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 104
+        },
+        {
+          "decode_s": 3.3783457279205322,
+          "rgb_s": 0.5712331682443619,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 104
+        }
+      ]
+    },
+    {
+      "index": 137,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "h264",
+        "size": [
+          1280,
+          720
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "6bfef787977573699b5d9be8b2905a46a38d52fb39af451b87357805d68f799b",
+      "trials": [
+        {
+          "decode_s": 6.683237336575985,
+          "rgb_s": 0.7584634199738503,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 145
+        },
+        {
+          "decode_s": 15.123195447027683,
+          "rgb_s": 0.4179358556866646,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 145
+        },
+        {
+          "decode_s": 29.24840658158064,
+          "rgb_s": 0.718401126563549,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 145
+        },
+        {
+          "decode_s": 20.564206011593342,
+          "rgb_s": 0.7253182902932167,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 145
+        },
+        {
+          "decode_s": 11.433532372117043,
+          "rgb_s": 0.7853066250681877,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 145
+        },
+        {
+          "decode_s": 11.425323709845543,
+          "rgb_s": 0.7353624254465103,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 145
+        },
+        {
+          "decode_s": 20.520080752670765,
+          "rgb_s": 0.809803880751133,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 145
+        },
+        {
+          "decode_s": 29.18637754768133,
+          "rgb_s": 0.7122447937726974,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 145
+        },
+        {
+          "decode_s": 15.025432638823986,
+          "rgb_s": 0.4153454974293709,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 145
+        },
+        {
+          "decode_s": 6.6676312536001205,
+          "rgb_s": 0.7668416500091553,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 145
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "h264",
+        "size": [
+          1280,
+          720
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "a6a8d1be03a61e6e01063c793a7397ed05551ef237e0999fff680f3f3f01b987",
+      "trials": [
+        {
+          "decode_s": 15.262599766254425,
+          "rgb_s": 0.6663119047880173,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 243
+        },
+        {
+          "decode_s": 29.379690162837505,
+          "rgb_s": 1.192479945719242,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 243
+        },
+        {
+          "decode_s": 17.886224672198296,
+          "rgb_s": 1.2399181500077248,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 243
+        },
+        {
+          "decode_s": 9.831973508000374,
+          "rgb_s": 1.2271125242114067,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 243
+        },
+        {
+          "decode_s": 5.79975102096796,
+          "rgb_s": 1.3148459643125534,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 243
+        },
+        {
+          "decode_s": 5.828432127833366,
+          "rgb_s": 1.2059164568781853,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 243
+        },
+        {
+          "decode_s": 9.835848480463028,
+          "rgb_s": 1.203515186905861,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 243
+        },
+        {
+          "decode_s": 17.94841694831848,
+          "rgb_s": 1.170216366648674,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 243
+        },
+        {
+          "decode_s": 29.431444823741913,
+          "rgb_s": 1.245604246854782,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 243
+        },
+        {
+          "decode_s": 15.242366805672646,
+          "rgb_s": 0.6534457504749298,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 243
+        }
+      ]
+    },
+    {
+      "index": 148,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "h264",
+        "size": [
+          1280,
+          720
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "8bfa8ebc11800ac19f97db4e3eb80cc4506ac9a79ae7408316a180d10cc1b118",
+      "trials": [
+        {
+          "decode_s": 44.954217702150345,
+          "rgb_s": 2.0964911207556725,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 423
+        },
+        {
+          "decode_s": 24.174841724336147,
+          "rgb_s": 2.0197486504912376,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 423
+        },
+        {
+          "decode_s": 12.887563452124596,
+          "rgb_s": 1.972426287829876,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 423
+        },
+        {
+          "decode_s": 7.353872060775757,
+          "rgb_s": 2.1280555427074432,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 423
+        },
+        {
+          "decode_s": 26.345319017767906,
+          "rgb_s": 1.1622317433357239,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 423
+        },
+        {
+          "decode_s": 26.246603295207024,
+          "rgb_s": 1.1366458535194397,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 423
+        },
+        {
+          "decode_s": 7.248664945363998,
+          "rgb_s": 1.935986615717411,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 423
+        },
+        {
+          "decode_s": 12.704846411943436,
+          "rgb_s": 1.9425707459449768,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 423
+        },
+        {
+          "decode_s": 24.18442252278328,
+          "rgb_s": 2.015230931341648,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 423
+        },
+        {
+          "decode_s": 44.760476782917976,
+          "rgb_s": 2.147005222737789,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 423
+        }
+      ]
+    },
+    {
+      "index": 273,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "vp9",
+        "size": [
+          1920,
+          1440
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "1dbdc4fc39b67fe130e8c79154ca1b86b42017ed72daab346afd9d8c472a603e",
+      "trials": [
+        {
+          "decode_s": 8.470412023365498,
+          "rgb_s": 0.7091381847858429,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 56
+        },
+        {
+          "decode_s": 4.919464215636253,
+          "rgb_s": 0.7374423071742058,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 56
+        },
+        {
+          "decode_s": 3.0528348088264465,
+          "rgb_s": 0.7529458627104759,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 56
+        },
+        {
+          "decode_s": 8.991816282272339,
+          "rgb_s": 0.44194845110177994,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 56
+        },
+        {
+          "decode_s": 6.350165754556656,
+          "rgb_s": 0.7228291109204292,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 56
+        },
+        {
+          "decode_s": 6.452374763786793,
+          "rgb_s": 0.7041471004486084,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 56
+        },
+        {
+          "decode_s": 8.919642485678196,
+          "rgb_s": 0.4425170570611954,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 56
+        },
+        {
+          "decode_s": 3.0505366176366806,
+          "rgb_s": 0.656545601785183,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 56
+        },
+        {
+          "decode_s": 4.892467103898525,
+          "rgb_s": 0.7167590856552124,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 56
+        },
+        {
+          "decode_s": 8.544378206133842,
+          "rgb_s": 0.743384376168251,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 56
+        }
+      ]
+    },
+    {
+      "index": 274,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "vp9",
+        "size": [
+          1440,
+          1080
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv444p"
+      },
+      "last_prefix": "4b06e98cf806a4e742fa642ca12b33837a8d65c34f35a20a7b2c3bc5df0ca4a1",
+      "trials": [
+        {
+          "decode_s": 8.91106516867876,
+          "rgb_s": 1.048000805079937,
+          "formats": [
+            "yuv444p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1440,
+              1080
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv444p"
+          },
+          "repeat": 0,
+          "n": 101
+        },
+        {
+          "decode_s": 6.031151674687862,
+          "rgb_s": 1.0477223619818687,
+          "formats": [
+            "yuv444p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1440,
+              1080
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv444p"
+          },
+          "repeat": 0,
+          "n": 101
+        },
+        {
+          "method": "nvdec",
+          "error": "exit=1 13-decode/decode013.py\", line 29, in configured\n    for frame in container.decode(video):\n  File \"av/container/input.pyx\", line 216, in decode\n  File \"av/packet.py\", line 257, in av.packet.Packet.decode\n  File \"av/video/stream.py\", line 42, in av.video.stream.VideoStream.decode\n    \n  File \"av/video/stream.py\", line 51, in av.video.stream.VideoStream.decode\n    def before(stamp):\n  File \"av/codec/context.pyx\", line 447, in av.codec.context.CodecContext.decode\n  File \"av/codec/context.pyx\", line 339, in av.codec.context.CodecContext._send_packet_and_recv\n  File \"av/error.pyx\", line 424, in av.error.err_check\nav.error.PermissionError: [Errno 1] Operation not permitted: 'avcodec_send_packet()'\n",
+          "repeat": 0
+        },
+        {
+          "decode_s": 11.581301964819431,
+          "rgb_s": 1.2703571394085884,
+          "formats": [
+            "yuv444p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1440,
+              1080
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv444p"
+          },
+          "repeat": 0,
+          "n": 101
+        },
+        {
+          "decode_s": 14.433492749929428,
+          "rgb_s": 1.041238211095333,
+          "formats": [
+            "yuv444p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1440,
+              1080
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv444p"
+          },
+          "repeat": 0,
+          "n": 101
+        },
+        {
+          "decode_s": 14.455656915903091,
+          "rgb_s": 1.0553830340504646,
+          "formats": [
+            "yuv444p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1440,
+              1080
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv444p"
+          },
+          "repeat": 1,
+          "n": 101
+        },
+        {
+          "decode_s": 11.575681492686272,
+          "rgb_s": 1.2170383110642433,
+          "formats": [
+            "yuv444p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1440,
+              1080
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv444p"
+          },
+          "repeat": 1,
+          "n": 101
+        },
+        {
+          "method": "nvdec",
+          "error": "exit=1 13-decode/decode013.py\", line 29, in configured\n    for frame in container.decode(video):\n  File \"av/container/input.pyx\", line 216, in decode\n  File \"av/packet.py\", line 257, in av.packet.Packet.decode\n  File \"av/video/stream.py\", line 42, in av.video.stream.VideoStream.decode\n    \n  File \"av/video/stream.py\", line 51, in av.video.stream.VideoStream.decode\n    def before(stamp):\n  File \"av/codec/context.pyx\", line 447, in av.codec.context.CodecContext.decode\n  File \"av/codec/context.pyx\", line 339, in av.codec.context.CodecContext._send_packet_and_recv\n  File \"av/error.pyx\", line 424, in av.error.err_check\nav.error.PermissionError: [Errno 1] Operation not permitted: 'avcodec_send_packet()'\n",
+          "repeat": 1
+        },
+        {
+          "decode_s": 5.955828808248043,
+          "rgb_s": 1.030716747045517,
+          "formats": [
+            "yuv444p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1440,
+              1080
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv444p"
+          },
+          "repeat": 1,
+          "n": 101
+        },
+        {
+          "decode_s": 8.78691478073597,
+          "rgb_s": 1.0546069964766502,
+          "formats": [
+            "yuv444p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1440,
+              1080
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv444p"
+          },
+          "repeat": 1,
+          "n": 101
+        }
+      ]
+    },
+    {
+      "index": 318,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "vp9",
+        "size": [
+          1920,
+          1440
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "118aa7c1fbad9872f6bb94b6b1ded37beb269563819443c414291d53e1e68ce0",
+      "trials": [
+        {
+          "decode_s": 6.912504628300667,
+          "rgb_s": 1.8906558230519295,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 140
+        },
+        {
+          "decode_s": 21.6935173869133,
+          "rgb_s": 1.0981934890151024,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 140
+        },
+        {
+          "decode_s": 14.675005123019218,
+          "rgb_s": 1.7374273613095284,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 140
+        },
+        {
+          "decode_s": 18.708704225718975,
+          "rgb_s": 1.8466615974903107,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 140
+        },
+        {
+          "decode_s": 10.784541502594948,
+          "rgb_s": 1.8539043366909027,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 140
+        },
+        {
+          "decode_s": 10.781217701733112,
+          "rgb_s": 1.8725938722491264,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 140
+        },
+        {
+          "decode_s": 18.70124849677086,
+          "rgb_s": 1.8525910899043083,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 140
+        },
+        {
+          "decode_s": 14.730598464608192,
+          "rgb_s": 1.7394382134079933,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 140
+        },
+        {
+          "decode_s": 21.410203486680984,
+          "rgb_s": 1.11298069357872,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 140
+        },
+        {
+          "decode_s": 6.978625312447548,
+          "rgb_s": 1.896013580262661,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 140
+        }
+      ]
+    },
+    {
+      "index": 248,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "vp9",
+        "size": [
+          1920,
+          1440
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "6529f3edf3db6c5e0f1ac9d0289a5cf3eedb6e554fcc9e7a7ad3b681ca4d0340",
+      "trials": [
+        {
+          "decode_s": 28.732770539820194,
+          "rgb_s": 1.387477569282055,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 181
+        },
+        {
+          "decode_s": 22.58899085968733,
+          "rgb_s": 2.246917851269245,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 181
+        },
+        {
+          "decode_s": 33.44641438871622,
+          "rgb_s": 2.3942728862166405,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 181
+        },
+        {
+          "decode_s": 20.349268853664398,
+          "rgb_s": 2.397166609764099,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 181
+        },
+        {
+          "decode_s": 11.98468803614378,
+          "rgb_s": 2.356966994702816,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 181
+        },
+        {
+          "decode_s": 11.950397744774818,
+          "rgb_s": 2.3487854972481728,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 181
+        },
+        {
+          "decode_s": 20.30312157422304,
+          "rgb_s": 2.298921898007393,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 181
+        },
+        {
+          "decode_s": 33.347353897988796,
+          "rgb_s": 2.427526168525219,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 181
+        },
+        {
+          "decode_s": 22.714691571891308,
+          "rgb_s": 2.3859948366880417,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 181
+        },
+        {
+          "decode_s": 28.8109944537282,
+          "rgb_s": 1.4207042306661606,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 181
+        }
+      ]
+    },
+    {
+      "index": 174,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "vp9",
+        "size": [
+          1920,
+          1080
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "8e3a2760b37729121cb9114bb655d84d4aa8095973f886b1299690f68be03a72",
+      "trials": [
+        {
+          "decode_s": 16.848428443074226,
+          "rgb_s": 2.101606637239456,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1080
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 207
+        },
+        {
+          "decode_s": 27.24285738170147,
+          "rgb_s": 2.15851129591465,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1080
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 207
+        },
+        {
+          "decode_s": 15.590492747724056,
+          "rgb_s": 2.1674112007021904,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1080
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 207
+        },
+        {
+          "decode_s": 10.192757986485958,
+          "rgb_s": 2.2324417904019356,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1080
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 207
+        },
+        {
+          "decode_s": 25.70756796747446,
+          "rgb_s": 1.2091403305530548,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1080
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 207
+        },
+        {
+          "decode_s": 25.76314940303564,
+          "rgb_s": 1.2075270041823387,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1080
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 207
+        },
+        {
+          "decode_s": 10.274499885737896,
+          "rgb_s": 2.204657904803753,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1080
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 207
+        },
+        {
+          "decode_s": 15.654972270131111,
+          "rgb_s": 2.142099067568779,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1080
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 207
+        },
+        {
+          "decode_s": 27.13153938949108,
+          "rgb_s": 2.1394318863749504,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1080
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 207
+        },
+        {
+          "decode_s": 16.90134497731924,
+          "rgb_s": 1.9522185027599335,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1080
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 207
+        }
+      ]
+    },
+    {
+      "index": 192,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "vp9",
+        "size": [
+          1920,
+          1440
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "e6f1f369c5012edf7accdb9ec28445a66ca3453b1ccf3348670b37a576cfc0fb",
+      "trials": [
+        {
+          "decode_s": 33.91573668271303,
+          "rgb_s": 2.965376377105713,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 234
+        },
+        {
+          "decode_s": 19.550859361886978,
+          "rgb_s": 3.0021938532590866,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 234
+        },
+        {
+          "decode_s": 12.58782559633255,
+          "rgb_s": 3.0732529163360596,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 234
+        },
+        {
+          "decode_s": 36.696044988930225,
+          "rgb_s": 1.8326895013451576,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 234
+        },
+        {
+          "decode_s": 26.423673175275326,
+          "rgb_s": 3.069679044187069,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 234
+        },
+        {
+          "decode_s": 25.839290127158165,
+          "rgb_s": 3.0755953416228294,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 234
+        },
+        {
+          "decode_s": 36.44661299884319,
+          "rgb_s": 1.7837537378072739,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 234
+        },
+        {
+          "decode_s": 12.595472633838654,
+          "rgb_s": 3.078737787902355,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 234
+        },
+        {
+          "decode_s": 19.448986493051052,
+          "rgb_s": 3.1745986342430115,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 234
+        },
+        {
+          "decode_s": 33.81628243625164,
+          "rgb_s": 3.105559229850769,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "vp9",
+            "size": [
+              1920,
+              1440
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 234
+        }
+      ]
+    },
+    {
+      "index": 496,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "h264",
+        "size": [
+          1280,
+          720
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "51a142cdcd8575deb517fd8a936917fea46f399c81199c7f31b5c2d3cdc2f354",
+      "trials": [
+        {
+          "decode_s": 3.440175011754036,
+          "rgb_s": 0.500342920422554,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 91
+        },
+        {
+          "decode_s": 1.9746409505605698,
+          "rgb_s": 0.5583957359194756,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 91
+        },
+        {
+          "decode_s": 5.197202131152153,
+          "rgb_s": 0.2574127987027168,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 91
+        },
+        {
+          "decode_s": 11.971774086356163,
+          "rgb_s": 0.5395807772874832,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 91
+        },
+        {
+          "decode_s": 6.456015646457672,
+          "rgb_s": 0.5565615147352219,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 91
+        },
+        {
+          "decode_s": 6.395623780786991,
+          "rgb_s": 0.5481032803654671,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 91
+        },
+        {
+          "decode_s": 11.915946185588837,
+          "rgb_s": 0.5006056055426598,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 91
+        },
+        {
+          "decode_s": 5.1684006452560425,
+          "rgb_s": 0.30603764951229095,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 91
+        },
+        {
+          "decode_s": 1.9787810891866684,
+          "rgb_s": 0.5323658436536789,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 91
+        },
+        {
+          "decode_s": 3.351662077009678,
+          "rgb_s": 0.5316811725497246,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 91
+        }
+      ]
+    },
+    {
+      "index": 498,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "h264",
+        "size": [
+          1280,
+          720
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "9be3f57f5fdde57356cea2707cf696c16ecd04c28dcbf6104f969acac44ae7b1",
+      "trials": [
+        {
+          "decode_s": 3.8241343200206757,
+          "rgb_s": 0.969750702381134,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 184
+        },
+        {
+          "decode_s": 9.509256415069103,
+          "rgb_s": 0.513660691678524,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 184
+        },
+        {
+          "decode_s": 22.301947832107544,
+          "rgb_s": 1.1186179742217064,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 184
+        },
+        {
+          "decode_s": 12.66612584143877,
+          "rgb_s": 1.0336977317929268,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 184
+        },
+        {
+          "decode_s": 6.7221502512693405,
+          "rgb_s": 1.0048317834734917,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 184
+        },
+        {
+          "decode_s": 6.737705960869789,
+          "rgb_s": 0.9861658662557602,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 184
+        },
+        {
+          "decode_s": 12.567271038889885,
+          "rgb_s": 1.12295800447464,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 184
+        },
+        {
+          "decode_s": 22.430834755301476,
+          "rgb_s": 1.0726094767451286,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 184
+        },
+        {
+          "decode_s": 9.398775935173035,
+          "rgb_s": 0.48048634082078934,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 184
+        },
+        {
+          "decode_s": 3.946888193488121,
+          "rgb_s": 1.031900778412819,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              1280,
+              720
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 184
+        }
+      ]
+    },
+    {
+      "index": 367,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "mpeg4",
+        "size": [
+          854,
+          480
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "f50d3d6e5c2a9ba8b1cd4353c75c2d0435bcf3d5cf4820559d01b57c13bdaf22",
+      "trials": [
+        {
+          "decode_s": 13.844977982342243,
+          "rgb_s": 0.47054940462112427,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "mpeg4",
+            "size": [
+              854,
+              480
+            ],
+            "threads": 1,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "mismatch": "RGB at 0, PTS=0.0",
+          "n": 343
+        },
+        {
+          "decode_s": 10.538722656667233,
+          "rgb_s": 0.7767570912837982,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "mpeg4",
+            "size": [
+              854,
+              480
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 343
+        },
+        {
+          "decode_s": 6.148371733725071,
+          "rgb_s": 0.751238577067852,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "mpeg4",
+            "size": [
+              854,
+              480
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 343
+        },
+        {
+          "decode_s": 3.6236269921064377,
+          "rgb_s": 0.7337000221014023,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "mpeg4",
+            "size": [
+              854,
+              480
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 343
+        },
+        {
+          "decode_s": 2.3452075868844986,
+          "rgb_s": 0.7218354269862175,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "mpeg4",
+            "size": [
+              854,
+              480
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 343
+        },
+        {
+          "decode_s": 2.3883842900395393,
+          "rgb_s": 0.7370745614171028,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "mpeg4",
+            "size": [
+              854,
+              480
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 343
+        },
+        {
+          "decode_s": 3.6338761523365974,
+          "rgb_s": 0.7422847896814346,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "mpeg4",
+            "size": [
+              854,
+              480
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 343
+        },
+        {
+          "decode_s": 6.000862017273903,
+          "rgb_s": 0.7469321265816689,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "mpeg4",
+            "size": [
+              854,
+              480
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 343
+        },
+        {
+          "decode_s": 10.659740261733532,
+          "rgb_s": 0.7946837544441223,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "mpeg4",
+            "size": [
+              854,
+              480
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 343
+        },
+        {
+          "decode_s": 13.788225680589676,
+          "rgb_s": 0.9498255103826523,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "mpeg4",
+            "size": [
+              854,
+              480
+            ],
+            "threads": 1,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "mismatch": "RGB at 0, PTS=0.0",
+          "n": 343
+        }
+      ]
+    },
+    {
+      "index": 452,
+      "history": "all_question_prefixes",
+      "info": {
+        "codec": "h264",
+        "size": [
+          480,
+          360
+        ],
+        "threads": 0,
+        "thread_type": "SLICE",
+        "hardware": false,
+        "av": "13.1.0",
+        "source_format": "yuv420p"
+      },
+      "last_prefix": "f4bfecef8a2a062da5231b165518a2f3d15dfbbde37d5bf11e14d4dba7c3877c",
+      "trials": [
+        {
+          "decode_s": 0.362904317677021,
+          "rgb_s": 0.011610321700572968,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              480,
+              360
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 10
+        },
+        {
+          "decode_s": 0.20671804249286652,
+          "rgb_s": 0.009062379598617554,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              480,
+              360
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 10
+        },
+        {
+          "decode_s": 0.10994074493646622,
+          "rgb_s": 0.00974845141172409,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              480,
+              360
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 10
+        },
+        {
+          "decode_s": 0.08321535587310791,
+          "rgb_s": 0.01043158769607544,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              480,
+              360
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 10
+        },
+        {
+          "decode_s": 0.473649337887764,
+          "rgb_s": 0.006796546280384064,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              480,
+              360
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 0,
+          "n": 10
+        },
+        {
+          "decode_s": 0.4450259655714035,
+          "rgb_s": 0.006569892168045044,
+          "formats": [
+            "nv12"
+          ],
+          "method": "nvdec",
+          "info": {
+            "codec": "h264",
+            "size": [
+              480,
+              360
+            ],
+            "threads": 16,
+            "thread_type": "ThreadType.SLICE",
+            "hardware": true,
+            "av": "16.0.1",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 10
+        },
+        {
+          "decode_s": 0.07259940356016159,
+          "rgb_s": 0.010181181132793427,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto8",
+          "info": {
+            "codec": "h264",
+            "size": [
+              480,
+              360
+            ],
+            "threads": 8,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 10
+        },
+        {
+          "decode_s": 0.12480919063091278,
+          "rgb_s": 0.009807832539081573,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto4",
+          "info": {
+            "codec": "h264",
+            "size": [
+              480,
+              360
+            ],
+            "threads": 4,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 10
+        },
+        {
+          "decode_s": 0.20558088272809982,
+          "rgb_s": 0.00944584608078003,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "auto2",
+          "info": {
+            "codec": "h264",
+            "size": [
+              480,
+              360
+            ],
+            "threads": 2,
+            "thread_type": "AUTO",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 10
+        },
+        {
+          "decode_s": 0.3609706982970238,
+          "rgb_s": 0.0111871138215065,
+          "formats": [
+            "yuv420p"
+          ],
+          "method": "default",
+          "info": {
+            "codec": "h264",
+            "size": [
+              480,
+              360
+            ],
+            "threads": 0,
+            "thread_type": "SLICE",
+            "hardware": false,
+            "av": "13.1.0",
+            "source_format": "yuv420p"
+          },
+          "repeat": 1,
+          "n": 10
+        }
+      ]
+    }
+  ]
+}
