@@ -9,6 +9,7 @@
 | LLaVA-OneVision Qwen2 7B OV | 主模型 | [模型卡](https://huggingface.co/llava-hf/llava-onevision-qwen2-7b-ov-hf) | `assets/models/llava-onevision-qwen2-7b-ov-hf/` | 锁定 0d506805 |
 | StreamingBench | 500 个视频，2,500 道实时视觉选择题 | [官方项目](https://streamingbench.github.io/) | `assets/datasets/streamingbench/` | 标注与视频锁定 48872fa7 |
 | OVO-Bench | 用 9 个任务的 1,468 道选择题验证 | [官方项目](https://joeleelyf.github.io/OVO-Bench/) | `assets/datasets/ovo-bench/` | 视频 fec29e33，标注 c34093f9 |
+| 013 解码子集 | 从 012 按来源及前缀长度选取 16 个原视频，不需要模型权重 | [选取及校验协议](../exp/013-decode/README.md) | 复用 `assets/datasets/ovo-bench/`，可选 NVDEC 解码依赖位于 `assets/runs/013/deps/` | CPU 使用公共 PyAV 13.1.0，NVDEC 子进程使用单独的 PyAV 16.0.1，运行时登记 |
 | TAP-Vid | 可选的运动匹配定位诊断 | [官方仓库](https://github.com/google-deepmind/tapnet) | `assets/datasets/tap-vid/` | 按需准备，届时记录使用的子集和版本 |
 | FluxMem 官方记忆模块 | 011 复用主模型和 OVO-Bench，仅取 fluxmem.py 与 utils.py | [官方仓库](https://github.com/ShareLab-SII/FluxMem/tree/6fdbf65b6f2af1a94ca41d542be5be86a565d338/models/qwen2-5-vl/src/qwen2_5_vl_fluxmem) | `assets/upstream/fluxmem/6fdbf65b6f2af1a94ca41d542be5be86a565d338/` | 按[文件哈希](../exp/011-fluxmem/upstream.json)校验，服务器运行时登记 |
 
