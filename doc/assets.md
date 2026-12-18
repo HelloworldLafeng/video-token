@@ -13,6 +13,7 @@
 | 014 全量 AUTO-8 | 复用 007/011 官方模块、公共 OneVision 7B 和 512 个 OVO 原视频 | [验证与测速协议](../exp/014-auto8/README.md) | `assets/runs/014/` | PyAV 13.1.0，验证记录及逐方法逐视频断点留在服务器，不缓存 RGB 视频 |
 | 015 比例对照 | 读取 014 已核验的输入和 32+32 原始记录，仅新增 16+48 与 48+16 | [预算与排队方式](../exp/015-anchor-ratio/README.md) | `assets/runs/015/` | 无新模型和数据集，分组独立保存断点 |
 | 016 KeyDiff 空间覆盖 | 复用 001/002 的 OneVision 7B 和 StreamingBench 实时理解子集 | [记录格式](../exp/016-keydiff-coverage/README.md) | `assets/runs/016/` | 各视频保存预测、时间戳、逐窗选择及完整 16 帧块的网格计数，无需额外模型 |
+| 017 评分器对照 | 复用主模型和 016 的 StreamingBench 有效集 | [轨迹与绘图数据](../exp/017-keydiff-temporal/README.md) | `assets/runs/017/` | 服务器保留逐窗明细和预选帧，Git 回传统计与绘图用缩略图 |
 | TAP-Vid | 可选的运动匹配定位诊断 | [官方仓库](https://github.com/google-deepmind/tapnet) | `assets/datasets/tap-vid/` | 按需准备，届时记录使用的子集和版本 |
 | FluxMem 官方记忆模块 | 011 复用主模型和 OVO-Bench，仅取 fluxmem.py 与 utils.py | [官方仓库](https://github.com/ShareLab-SII/FluxMem/tree/6fdbf65b6f2af1a94ca41d542be5be86a565d338/models/qwen2-5-vl/src/qwen2_5_vl_fluxmem) | `assets/upstream/fluxmem/6fdbf65b6f2af1a94ca41d542be5be86a565d338/` | 按[文件哈希](../exp/011-fluxmem/upstream.json)校验，服务器运行时登记 |
 
