@@ -17,7 +17,7 @@
 | 013 | 保持逐题采样和 RGB 完全一致时，多线程及 NVDEC 对视频输入有多大加速？ | 已测 16 个视频，2,550 个采样帧 | [协议与入口](../exp/013-decode/README.md) | 见 013 服务器记录 |
 | 014 | 全量验证 AUTO-8 采样与 RGB 后，仅对五个主方法统一独立测速。 | 已通过全量验证并完成五方法测速 | [协议与入口](../exp/014-auto8/README.md) | 见 014 服务器记录 |
 | 015 | 固定每窗 64 个位置与逐帧配额，比较 Anchor / Oldest 的 16+48 和 48+16。复用 014 的 32+32，按同题准确率、翻转与独立耗时对照。 | 已完成两组新增比例，复用 014 对照 | [协议与入口](../exp/015-anchor-ratio/README.md) | 见 015 服务器记录 |
-| 016 | 用 KeyDiff 负余弦评分重新检验固定预算下的重要性排名、随机轮换与空间覆盖。 | 016 入口已实现，服务器未运行 | [协议与入口](../exp/016-keydiff-coverage/README.md) | 待验证（016） |
+| 016 | 用 KeyDiff 负余弦评分重新检验固定预算下的重要性排名、随机轮换与空间覆盖。 | 已评测 499 个视频、2,495 题 | [协议与入口](../exp/016-keydiff-coverage/README.md) | 见 016 服务器记录 |
 
 ## 001 锚点的空间与时间上下文
 
@@ -152,3 +152,4 @@
 - **问题**　共享前 32 个锚点和各帧预算后，继续取第 33–64 名是否优于固定随机、逐帧随机或最久未选优先？补充位置覆盖与问答表现如何对应？
 - **设置**　复用 002 的 StreamingBench 499 视频、2,495 题，排除 sample_332，BF16、2 FPS、每四帧保留 64 个位置。用末层 RoPE 后视觉 Key 的逐头原始均值方向计算负余弦，再平均头分数。Top-64 确定性读出一次，其他三组使用种子 42、43、44。原 001/002 的相邻 Key L2 结果单独保留。
 - **指标**　按视频配对重采样，报告平均准确率及差值。每个完整 16 帧块统计补充位置、全部位置、相对共享锚点的新增位置和 14×14 覆盖概率。导出折线图、热力图数据与逐题预测，逐窗选择和逐块计数保存在服务器。
+- 2026-12-18 UTC · streamingbench-excl332-keydiff-464647023a · Top-64 / Fixed / Fresh / Oldest 准确率（%）分别为 66.33 / 67.08 / 68.94 / 68.67 · 31118 个完整块 · [464647023a](../exp/016-keydiff-coverage/results/streamingbench-excl332-keydiff-464647023a.json) · [折线图](../exp/016-keydiff-coverage/results/streamingbench-excl332-keydiff-464647023a-points.csv) · [热力图](../exp/016-keydiff-coverage/results/streamingbench-excl332-keydiff-464647023a-heatmaps.csv) · [逐视频](../exp/016-keydiff-coverage/results/streamingbench-excl332-keydiff-464647023a-videos.npz)
