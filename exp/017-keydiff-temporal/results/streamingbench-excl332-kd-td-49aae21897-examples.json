@@ -1,0 +1,962 @@
+{
+  "sheet": "streamingbench-excl332-kd-td-49aae21897-examples.jpg",
+  "tile_px": 336,
+  "grid": [
+    14,
+    14
+  ],
+  "layout": "zero-based cell = 14*y+x; tile_xy = top-left pixel; sample_index starts at 0",
+  "frames": [
+    {
+      "video": "sample_213/video.mp4",
+      "sample_index": 236,
+      "pts_s": 118.0179,
+      "tile_xy": [
+        0,
+        0
+      ],
+      "keydiff_only": [
+        0,
+        2,
+        3,
+        5,
+        8,
+        14,
+        16,
+        19,
+        20,
+        47,
+        57,
+        71,
+        72,
+        87,
+        91,
+        96,
+        156,
+        169
+      ],
+      "temporal_only": [
+        74,
+        145,
+        147,
+        157,
+        160,
+        161,
+        172,
+        173,
+        180,
+        190,
+        194
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_213/video.mp4",
+      "sample_index": 237,
+      "pts_s": 118.5184,
+      "tile_xy": [
+        336,
+        0
+      ],
+      "keydiff_only": [
+        20,
+        47,
+        57
+      ],
+      "temporal_only": [
+        145,
+        147,
+        160,
+        161,
+        163,
+        171,
+        172,
+        188
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_213/video.mp4",
+      "sample_index": 238,
+      "pts_s": 119.0189,
+      "tile_xy": [
+        672,
+        0
+      ],
+      "keydiff_only": [
+        3,
+        44,
+        71,
+        72,
+        73
+      ],
+      "temporal_only": [
+        119,
+        148,
+        149,
+        159,
+        162,
+        176,
+        177,
+        191
+      ],
+      "shared": [
+        74
+      ]
+    },
+    {
+      "video": "sample_213/video.mp4",
+      "sample_index": 239,
+      "pts_s": 119.5194,
+      "tile_xy": [
+        1008,
+        0
+      ],
+      "keydiff_only": [
+        45,
+        61,
+        74,
+        75,
+        160
+      ],
+      "temporal_only": [
+        36,
+        91,
+        172,
+        191
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_262/video.mp4",
+      "sample_index": 336,
+      "pts_s": 168.0,
+      "tile_xy": [
+        0,
+        336
+      ],
+      "keydiff_only": [
+        0,
+        1,
+        4,
+        10,
+        11,
+        13,
+        15,
+        29,
+        30,
+        35,
+        64,
+        68,
+        134,
+        146,
+        147,
+        184,
+        186,
+        189
+      ],
+      "temporal_only": [
+        71,
+        72,
+        73,
+        105,
+        109
+      ],
+      "shared": [
+        104
+      ]
+    },
+    {
+      "video": "sample_262/video.mp4",
+      "sample_index": 337,
+      "pts_s": 168.52,
+      "tile_xy": [
+        336,
+        336
+      ],
+      "keydiff_only": [
+        0,
+        33,
+        62,
+        173,
+        181
+      ],
+      "temporal_only": [
+        32,
+        42,
+        70,
+        84,
+        85,
+        95,
+        103,
+        104,
+        106,
+        112
+      ],
+      "shared": [
+        48
+      ]
+    },
+    {
+      "video": "sample_262/video.mp4",
+      "sample_index": 338,
+      "pts_s": 169.0,
+      "tile_xy": [
+        672,
+        336
+      ],
+      "keydiff_only": [
+        30,
+        34,
+        187
+      ],
+      "temporal_only": [
+        42,
+        43,
+        46,
+        85,
+        92,
+        104,
+        111
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_262/video.mp4",
+      "sample_index": 339,
+      "pts_s": 169.52,
+      "tile_xy": [
+        1008,
+        336
+      ],
+      "keydiff_only": [
+        31,
+        41,
+        187
+      ],
+      "temporal_only": [
+        34,
+        64,
+        70,
+        74,
+        94,
+        114,
+        119
+      ],
+      "shared": [
+        100
+      ]
+    },
+    {
+      "video": "sample_317/video.mp4",
+      "sample_index": 428,
+      "pts_s": 214.0138,
+      "tile_xy": [
+        0,
+        672
+      ],
+      "keydiff_only": [
+        0,
+        27,
+        69,
+        87,
+        101,
+        105,
+        106,
+        118,
+        119,
+        133,
+        184,
+        195
+      ],
+      "temporal_only": [
+        4,
+        15,
+        31,
+        35,
+        59,
+        61,
+        102,
+        103,
+        114,
+        130,
+        150,
+        177
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_317/video.mp4",
+      "sample_index": 429,
+      "pts_s": 214.5143,
+      "tile_xy": [
+        336,
+        672
+      ],
+      "keydiff_only": [
+        105,
+        109,
+        118,
+        119,
+        171
+      ],
+      "temporal_only": [
+        4,
+        21,
+        35,
+        61,
+        87,
+        88,
+        101,
+        115
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_317/video.mp4",
+      "sample_index": 430,
+      "pts_s": 215.0148,
+      "tile_xy": [
+        672,
+        672
+      ],
+      "keydiff_only": [
+        27,
+        118,
+        119,
+        132,
+        146,
+        169
+      ],
+      "temporal_only": [
+        19,
+        29,
+        58,
+        75,
+        88,
+        90,
+        181
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_317/video.mp4",
+      "sample_index": 431,
+      "pts_s": 215.5153,
+      "tile_xy": [
+        1008,
+        672
+      ],
+      "keydiff_only": [
+        104,
+        106,
+        118,
+        119,
+        132,
+        175,
+        178,
+        192
+      ],
+      "temporal_only": [
+        57,
+        85,
+        113,
+        143
+      ],
+      "shared": [
+        99
+      ]
+    },
+    {
+      "video": "sample_62/video.mp4",
+      "sample_index": 484,
+      "pts_s": 242.0,
+      "tile_xy": [
+        0,
+        1008
+      ],
+      "keydiff_only": [
+        11,
+        18,
+        39,
+        60,
+        102,
+        127,
+        178,
+        180,
+        183,
+        194
+      ],
+      "temporal_only": [
+        82,
+        97,
+        107,
+        109
+      ],
+      "shared": [
+        67,
+        81
+      ]
+    },
+    {
+      "video": "sample_62/video.mp4",
+      "sample_index": 485,
+      "pts_s": 242.5,
+      "tile_xy": [
+        336,
+        1008
+      ],
+      "keydiff_only": [
+        24,
+        56,
+        71,
+        152,
+        160,
+        178,
+        194
+      ],
+      "temporal_only": [
+        67,
+        81,
+        94,
+        108,
+        120,
+        148,
+        161,
+        176,
+        177
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_62/video.mp4",
+      "sample_index": 486,
+      "pts_s": 243.0,
+      "tile_xy": [
+        672,
+        1008
+      ],
+      "keydiff_only": [
+        57,
+        71,
+        137,
+        178,
+        194
+      ],
+      "temporal_only": [
+        123,
+        130,
+        144,
+        158,
+        160,
+        161,
+        174,
+        188
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_62/video.mp4",
+      "sample_index": 487,
+      "pts_s": 243.5,
+      "tile_xy": [
+        1008,
+        1008
+      ],
+      "keydiff_only": [
+        56,
+        127,
+        166,
+        171,
+        186,
+        194
+      ],
+      "temporal_only": [
+        91,
+        120,
+        130,
+        135,
+        161,
+        172,
+        175
+      ],
+      "shared": [
+        158,
+        173
+      ]
+    },
+    {
+      "video": "sample_420/video.mp4",
+      "sample_index": 508,
+      "pts_s": 254.02043333333333,
+      "tile_xy": [
+        0,
+        1344
+      ],
+      "keydiff_only": [
+        12,
+        22,
+        23,
+        36,
+        108,
+        121,
+        122,
+        133,
+        147,
+        148,
+        170,
+        172,
+        176,
+        177,
+        186,
+        188,
+        190
+      ],
+      "temporal_only": [
+        5,
+        7,
+        18,
+        19,
+        20,
+        63,
+        75,
+        78,
+        98,
+        99,
+        100,
+        103,
+        104,
+        109,
+        113
+      ],
+      "shared": [
+        6,
+        15,
+        21,
+        50,
+        85
+      ]
+    },
+    {
+      "video": "sample_420/video.mp4",
+      "sample_index": 509,
+      "pts_s": 254.52093333333335,
+      "tile_xy": [
+        336,
+        1344
+      ],
+      "keydiff_only": [
+        4,
+        6,
+        36,
+        172
+      ],
+      "temporal_only": [
+        77,
+        85,
+        99,
+        110,
+        117
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_420/video.mp4",
+      "sample_index": 510,
+      "pts_s": 255.02143333333333,
+      "tile_xy": [
+        672,
+        1344
+      ],
+      "keydiff_only": [
+        12,
+        75,
+        189
+      ],
+      "temporal_only": [
+        60,
+        71,
+        88,
+        99,
+        113
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_420/video.mp4",
+      "sample_index": 511,
+      "pts_s": 255.52193333333332,
+      "tile_xy": [
+        1008,
+        1344
+      ],
+      "keydiff_only": [
+        71,
+        188,
+        189
+      ],
+      "temporal_only": [
+        116,
+        130
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_123/video.mp4",
+      "sample_index": 568,
+      "pts_s": 284.00038333333333,
+      "tile_xy": [
+        0,
+        1680
+      ],
+      "keydiff_only": [
+        0,
+        1,
+        4,
+        14,
+        15,
+        18,
+        27,
+        62,
+        96,
+        100,
+        113,
+        114,
+        144,
+        187,
+        193,
+        195
+      ],
+      "temporal_only": [
+        7,
+        30,
+        32,
+        50,
+        60,
+        65,
+        75,
+        77,
+        80
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_123/video.mp4",
+      "sample_index": 569,
+      "pts_s": 284.5008833333333,
+      "tile_xy": [
+        336,
+        1680
+      ],
+      "keydiff_only": [
+        0,
+        1,
+        8,
+        14,
+        15,
+        187,
+        194
+      ],
+      "temporal_only": [
+        30,
+        32,
+        46,
+        65,
+        76,
+        80,
+        90
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_123/video.mp4",
+      "sample_index": 570,
+      "pts_s": 285.0013833333333,
+      "tile_xy": [
+        672,
+        1680
+      ],
+      "keydiff_only": [
+        0,
+        15,
+        193
+      ],
+      "temporal_only": [
+        32,
+        88,
+        190
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_123/video.mp4",
+      "sample_index": 571,
+      "pts_s": 285.50188333333335,
+      "tile_xy": [
+        1008,
+        1680
+      ],
+      "keydiff_only": [
+        0,
+        4,
+        15,
+        31,
+        178,
+        193
+      ],
+      "temporal_only": [
+        19,
+        21,
+        22,
+        32,
+        88,
+        90,
+        91,
+        104,
+        105,
+        108,
+        147,
+        175,
+        176
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_145/video.mp4",
+      "sample_index": 624,
+      "pts_s": 312.0117,
+      "tile_xy": [
+        0,
+        2016
+      ],
+      "keydiff_only": [
+        7,
+        11,
+        27,
+        62,
+        67,
+        70,
+        80,
+        91,
+        101,
+        164,
+        179,
+        189
+      ],
+      "temporal_only": [
+        21,
+        52,
+        97,
+        111
+      ],
+      "shared": [
+        38
+      ]
+    },
+    {
+      "video": "sample_145/video.mp4",
+      "sample_index": 625,
+      "pts_s": 312.5122,
+      "tile_xy": [
+        336,
+        2016
+      ],
+      "keydiff_only": [
+        7,
+        38,
+        70,
+        119,
+        189
+      ],
+      "temporal_only": [
+        39,
+        86,
+        91,
+        105,
+        106,
+        110,
+        111,
+        116,
+        118,
+        123,
+        124,
+        125
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_145/video.mp4",
+      "sample_index": 626,
+      "pts_s": 313.0127,
+      "tile_xy": [
+        672,
+        2016
+      ],
+      "keydiff_only": [
+        7,
+        27,
+        70,
+        91,
+        189
+      ],
+      "temporal_only": [
+        21,
+        68,
+        110,
+        111,
+        123
+      ],
+      "shared": [
+        81
+      ]
+    },
+    {
+      "video": "sample_145/video.mp4",
+      "sample_index": 627,
+      "pts_s": 313.5132,
+      "tile_xy": [
+        1008,
+        2016
+      ],
+      "keydiff_only": [
+        7,
+        38,
+        40,
+        70,
+        123,
+        147,
+        189
+      ],
+      "temporal_only": [
+        21,
+        25,
+        97,
+        110,
+        111,
+        116,
+        124,
+        125
+      ],
+      "shared": [
+        81
+      ]
+    },
+    {
+      "video": "sample_495/video.mp4",
+      "sample_index": 776,
+      "pts_s": 388.0046713380047,
+      "tile_xy": [
+        0,
+        2352
+      ],
+      "keydiff_only": [
+        2,
+        3,
+        5,
+        10,
+        23,
+        24,
+        25,
+        26,
+        27,
+        38,
+        39,
+        117,
+        159,
+        161,
+        162,
+        163,
+        165,
+        176,
+        177,
+        178,
+        179,
+        185,
+        189,
+        190,
+        193,
+        194
+      ],
+      "temporal_only": [
+        19,
+        22,
+        30,
+        33,
+        171
+      ],
+      "shared": [
+        16,
+        175
+      ]
+    },
+    {
+      "video": "sample_495/video.mp4",
+      "sample_index": 777,
+      "pts_s": 388.5051718385052,
+      "tile_xy": [
+        336,
+        2352
+      ],
+      "keydiff_only": [
+        5,
+        16,
+        117
+      ],
+      "temporal_only": [
+        25,
+        165,
+        175,
+        179
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_495/video.mp4",
+      "sample_index": 778,
+      "pts_s": 389.0056723390057,
+      "tile_xy": [
+        672,
+        2352
+      ],
+      "keydiff_only": [
+        130
+      ],
+      "temporal_only": [
+        2,
+        13,
+        16,
+        17,
+        26,
+        30,
+        31,
+        40,
+        68,
+        78,
+        84,
+        98,
+        129,
+        137,
+        139,
+        151,
+        152,
+        153,
+        156,
+        157,
+        158
+      ],
+      "shared": []
+    },
+    {
+      "video": "sample_495/video.mp4",
+      "sample_index": 779,
+      "pts_s": 389.5061728395062,
+      "tile_xy": [
+        1008,
+        2352
+      ],
+      "keydiff_only": [],
+      "temporal_only": [],
+      "shared": []
+    }
+  ]
+}

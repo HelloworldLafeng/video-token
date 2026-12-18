@@ -18,7 +18,7 @@
 | 014 | 全量验证 AUTO-8 采样与 RGB 后，仅对五个主方法统一独立测速。 | 已通过全量验证并完成五方法测速 | [协议与入口](../exp/014-auto8/README.md) | 见 014 服务器记录 |
 | 015 | 固定每窗 64 个位置与逐帧配额，比较 Anchor / Oldest 的 16+48 和 48+16。复用 014 的 32+32，按同题准确率、翻转与独立耗时对照。 | 已完成两组新增比例，复用 014 对照 | [协议与入口](../exp/015-anchor-ratio/README.md) | 见 015 服务器记录 |
 | 016 | 用 KeyDiff 负余弦评分重新检验固定预算下的重要性排名、随机轮换与空间覆盖。 | 已评测 499 个视频、2,495 题 | [协议与入口](../exp/016-keydiff-coverage/README.md) | 见 016 服务器记录 |
-| 017 | 固定逐帧随机补充规则，比较 KeyDiff 和时间差异的问答准确率、选择耗时及锚点重合率。 | 017 入口已实现，服务器未运行 | [协议与入口](../exp/017-keydiff-temporal/README.md) | 待验证（017） |
+| 017 | 固定逐帧随机补充规则，比较 KeyDiff 和时间差异的问答准确率、选择耗时及锚点重合率。 | 已评测 499 个视频、2,495 题 | [协议与入口](../exp/017-keydiff-temporal/README.md) | 见 017 服务器记录 |
 
 ## 001 锚点的空间与时间上下文
 
@@ -160,3 +160,4 @@
 - **问题**　选择前 32 个锚点和分配名额时，视觉时间差异能否以更低成本取得接近 LLM Key 评分的问答表现？两个选择器实际保留多少相同的锚点？
 - **设置**　复用 016 的 StreamingBench 499 个有效视频、2,495 题、2 FPS、BF16 和三种子。每四帧共 64 个位置，两组分别按自己的全局排名选 Top-32，并按第 33–64 名所在帧，用相同逐帧随机顺序在各自非锚点中补 32 个。
 - **指标**　同题配对准确率、完整窗口同步选择耗时和加速比、同帧同坐标的锚点交集除以 32。保存逐窗选择与时间戳、图例帧、两路掩码、逐题预测、窗口分布和视频级统计。KeyDiff 计入获取 Key 的语言模型前向。
+- 2026-12-18 UTC · streamingbench-excl332-kd-td-49aae21897 · KeyDiff / Temporal Difference 准确率（%）68.94 / 69.34 · 选择耗时（ms/四帧）60.789 / 1.927 · 选择加速 31.54× · 锚点重合 6.27% · [49aae21897](../exp/017-keydiff-temporal/results/streamingbench-excl332-kd-td-49aae21897.json) · [准确率和耗时](../exp/017-keydiff-temporal/results/streamingbench-excl332-kd-td-49aae21897-points.csv) · [逐窗数据](../exp/017-keydiff-temporal/results/streamingbench-excl332-kd-td-49aae21897-windows.npz) · [坐标](../exp/017-keydiff-temporal/results/streamingbench-excl332-kd-td-49aae21897-examples.json) · [示例帧](../exp/017-keydiff-temporal/results/streamingbench-excl332-kd-td-49aae21897-examples.jpg)
