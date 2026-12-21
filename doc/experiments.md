@@ -19,6 +19,7 @@
 | 015 | 固定每窗 64 个位置与逐帧配额，比较 Anchor / Oldest 的 16+48 和 48+16。复用 014 的 32+32，按同题准确率、翻转与独立耗时对照。 | 已完成两组新增比例，复用 014 对照 | [协议与入口](../exp/015-anchor-ratio/README.md) | 见 015 服务器记录 |
 | 016 | 用 KeyDiff 负余弦评分重新检验固定预算下的重要性排名、随机轮换与空间覆盖。 | 已评测 499 个视频、2,495 题 | [协议与入口](../exp/016-keydiff-coverage/README.md) | 见 016 服务器记录 |
 | 017 | 固定逐帧随机补充规则，比较 KeyDiff 和时间差异的问答准确率、选择耗时及锚点重合率。 | 已评测 499 个视频、2,495 题 | [协议与入口](../exp/017-keydiff-temporal/README.md) | 见 017 服务器记录 |
+| 018 | 固定各帧总名额，检验 32+32 的问答表现是否同时优于 64+0 和 0+64。 | 018 入口已实现，服务器未运行 | [协议与入口](../exp/018-anchor-endpoints/README.md) | 待验证（018） |
 
 ## 001 锚点的空间与时间上下文
 
@@ -161,3 +162,10 @@
 - **设置**　复用 016 的 StreamingBench 499 个有效视频、2,495 题、2 FPS、BF16 和三种子。每四帧共 64 个位置，两组分别按自己的全局排名选 Top-32，并按第 33–64 名所在帧，用相同逐帧随机顺序在各自非锚点中补 32 个。
 - **指标**　同题配对准确率、完整窗口同步选择耗时和加速比、同帧同坐标的锚点交集除以 32。保存逐窗选择与时间戳、图例帧、两路掩码、逐题预测、窗口分布和视频级统计。KeyDiff 计入获取 Key 的语言模型前向。
 - 2026-12-18 UTC · streamingbench-excl332-kd-td-49aae21897 · KeyDiff / Temporal Difference 准确率（%）68.94 / 69.34 · 选择耗时（ms/四帧）60.789 / 1.927 · 选择加速 31.54× · 锚点重合 6.27% · [49aae21897](../exp/017-keydiff-temporal/results/streamingbench-excl332-kd-td-49aae21897.json) · [准确率和耗时](../exp/017-keydiff-temporal/results/streamingbench-excl332-kd-td-49aae21897-points.csv) · [逐窗数据](../exp/017-keydiff-temporal/results/streamingbench-excl332-kd-td-49aae21897-windows.npz) · [坐标](../exp/017-keydiff-temporal/results/streamingbench-excl332-kd-td-49aae21897-examples.json) · [示例帧](../exp/017-keydiff-temporal/results/streamingbench-excl332-kd-td-49aae21897-examples.jpg)
+
+## 018 固定逐帧名额的 Anchor 与 Sweep 端点对照
+
+- **问题**：在论文第 5.4 节的设定下，固定每帧入选数量，混合选点能否同时超过全按变化选点和全按历史选点？
+- **对照**：只新增 64+0、0+64，直接读取 014（`2d0b7bb010`）的 32+32 预测。三组均用每四帧变化分数前 64 名的帧号分配总名额。64+0 保留这 64 个位置。0+64 丢弃排名中的坐标，逐帧选择最久未入选的位置，以种子 42 的逐帧排列打破平局。0+64 仍依赖变化分配名额，不能据此判断去掉帧间分配的效果。
+- **协议**：沿用 014 的 OneVision 7B、AUTO-8、0.5 FPS、FP16、可见前缀、近期三帧、历史窗口和帧间换行。OVO-Bench RT/BT 共 512 个视频、1,468 题。独立维护各组历史，核对各题的输入长度。
+- **指标**：主比较为两个端点各自减 32+32 的 RT/BT 两类均分差，与 015 同向。按 RT/BT 分层、视频配对重采样 2,000 次，报告 95% 区间和两项 Bonferroni 校正区间。另列 RT、BT、九项准确率、同题改对和改错数，以及实际输入长度和分项耗时。
