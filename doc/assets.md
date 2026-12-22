@@ -9,6 +9,7 @@
 | LLaVA-OneVision Qwen2 7B OV | 主模型 | [模型卡](https://huggingface.co/llava-hf/llava-onevision-qwen2-7b-ov-hf) | `assets/models/llava-onevision-qwen2-7b-ov-hf/` | 锁定 0d506805 |
 | StreamingBench | 500 个视频，2,500 道实时视觉选择题 | [官方项目](https://streamingbench.github.io/) | `assets/datasets/streamingbench/` | 标注与视频锁定 48872fa7 |
 | OVO-Bench | 用 9 个任务的 1,468 道选择题验证 | [官方项目](https://joeleelyf.github.io/OVO-Bench/) | `assets/datasets/ovo-bench/` | 视频 fec29e33，标注 c34093f9 |
+| MLVU-Dev | 长视频数据准备，独立于 022 | [MLVU/MVLU](https://huggingface.co/datasets/MLVU/MVLU) · [分批下载说明](../scripts/mlvu/README.md) | `assets/datasets/mlvu/MLVU/` | 锁定 06ddc388。仅核对了远程清单，服务器尚未确认下载 |
 | 013 解码子集 | 从 012 按来源及前缀长度选取 16 个原视频，不需要模型权重 | [选取及校验协议](../exp/013-decode/README.md) | 复用 `assets/datasets/ovo-bench/`，可选 NVDEC 解码依赖位于 `assets/runs/013/deps/` | CPU 使用公共 PyAV 13.1.0，NVDEC 子进程使用单独的 PyAV 16.0.1，运行时登记 |
 | 014 全量 AUTO-8 | 复用 007/011 官方模块、公共 OneVision 7B 和 512 个 OVO 原视频 | [验证与测速协议](../exp/014-auto8/README.md) | `assets/runs/014/` | PyAV 13.1.0，验证记录及逐方法逐视频断点留在服务器，不缓存 RGB 视频 |
 | 015 比例对照 | 读取 014 已核验的输入和 32+32 原始记录，仅新增 16+48 与 48+16 | [预算与排队方式](../exp/015-anchor-ratio/README.md) | `assets/runs/015/` | 无新模型和数据集，分组独立保存断点 |
