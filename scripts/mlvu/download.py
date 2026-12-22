@@ -153,7 +153,7 @@ def transfer(session, url, part, total, reserve, rate):
             raise requests.exceptions.ChunkedEncodingError("传输提前中止")
 
 
-def prepare(session, endpoint, root, plan, reserve, rate):
+def prepare(session, endpoint, root, plan, reserve, rate, on_link=None):
     (root / ".partial").mkdir(exist_ok=True)
     for i, (key, size, wanted, existing, part, missing) in enumerate(plan, 1):
         name = wanted[0].relative_to(root).as_posix()
@@ -179,6 +179,8 @@ def prepare(session, endpoint, root, plan, reserve, rate):
             if path not in existing:
                 path.parent.mkdir(parents=True, exist_ok=True)
                 os.link(source, path)  # Atomic publish, no overwrite and no second copy.
+                if on_link is not None:
+                    on_link(path)
         if source == part:
             part.unlink()
     print("MLVU 所选任务已全部通过校验。")

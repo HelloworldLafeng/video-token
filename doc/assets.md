@@ -7,7 +7,7 @@
 | 资产 | 用途 | 来源 | 计划位置 | 状态与版本 |
 |---|---|---|---|---|
 | LLaVA-OneVision Qwen2 7B OV | 主模型 | [模型卡](https://huggingface.co/llava-hf/llava-onevision-qwen2-7b-ov-hf) | `assets/models/llava-onevision-qwen2-7b-ov-hf/` | 锁定 0d506805 |
-| StreamingBench | 500 个视频，2,500 道实时视觉选择题 | [官方项目](https://streamingbench.github.io/) | `assets/datasets/streamingbench/` | 标注与视频锁定 48872fa7 |
+| StreamingBench | 500 个视频，2,500 道实时视觉选择题 | [官方项目](https://streamingbench.github.io/) | `assets/datasets/streamingbench/` | 标注与视频锁定 48872fa7。023 不依赖原视频，允许单独释放 MP4。需要重跑时用 001 的下载入口补回，保留标注和实验记录 |
 | OVO-Bench | 用 9 个任务的 1,468 道选择题验证 | [官方项目](https://joeleelyf.github.io/OVO-Bench/) | `assets/datasets/ovo-bench/` | 视频 fec29e33，标注 c34093f9 |
 | MLVU-Dev | 长视频数据准备，独立于 022 | [MLVU/MVLU](https://huggingface.co/datasets/MLVU/MVLU) · [分批下载说明](../scripts/mlvu/README.md) | `assets/datasets/mlvu/MLVU/` | 锁定 06ddc388。仅核对了远程清单，服务器尚未确认下载 |
 | 013 解码子集 | 从 012 按来源及前缀长度选取 16 个原视频，不需要模型权重 | [选取及校验协议](../exp/013-decode/README.md) | 复用 `assets/datasets/ovo-bench/`，可选 NVDEC 解码依赖位于 `assets/runs/013/deps/` | CPU 使用公共 PyAV 13.1.0，NVDEC 子进程使用单独的 PyAV 16.0.1，运行时登记 |
@@ -20,6 +20,7 @@
 | 020 最近三帧 | 复用 019 的 OneVision 7B、OVO-Bench 和每窗 16 个位置的 R=3 结果 | [运行协议](../exp/020-recent3/README.md) | `assets/runs/020/` | 只运行 R=0。019 的逐视频断点用于核对稀疏位置，无新模型或数据集 |
 | 021 仅近期帧 | 复用 014 的 OneVision 7B、OVO-Bench、AUTO-8 输入校验和完整系统预测 | [运行协议](../exp/021-recent-only/README.md) | `assets/runs/021/` | 三种近期读出共用一次回放，无新模型或数据集。新机器在此重建输入校验 |
 | 022 模块成本 | 复用 014 的 OneVision 7B、OVO-Bench 和 AUTO-8 输入校验 | [测量口径与运行协议](../exp/022-module-cost/README.md) | `assets/runs/022/` | 无新增模型或数据集。逐视频原始记录在服务器，回传汇总、结果表及逐窗测量数组 |
+| 023 MLVU 三组读出 | 复用 OneVision 7B，按批准备 MLVU-Dev 七项选择题 | [两批顺序与清理范围](../exp/023-mlvu/README.md) | `assets/runs/023/`，数据见 MLVU-Dev 行 | 待验证。保留七份标注、清单、逐视频断点、两批逐题结果和稀疏位置。视频可在远端结果核验后分批释放 |
 | TAP-Vid | 可选的运动匹配定位诊断 | [官方仓库](https://github.com/google-deepmind/tapnet) | `assets/datasets/tap-vid/` | 按需准备，届时记录使用的子集和版本 |
 | FluxMem 官方记忆模块 | 011 复用主模型和 OVO-Bench，仅取 fluxmem.py 与 utils.py | [官方仓库](https://github.com/ShareLab-SII/FluxMem/tree/6fdbf65b6f2af1a94ca41d542be5be86a565d338/models/qwen2-5-vl/src/qwen2_5_vl_fluxmem) | `assets/upstream/fluxmem/6fdbf65b6f2af1a94ca41d542be5be86a565d338/` | 按[文件哈希](../exp/011-fluxmem/upstream.json)校验，服务器运行时登记 |
 
