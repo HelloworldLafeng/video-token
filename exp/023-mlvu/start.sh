@@ -2,6 +2,7 @@
 set +x
 set -euo pipefail
 cd "$(dirname "$0")/../.."
+source scripts/mlvu/read-token.sh
 if (( $# > 2 )) || [[ ${1:-} != --release-a && ${1:-} != --keep-a ]] ||
    [[ $# == 2 && $2 != --mirror-token ]]; then
     echo "Usage: start.sh {--release-a|--keep-a} [--mirror-token]" >&2
@@ -18,9 +19,7 @@ if [[ ${2:-} == --mirror-token ]]; then
     unset HF_TOKEN HUGGING_FACE_HUB_TOKEN
     echo "此模式会把本次输入的令牌发送给第三方 hf-mirror.com 读取 MLVU/MVLU。"
     echo "请仅使用为该数据集单独创建的细粒度只读令牌。不接受请按 Ctrl+C。"
-    read -rsp '专用令牌（不回显） ' mirror_secret
-    echo
-    [[ $mirror_secret =~ ^hf_[A-Za-z0-9_-]+$ ]] || { echo '令牌格式不正确，未启动。' >&2; exit 2; }
+    read_mlvu_token mirror_secret '专用令牌'
     # A short here-string on FD 3 survives nohup. Do not export the token to child processes.
     exec 3<<<"$mirror_secret"
     unset mirror_secret
@@ -29,9 +28,7 @@ fi
 export HF_ENDPOINT="$endpoint"
 tokenpath=${HF_TOKEN_PATH:-${HF_HOME:-${XDG_CACHE_HOME:-$HOME/.cache}/huggingface}/token}
 if [[ ${endpoint%/} == https://huggingface.co && -z ${HF_TOKEN:-} && ! -s $tokenpath ]]; then
-    read -rsp '输入已获得 MLVU/MVLU 权限的 HF 只读令牌（不回显） ' HF_TOKEN
-    echo
-    [[ -n $HF_TOKEN ]] || exit 1
+    read_mlvu_token HF_TOKEN '输入已获得 MLVU/MVLU 权限的 HF 只读令牌'
     export HF_TOKEN
 fi
 args=(batch-a)

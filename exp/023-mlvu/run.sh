@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set +x
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 exp=exp/023-mlvu
@@ -22,9 +23,8 @@ if [[ $action == run || $action == batch-a || $action == prepare ]]; then
     unset HF_HUB_OFFLINE TRANSFORMERS_OFFLINE
     if [[ ${endpoint%/} == https://huggingface.co ]] && [[ -t 0 ]]; then
         if ! python -c 'from huggingface_hub import get_token; raise SystemExit(not get_token())'; then
-            read -rsp '输入已获得 MLVU/MVLU 权限的 HF 只读令牌（不回显） ' HF_TOKEN
-            echo
-            [[ -n $HF_TOKEN ]] || exit 1
+            source scripts/mlvu/read-token.sh
+            read_mlvu_token HF_TOKEN '输入已获得 MLVU/MVLU 权限的 HF 只读令牌'
             export HF_TOKEN
         fi
     fi

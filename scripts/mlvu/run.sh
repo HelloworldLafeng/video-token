@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set +x
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 if (( $# < 2 )) || [[ $1 != plan && $1 != start ]]; then
@@ -27,9 +28,8 @@ fi
 # Keep the token out of command arguments, shell history and log files.
 if [[ ${endpoint%/} == https://huggingface.co ]]; then
     if ! "$prefix/bin/python" -c 'from huggingface_hub import get_token; raise SystemExit(not get_token())'; then
-        read -rsp '请输入已获 MLVU/MVLU 访问权的 HF 只读令牌（输入不回显） ' HF_TOKEN
-        echo
-        [[ -n $HF_TOKEN ]] || exit 1
+        source scripts/mlvu/read-token.sh
+        read_mlvu_token HF_TOKEN '请输入已获 MLVU/MVLU 访问权的 HF 只读令牌'
         export HF_TOKEN
     fi
 fi
