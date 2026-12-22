@@ -1,6 +1,7 @@
 """Small CPU-only checks including a local bare Git remote. No data or GPUs required."""
 import hashlib
 import importlib.util
+import io
 import json
 from pathlib import Path
 import subprocess
@@ -10,6 +11,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 import numpy as np
+import requests
 
 import assets023 as assets
 import execute023 as execute
@@ -55,6 +57,31 @@ class Tests(unittest.TestCase):
         (self.repo/"exp").mkdir()
         self.a = plan.Run("d"*40, "a")
         self.b = plan.Run("d"*40, "b")
+
+    def test_mirror_is_explicit_and_file_scoped(self):
+        prefix = f"/datasets/{plan.dl.REPO}/resolve/{plan.dl.REV}/MLVU/"
+        url = assets.MIRROR+prefix+"json/1_plotQA.json"
+        with requests.Session() as session:
+            session.trust_env = False
+            def auth(address):
+                req = session.prepare_request(requests.Request("GET", address))
+                return req.headers.get("Authorization")
+            with patch.object(assets, "os", SimpleNamespace(environ={"HF_TOKEN":"hf_personal"})):
+                assets.configure_auth(session, assets.MIRROR)
+                self.assertIsNone(auth(url))
+            with self.assertRaises(ValueError):
+                assets.MirrorFiles("https://hf-mirror.com.example.invalid", "hf_demo")
+            fake_os = SimpleNamespace(environ={"MLVU_MIRROR_AUTH":"fd3"},
+                                      fdopen=lambda *args, **kwargs: io.StringIO("hf_demo\n"))
+            with patch.object(assets, "os", fake_os):
+                assets.configure_auth(session, assets.MIRROR)
+            self.assertEqual(auth(url), "Bearer hf_demo")
+            self.assertEqual(auth(assets.MIRROR+prefix+"video/2_needle/needle_0.mp4"), "Bearer hf_demo")
+            for endpoint in ("https://other.invalid", "http://hf-mirror.com", plan.dl.OFFICIAL):
+                self.assertIsNone(auth(endpoint+prefix+"json/1_plotQA.json"))
+            self.assertIsNone(auth(assets.MIRROR+"/api/datasets/MLVU/MVLU"))
+            self.assertIsNone(auth(url.replace(plan.dl.REV, "main")))
+            self.assertTrue(session.should_strip_auth(url, "https://cdn.example.invalid/asset"))
 
     def write(self, run):
         groups = {}

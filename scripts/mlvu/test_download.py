@@ -93,6 +93,13 @@ class DownloadTests(unittest.TestCase):
             dl.retry(op)
         op.assert_called_once()
 
+    def test_diagnostics_hide_secrets_and_show_failed_host(self):
+        req = dl.requests.Request("GET", "https://cdn.example.invalid/file?token=private").prepare()
+        error = dl.requests.ConnectTimeout("private proxy", request=req)
+        self.assertEqual(dl.failure_info(error), "cdn.example.invalid ConnectTimeout")
+        error = dl.requests.HTTPError(response=Mock(status_code=503), request=req)
+        self.assertEqual(dl.failure_info(error), "cdn.example.invalid HTTP 503")
+
 
 if __name__ == "__main__":
     unittest.main()

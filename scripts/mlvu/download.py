@@ -7,7 +7,7 @@ from pathlib import Path
 import shutil
 import sys
 import time
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 import requests
 
@@ -28,21 +28,34 @@ def tasks(value):
     return set(numbers)
 
 
+def failure_info(err):
+    # URLs may contain signed query strings. Never log raw requests, headers or proxy values.
+    url = getattr(getattr(err, "request", None), "url", "")
+    host = urlsplit(url).hostname if isinstance(url, str) else None
+    code = err.response.status_code if err.response is not None else None
+    detail = f"HTTP {code}" if code else type(err).__name__
+    return f"{host or '网络'} {detail}"
+
+
 def retry(operation):
     for attempt in range(7):
         try:
             return operation()
         except requests.RequestException as err:
             code = err.response.status_code if err.response is not None else None
+            info = failure_info(err)
             if code in (401, 403):
-                raise RuntimeError("访问被拒。请在 HF 接受 MLVU/MVLU 条款，使用官方端点和有读取权限的令牌。") from None
+                hint = ("请确认已在 HF 获得 MLVU/MVLU 访问权，且令牌有读取权限。"
+                        if err.response.headers.get("X-Error-Code") == "GatedRepo"
+                        else "请检查令牌权限、请求端点和下载服务的响应。")
+                raise RuntimeError(f"{info} 访问被拒。{hint}") from None
             if attempt == 6 or (code and code not in (408, 429) and code < 500):
-                raise RuntimeError(f"网络请求失败，{type(err).__name__} HTTP {code}") from None
+                raise RuntimeError(f"网络请求失败，{info}") from None
             delay = 5 * 2**attempt
             if code == 429:
                 wait = err.response.headers.get("Retry-After", "")
                 delay = max(delay, int(wait) if wait.isdigit() else 60)
-            print(f"网络中断或限流，{delay} 秒后重试 {attempt + 1}/6")
+            print(f"{info}，{delay} 秒后重试 {attempt + 1}/6")
             time.sleep(delay)
 
 

@@ -1,9 +1,44 @@
 """Pinned inputs, per-run ownership ledger and narrowly scoped release after archival."""
 import json
+import os
+import re
 import shutil
 import sys
+from urllib.parse import urlsplit
 
 from plan023 import BATCHES, DATA, HERE, ROOT, dl, ovo, require, roster
+
+MIRROR = "https://hf-mirror.com"
+
+
+class MirrorFiles:
+    """Only attach a separately supplied token to this dataset's pinned file requests."""
+    def __init__(self, endpoint, token):
+        require(endpoint == MIRROR, "镜像认证仅限 https://hf-mirror.com")
+        require(re.fullmatch(r"hf_[A-Za-z0-9_-]+", token), "未取得专用镜像令牌，请重新启动")
+        self.token = token
+
+    def __call__(self, request):
+        parts = urlsplit(request.url)
+        prefix = f"/datasets/{dl.REPO}/resolve/{dl.REV}/MLVU/"
+        if (parts.scheme == "https" and parts.netloc == "hf-mirror.com" and
+                request.method in ("GET", "HEAD") and parts.path.startswith(prefix)):
+            request.headers["Authorization"] = "Bearer " + self.token
+        return request
+
+
+def configure_auth(session, endpoint):
+    mode = os.environ.pop("MLVU_MIRROR_AUTH", None)
+    if mode is not None:
+        require(mode == "fd3" and endpoint == MIRROR, "镜像令牌与端点不匹配")
+        with os.fdopen(3, "r", encoding="ascii") as source:
+            session.auth = MirrorFiles(endpoint, source.readline().strip())
+        print("023 使用专用镜像令牌，仅用于 hf-mirror.com 的 MLVU 文件请求")
+    elif endpoint == dl.OFFICIAL:
+        from huggingface_hub import get_token
+        token = get_token()
+        if token:
+            session.headers["Authorization"] = "Bearer " + token
 
 
 def ensure_model():
@@ -32,11 +67,8 @@ def cached_roster():
 
 
 def get_inputs(session, endpoint, reserve):
-    if endpoint == dl.OFFICIAL:
-        from huggingface_hub import get_token
-        token = get_token()
-        if token:
-            session.headers["Authorization"] = "Bearer " + token
+    configure_auth(session, endpoint)
+    print("023 正在检查 MLVU 文件清单", urlsplit(endpoint).hostname)
     rows = dl.manifest(session, endpoint, cache(), True)
     annotations = [r for r in rows if r[0].startswith("MLVU/json/")]
     plan = list(dl.make_plan(DATA, annotations, dl.tasks("mc")))
