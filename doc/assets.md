@@ -18,6 +18,7 @@
 | 019 视觉 token 预算 | 复用 014 的 OneVision 7B、OVO-Bench、AUTO-8 校验、每窗 64 个位置的逐题预测与耗时 | [运行协议](../exp/019-visual-budget/README.md) | `assets/runs/019/` | 每窗 16、32、128 个位置的断点分开保存。无新模型或数据集，缺少旧校验记录时在此重建输入校验 |
 | 020 最近三帧 | 复用 019 的 OneVision 7B、OVO-Bench 和每窗 16 个位置的 R=3 结果 | [运行协议](../exp/020-recent3/README.md) | `assets/runs/020/` | 只运行 R=0。019 的逐视频断点用于核对稀疏位置，无新模型或数据集 |
 | 021 仅近期帧 | 复用 014 的 OneVision 7B、OVO-Bench、AUTO-8 输入校验和完整系统预测 | [运行协议](../exp/021-recent-only/README.md) | `assets/runs/021/` | 三种近期读出共用一次回放，无新模型或数据集。新机器在此重建输入校验 |
+| 022 模块成本 | 复用 014 的 OneVision 7B、OVO-Bench 和 AUTO-8 输入校验 | [测量口径与运行协议](../exp/022-module-cost/README.md) | `assets/runs/022/` | 无新增模型或数据集。逐视频原始记录在服务器，回传汇总、结果表及逐窗测量数组 |
 | TAP-Vid | 可选的运动匹配定位诊断 | [官方仓库](https://github.com/google-deepmind/tapnet) | `assets/datasets/tap-vid/` | 按需准备，届时记录使用的子集和版本 |
 | FluxMem 官方记忆模块 | 011 复用主模型和 OVO-Bench，仅取 fluxmem.py 与 utils.py | [官方仓库](https://github.com/ShareLab-SII/FluxMem/tree/6fdbf65b6f2af1a94ca41d542be5be86a565d338/models/qwen2-5-vl/src/qwen2_5_vl_fluxmem) | `assets/upstream/fluxmem/6fdbf65b6f2af1a94ca41d542be5be86a565d338/` | 按[文件哈希](../exp/011-fluxmem/upstream.json)校验，服务器运行时登记 |
 
