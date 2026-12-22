@@ -6,7 +6,7 @@ import subprocess
 import requests
 
 from plan023 import DATA, ROOT, TASKS, Run, dl, require
-from assets023 import cache, cached_roster, ensure_model, fetch_batch, get_inputs, release_files
+from assets023 import cache, cached_roster, describe_roster, ensure_model, fetch_batch, get_inputs, release_files
 from report023 import archive, combine, outputs, read_archive, summary_files
 
 
@@ -133,6 +133,8 @@ def main():
     if args.action == "status":
         ready = cache().is_file() and all((DATA/"MLVU/json"/(t+".json")).is_file() for t in TASKS)
         roster = cached_roster() if ready else None
+        if roster:
+            describe_roster(roster)
         for batch, run in runs.items():
             folder = run.root/"videos"
             total = len(roster[batch]) if roster else "?"

@@ -19,6 +19,7 @@ DATA = Path(os.environ.get("MLVU_ROOT") or ROOT/"assets/datasets/mlvu").resolve(
 BATCHES = {"a": ("2_needle", "4_count", "5_order"),
            "b": ("1_plotQA", "3_ego", "6_anomaly_reco", "7_topic_reasoning")}
 TASKS = sorted(BATCHES["a"] + BATCHES["b"])
+TASK_COUNTS = dict(zip(TASKS, (539, 355, 352, 206, 259, 200, 263), strict=True))
 ARMS = ("full", "recent3", "sparse")
 LETTERS = "ABCDE"
 
@@ -38,25 +39,37 @@ def fingerprint(obj):
 
 def parse(task, index, item, videos):
     qid = f"{task}/{index:05d}"
-    choices = item["candidates"]
+    require(isinstance(item, dict), f"{qid}: expected an annotation object")
+    choices = item.get("candidates")
     require(isinstance(choices, list) and 2 <= len(choices) <= len(LETTERS), f"{qid}: invalid options")
+    require(isinstance(item.get("question"), str) and item["question"].strip(),
+            f"{qid}: empty or missing question")
+    require(item.get("answer") is not None, f"{qid}: missing answer field")
+    require(isinstance(item.get("video"), str) and item["video"].strip(), f"{qid}: missing video field")
+    require(all(x is not None for x in choices), f"{qid}: null candidate")
     opts = [str(x).strip() for x in choices]
     text = item["question"].strip()
-    require(text and all(opts), f"{qid}: empty prompt")
+    # choice_bench.py formats every original choice, including blank strings.
+    # Keep its letter and score it like the others. Never relabel later choices.
+    blank_options = [LETTERS[i] for i, opt in enumerate(opts) if not opt]
+    require(len(blank_options) < len(opts), f"{qid}: all candidates are blank")
     # Match the official choice_bench.py rule, including its last matching option on ties.
     matches = [i for i, x in enumerate(choices) if x == item["answer"]]
+    normalized = [i for i, x in enumerate(opts) if x == str(item["answer"]).strip()]
     if not matches:
-        matches = [i for i, x in enumerate(opts) if x == str(item["answer"]).strip()]
+        matches = normalized
     require(matches, f"{qid}: answer not found in original options")
     path = f"MLVU/video/{task}/" + Path(item["video"]).name
     require(path in videos, f"{qid}: video missing from locked file list: {path}")
     return dict(id=qid, task=task, text=text, options=opts, answer=LETTERS[matches[-1]],
-                duplicate_answer=len(matches)>1, source=fingerprint(item), path=path, key=videos[path][1])
+                blank_options=blank_options, duplicate_answer=len(normalized)>1,
+                source=fingerprint(item), path=path, key=videos[path][1])
 
 
 def roster(rows, root=DATA):
     files = {name:(size, key) for name, size, key in rows}
     batches = {}
+    errors = []
     for batch, tasks in BATCHES.items():
         groups = {}
         for task in tasks:
@@ -66,9 +79,16 @@ def roster(rows, root=DATA):
             items = json.loads((root/name).read_text(encoding="utf-8-sig"))
             require(isinstance(items, list) and items, f"Expected a nonempty list in {task}")
             for i, item in enumerate(items):
-                q = parse(task, i, item, files)
+                try:
+                    q = parse(task, i, item, files)
+                except ValueError as exc:
+                    errors.append(str(exc))
+                    continue
                 groups.setdefault(q["key"], []).append(q)
         batches[batch] = groups
+    if errors:
+        raise ValueError(f"023 无法解析 {len(errors)} 条标注，未启动评测。前 20 条错误\n"
+                         + "\n".join(errors[:20]))
     require(not (batches["a"].keys() & batches["b"].keys()), "Unexpected overlap between batches")
     return batches
 
@@ -112,6 +132,8 @@ def validate(row, key, points, identity, qs=None):
             q = qs[i]
             require((a["id"], a["source"], count) == (q["id"], q["source"], len(q["options"])),
                     f"Annotation changed: {a['id']}")
+            require(all(a[field] == q[field] for field in ("blank_options", "duplicate_answer")),
+                    f"Annotation flags changed: {a['id']}")
         truth = None
         for arm in ARMS:
             read = a["reads"][arm]

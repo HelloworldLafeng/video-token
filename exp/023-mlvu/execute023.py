@@ -95,6 +95,7 @@ def run_video(run, backend, monitor, key, questions, index):
         for read in reads.values():
             read["correct"] = read["prediction"] == q["answer"]
         answers.append(dict(id=q["id"], source=q["source"], options=len(q["options"]),
+                            blank_options=q["blank_options"],
                             duplicate_answer=q["duplicate_answer"], text_tokens=tokens, reads=reads))
     monitor.check()
     row = dict(key=key, run=run.identity, frames=n, last_pts=last, trace=trace.hexdigest(),

@@ -1,4 +1,5 @@
 """Pinned inputs, per-run ownership ledger and narrowly scoped release after archival."""
+from collections import Counter
 import json
 import os
 import re
@@ -6,7 +7,7 @@ import shutil
 import sys
 from urllib.parse import urlsplit
 
-from plan023 import BATCHES, DATA, HERE, ROOT, dl, ovo, require, roster
+from plan023 import BATCHES, DATA, HERE, ROOT, TASK_COUNTS, dl, ovo, require, roster
 
 MIRROR = "https://hf-mirror.com"
 
@@ -66,6 +67,19 @@ def cached_roster():
     return roster(dl.manifest(None, None, cache(), False))
 
 
+def describe_roster(batches):
+    counts = Counter(q["task"] for groups in batches.values() for qs in groups.values() for q in qs)
+    require(counts == TASK_COUNTS, f"023 题量与锁定版本不匹配 {dict(counts)}")
+    print(f"023 标注校验通过，共 {sum(counts.values())} 题")
+    for name, groups in batches.items():
+        questions = [q for qs in groups.values() for q in qs]
+        print(f"023 {name}: {len(groups)} unique annotated clips, {len(questions)} questions")
+        for q in questions:
+            if q["blank_options"] or q["duplicate_answer"]:
+                print(f"023 保留原题 {q['id']}  "
+                      f"空选项={','.join(q['blank_options']) or '无'}  多个匹配={q['duplicate_answer']}")
+
+
 def get_inputs(session, endpoint, reserve):
     configure_auth(session, endpoint)
     print("023 正在检查 MLVU 文件清单", urlsplit(endpoint).hostname)
@@ -78,8 +92,7 @@ def get_inputs(session, endpoint, reserve):
         dl.check_space(DATA, needed, reserve)
     dl.prepare(session, endpoint, DATA, plan, reserve, 0)
     batches = roster(rows)
-    for name, groups in batches.items():
-        print(f"023 {name}: {len(groups)} unique annotated clips, {sum(map(len,groups.values()))} questions")
+    describe_roster(batches)
     return rows, batches
 
 

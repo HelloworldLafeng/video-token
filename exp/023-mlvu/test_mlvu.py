@@ -21,7 +21,8 @@ import report023 as report
 
 
 def question(task, i, key):
-    return dict(id=f"{task}/{i:05d}", source="item"+str(i), options=["x", "y"], answer="A", key=key)
+    return dict(id=f"{task}/{i:05d}", source="item"+str(i), options=["x", "y"], answer="A", key=key,
+                blank_options=[], duplicate_answer=False)
 
 
 def fake_record(run, key, qs, frames=7):
@@ -37,7 +38,8 @@ def fake_record(run, key, qs, frames=7):
             reads[arm] = dict(prediction="A" if right else "B", correct=right,
                               logits=[1., 0.] if right else [0., 1.],
                               input_tokens=10+shape["tokens"]+shape["frames"]-1)
-        rows.append(dict(id=q["id"], source=q["source"], options=2, text_tokens=10, reads=reads))
+        rows.append(dict(id=q["id"], source=q["source"], options=2, text_tokens=10, reads=reads,
+                         blank_options=q["blank_options"], duplicate_answer=q["duplicate_answer"]))
     return dict(key=key, frames=frames, run=run.identity, layout=layout, last_pts=(frames-1)*2,
                 trace="0"*64, questions=rows, positions=points, positions_sha256=plan.fingerprint(points))
 
@@ -144,6 +146,67 @@ class Tests(unittest.TestCase):
             self.assertEqual([x for x in log[i] if x>=0],views[arm])
             self.assertEqual(reads[arm]["prediction"],"B")
             self.assertEqual(log[i].count(-1),len(set(x//196 for x in views[arm]))-1)
+
+    def test_blank_choice_keeps_all_letters_and_original_answer(self):
+        item = dict(question="What happened?", candidates=["", "two", "three", "  "],
+                    answer="two", video="1.mp4")
+        files = {f"MLVU/video/{t}/1.mp4":(1, "video") for t in plan.TASKS}
+        q = plan.parse("1_plotQA", 23, item, files)
+        self.assertEqual(q["id"], "1_plotQA/00023")
+        self.assertEqual(q["blank_options"], ["A", "D"])
+        self.assertEqual(q["options"], ["", "two", "three", ""])
+        self.assertEqual(plan.ovo.letters(q), "ABCD")
+        self.assertIn("A. \nB. two\nC. three\nD. ", plan.ovo.prompt(q))
+        self.assertEqual(q["answer"], "B")
+        self.assertEqual(q["source"], plan.fingerprint(item))
+        for i, letter in [(119,"C"), (313,"D")]:
+            opts = list("wxyz")
+            opts["ABCD".index(letter)] = ""
+            q = plan.parse("3_ego", i, dict(item, candidates=opts, answer=""), files)
+            self.assertEqual(q["answer"], letter)
+            self.assertEqual(q["blank_options"], [letter])
+        with self.assertRaisesRegex(ValueError, "empty or missing question"):
+            plan.parse("1_plotQA", 23, dict(item, question=" "), files)
+        item.update(answer="not an option")
+        with self.assertRaisesRegex(ValueError, "answer not found"):
+            plan.parse("1_plotQA", 23, item, files)
+
+    def test_exact_match_precedes_stripping_and_last_exact_match_wins(self):
+        files = {"MLVU/video/1_plotQA/1.mp4":(1, "video")}
+        item = dict(question="q", candidates=["a", "b", "b", "c"], answer="b", video="1.mp4")
+        q = plan.parse("1_plotQA", 335, item, files)
+        self.assertTrue(q["duplicate_answer"])
+        self.assertEqual(q["answer"], "C")
+        item["candidates"][2] = " b "
+        q = plan.parse("1_plotQA", 335, item, files)
+        self.assertTrue(q["duplicate_answer"])
+        self.assertEqual(q["answer"], "B")
+
+    def test_real_task_counts_without_real_annotations(self):
+        batches = {b:{t:[dict(task=t, blank_options=[], duplicate_answer=False)]*plan.TASK_COUNTS[t]
+                      for t in tasks} for b, tasks in plan.BATCHES.items()}
+        with patch("builtins.print") as log:
+            assets.describe_roster(batches)
+            self.assertIn("2174", log.call_args_list[0].args[0])
+            self.assertIn("820 questions", log.call_args_list[1].args[0])
+            self.assertIn("1354 questions", log.call_args_list[2].args[0])
+        batches["b"]["3_ego"].pop()
+        with self.assertRaisesRegex(ValueError, "题量"):
+            assets.describe_roster(batches)
+
+    def test_blank_flags_survive_archive_and_affect_no_denominators(self):
+        groups = self.write(self.b)
+        key = next(iter(groups))
+        qs = groups[key]
+        qs[0].update(blank_options=["B"], options=["x", ""])
+        plan.save(self.b.checkpoint(key), fake_record(self.b, key, qs))
+        data = report.archive(self.b, groups)
+        self.assertEqual(data["videos"][0]["questions"][0]["blank_options"], ["B"])
+        self.assertEqual(data["stats"]["1_plotQA"]["questions"], 1)
+        self.assertEqual(set(data["stats"]["1_plotQA"]["methods"]), set(plan.ARMS))
+        qs[0]["blank_options"] = []
+        with self.assertRaisesRegex(ValueError, "Annotation flags"):
+            report.read_archive(self.b, groups)
 
     def test_pinned_roster_and_option_order(self):
         root = self.root
