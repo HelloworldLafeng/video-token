@@ -5,7 +5,7 @@ import multiprocessing
 import os
 import traceback
 
-from plan027 import QUESTIONS, SPECIAL, VIDEOS, fingerprint, ov, require, save
+from plan027 import BAD_VIDEO, SPECIAL, fingerprint, ov, require, save
 from verify014 import auto_frames, build, file_info
 from decode013 import measure, difference, prefixes
 from stream import decode, sample
@@ -50,11 +50,17 @@ def audit332(path, end, info):
             yield stamp,frame
         info.update(threads=ctx.thread_count,thread_type=str(ctx.thread_type),last_pts=last,max_gap_s=gap)
         require(last is not None and end-last <= 1/ov.FPS,
-                f"Truncated sample_332: last PTS {last}, last question {end}. No fallback to 499.")
+                f"sample_332: last decodable PTS {last}, last question {end}. "
+                "Full run stopped. The fixed 499-video protocol requires start.sh --exclude-332.")
+
+
+def special(path):
+    # The evaluated index 331 refers to sample_333 in the fixed 499-video scope.
+    return path.parent.name == BAD_VIDEO.split("/")[0] and path.name == "video.mp4"
 
 
 def frames(i, path, end, info):
-    if i == SPECIAL:
+    if special(path):
         return sample(audit332(path,end,info),ov.FPS)
     return auto_frames(path,end,info)
 
@@ -67,11 +73,11 @@ def validate(path, target, identity, i, questions):
         # 332 uses two independent packet-level AUTO-8 passes. All other inputs use
         # the original default-vs-AUTO-8 RGB/time check from 014.
         first,info = {},{}
-        reference = frames(i,path,end,first) if i==SPECIAL else sample(decode(path,end),ov.FPS)
+        reference = frames(i,path,end,first) if special(path) else sample(decode(path,end),ov.FPS)
         a = measure(reference,questions)
         b = measure(frames(i,path,end,info),questions)
         mismatch = difference(a,b)
-        require(mismatch is None and (i!=SPECIAL or first==info), f"{path}: decode mismatch {mismatch}")
+        require(mismatch is None and (not special(path) or first==info), f"{path}: decode mismatch {mismatch}")
         require(before == file_info(path), f"Changed during verification: {path}")
         ref = dict(index=i, run=identity, build=build(), source=before, info=info, samples=a["samples"],
                    prefixes=a["questions"], auto8_hash=fingerprint(b["samples"]))
@@ -109,21 +115,25 @@ def verify_one(run,i):
     try:
         return read(run,i,versions)
     except STALE:
-        validate(*args(run,i))
-        return read(run,i,versions)
+        pass
+    validate(*args(run,i))
+    return read(run,i,versions)
 
 
 def initialize(run,create=False):
     versions = build()
     run.initialize(create=create)
+    total = len(run.videos)
     if create:
+        if not run.exclude_332:
+            verify_one(run,SPECIAL)
         todo = []
         for i in run.indices:
             try:
                 read(run,i,versions)
             except STALE:
                 todo.append(i)
-        print(f"027 CPU checks {VIDEOS-len(todo)}/{VIDEOS}, {len(todo)} pending")
+        print(f"027 CPU checks {total-len(todo)}/{total}, {len(todo)} pending")
         if todo:
             jobs = int(os.getenv("VERIFY_WORKERS","8"))
             require(1 <= jobs <= 16, "VERIFY_WORKERS must be 1..16")
@@ -132,21 +142,21 @@ def initialize(run,create=False):
             with ProcessPoolExecutor(jobs,mp_context=multiprocessing.get_context("spawn")) as pool:
                 futures = {pool.submit(validate,*args(run,i)):i for i in sorted(
                     todo,key=lambda j:-run.items[run.videos[j]][-1]["time"])}
-                for n,f in enumerate(as_completed(futures), VIDEOS-len(todo)+1):
+                for n,f in enumerate(as_completed(futures), total-len(todo)+1):
                     try:
                         f.result()
                     except Exception as exc:
                         failed.append(run.videos[futures[f]])
                         print("027 validation failed",failed[-1],exc)
-                    if n%10==0 or n==VIDEOS:
-                        print(f"027 checked {n}/{VIDEOS}")
-            require(not failed,f"STOP, failed inputs {failed}. No questions excluded.")
+                    if n%10==0 or n==total:
+                        print(f"027 checked {n}/{total}")
+            require(not failed,f"STOP, failed inputs {failed}. No further exclusions.")
     run.verified = {i:read(run,i,versions) for i in run.indices}
     run.expected = {i:v["frames"] for i,v in run.verified.items()}
-    require(len(run.expected)==VIDEOS and sum(len(v["prefixes"]) for v in run.verified.values())==QUESTIONS,
+    require(len(run.expected)==total and sum(len(v["prefixes"]) for v in run.verified.values())==run.nquestions,
             "Incomplete input panel")
-    run.verification = dict(build=versions,videos=VIDEOS,questions=QUESTIONS,frames=sum(run.expected.values()),
-                            sample_332=run.verified[SPECIAL]["info"],
+    run.verification = dict(build=versions,videos=total,questions=run.nquestions,frames=sum(run.expected.values()),
+                            sample_332=None if run.exclude_332 else run.verified[SPECIAL]["info"],
                             digest=fingerprint([v["digest"] for v in run.verified.values()]))
     if create:
         save(run.root/"verification.json",run.verification)

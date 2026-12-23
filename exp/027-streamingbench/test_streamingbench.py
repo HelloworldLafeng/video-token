@@ -33,13 +33,13 @@ def mock_csv():
     return buf.getvalue().encode()
 
 
-def mock_run(folder):
+def mock_run(folder,exclude_332=False):
     raw = mock_csv()
     ann = folder/p.SB_CSV
     ann.parent.mkdir(exist_ok=True,parents=True)
     ann.write_bytes(raw)
     with patch.object(p,"ANN",p.ovo.digest(raw)),patch.object(p,"DATA",folder):
-        run = p.Run("f"*40)
+        run = p.Run("f"*40,exclude_332)
     run.target = folder/"summary.json"
     run.root = folder/"checkpoints"
     run.initialize(True)
@@ -47,7 +47,7 @@ def mock_run(folder):
         qs = run.items[video]
         run.expected[i] = 4
         run.verified[i] = dict(digest="validated",prefixes=verify.prefixes([[j] for j in (0.,2.,4.,6.)],qs))
-    run.verification = dict(frames=2000)
+    run.verification = dict(frames=len(run.videos)*4)
     return run
 
 
@@ -155,6 +155,62 @@ class Checks(unittest.TestCase):
             run.validate("ov_fluxmem",0,result(run,"qwen_fluxmem",0))
         with self.assertRaises(ValueError):
             report.score(result(run,"ov_rekv",0)["questions"])
+
+    def test_excl332_uses_original_video_paths_and_all_2495_questions(self):
+        run = mock_run(self.folder,True)
+        self.assertNotEqual(p.workspace("abc"),p.workspace("abc",True))
+        self.assertEqual(len(run.videos),499)
+        self.assertEqual(run.nquestions,2495)
+        self.assertEqual(run.videos[330:332],["sample_331/video.mp4","sample_333/video.mp4"])
+        self.assertEqual(run.videos[-1],"sample_500/video.mp4")
+        self.assertEqual(run.check_path(331).name,"video-0332.json")
+        self.assertTrue(verify.special(Path(p.BAD_VIDEO)))
+        self.assertFalse(verify.special(run.source(331)))
+        self.assertEqual(set(run.config["excluded"]),{p.BAD_VIDEO})
+        excluded = run.config["excluded"][p.BAD_VIDEO]["questions"]
+        self.assertEqual(len(excluded),5)
+        self.assertEqual(sum(run.config["tasks"].values()),2495)
+        self.assertEqual(sum(run.config["source_tasks"].values()),2500)
+        run.read = lambda k,i:run.validate(k,i,result(run,k,i))
+        with redirect_stdout(io.StringIO()):
+            summary = report.summarize(run)
+        self.assertEqual(len(summary["question_inputs"]),2495)
+        self.assertTrue(all(q["id"] not in summary["question_inputs"] for q in excluded))
+        for item in summary["table"].values():
+            self.assertEqual(item["timing"]["videos"],499)
+            self.assertEqual(item["scores"]["questions"],2495)
+            self.assertAlmostEqual(item["scores"]["accuracy"],100*188/2495)
+            self.assertAlmostEqual(item["timing"]["prefix_minutes"],499*7/60)
+        rows = list(csv.DictReader(io.StringIO(run.target.with_suffix(".csv").read_text(encoding="utf8"))))
+        self.assertEqual(len(rows),8)
+        self.assertEqual({(r["scope"],r["videos"],r["questions"]) for r in rows},
+                         {("excl332","499","2495")})
+        with self.assertRaises(ValueError):
+            report.score(result(run,"ov_rekv",0)["questions"],run.task_counts)
+
+    def test_resume_50_existing_videos_without_running_decode(self):
+        raw = mock_csv()
+        root = self.folder
+        (root/p.SB_CSV).parent.mkdir(parents=True)
+        (root/p.SB_CSV).write_bytes(raw)
+        for n in range(301,351):
+            clip = root/"videos"/f"sample_{n}"/"video.mp4"
+            clip.parent.mkdir(parents=True)
+            clip.write_bytes(b"existing")
+        pending = []
+        def restore(archive,videos,keys,reserve):
+            pending.extend(keys)
+            archive.parent.mkdir(parents=True,exist_ok=True)
+            archive.touch()
+        with patch.object(assets,"DATA",root),patch.object(p,"DATA",root),patch.object(p.ovo,"ASSETS",root), \
+                patch.object(assets,"STAGE",root/".archives"/"027"),patch.object(p,"ANN",p.ovo.digest(raw)), \
+                patch.object(assets,"fetch"),patch.object(assets,"unpack",restore), \
+                patch.object(verify,"verify_one") as checked,redirect_stdout(io.StringIO()):
+            run = assets.restore("f"*40,True)
+            checked.assert_not_called()
+        self.assertEqual(len(pending),450)
+        self.assertEqual(set(pending),{v for v in run.videos if not (root/"videos"/v).exists()})
+        self.assertEqual((root/"videos"/p.BAD_VIDEO).read_bytes(),b"existing")
 
     def test_worker_environment(self):
         job = dict(index="5",uuid="GPU-5",tier="idle")

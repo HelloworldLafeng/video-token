@@ -7,10 +7,10 @@ import zipfile
 
 import requests
 
-from plan027 import ANN, DATA, HERE, ROOT, SB_CSV, SB_REV, SPECIAL, VIDEOS, Run, ovo, require
+from plan027 import ANN, DATA, HERE, ROOT, SB_CSV, SB_REV, Run, ovo, require
 import download as dl
 
-# First sample -> bytes and SHA-256 from the locked LFS manifest. Audit 332 first.
+# First sample -> bytes and SHA-256 from the locked LFS manifest.
 PACKS = {
     301:(16909427777,"d627530553789f0dc4c948fb39ce1cff3c88a9fa47aa8e385da54566f5dde10e"),
     1:(9080551796,"39f8e42130424bddfa8c298be882b21fa3e818318e9782e28ef705851c0c82c5"),
@@ -66,8 +66,7 @@ def unpack(archive, videos, keys, reserve):
             os.replace(tmp,target)
 
 
-def restore(code):
-    from verify027 import verify_one
+def restore(code,exclude_332=False):
     reserve = int(os.getenv("SB_RESERVE_GIB","40"))*dl.GIB
     require(reserve >= 0, "Invalid SB_RESERVE_GIB")
     videos = DATA/"videos"
@@ -75,13 +74,14 @@ def restore(code):
     with requests.Session() as session:
         session.auth = lambda r:r  # Public split. No token, including netrc credentials.
         fetch(session,SB_CSV,DATA/SB_CSV,753115,ANN,reserve)
-        run = Run(code)
+        run = Run(code,exclude_332)
         run.initialize(create=True)
-        print(f"027 {sum(ready(run.source(i)) for i in run.indices)}/{VIDEOS} videos ready, "
+        print(f"027 {run.name} {sum(ready(run.source(i)) for i in run.indices)}/{len(run.videos)} videos ready, "
               f"free={shutil.disk_usage(DATA).free/dl.GIB:.1f} GiB reserve={reserve/dl.GIB:.0f} GiB")
         for first,(size,sha) in PACKS.items():
             name = f"Real-Time Visual Understanding_{first}-{first+49}.zip"
-            keys = [run.videos[i] for i in range(first-1,first+49) if not ready(run.source(i))]
+            keys = [key for n in range(first,first+50)
+                    if (key:=f"sample_{n}/video.mp4") in run.items and not ready(videos/key)]
             # Only remove a temporary pack owned by this downloader. Never unlink the old cache.
             ours = STAGE/name
             if keys:
@@ -101,18 +101,15 @@ def restore(code):
                 dl.check_file(ours,sha,size)
                 ours.unlink()
             print(f"027 ready {first}–{first+49}, free={shutil.disk_usage(DATA).free/dl.GIB:.1f} GiB")
-            if first == 301:
-                ref = verify_one(run,SPECIAL)
-                print("027 sample_332 validation",ref["frames"],"frames",ref["info"])
     return run
 
 
-def prepare(code):
+def prepare(code,exclude_332=False):
     import fcntl
     ovo.ASSETS.mkdir(parents=True,exist_ok=True)
     with (ovo.ASSETS/".prepare-001.lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
-        run = restore(code)
+        run = restore(code,exclude_332)
         # These helpers are deliberately separate from the old OVO/MLVU download entry points.
         sys.path.insert(1,str(HERE.parent/"023-mlvu"))
         from assets023 import ensure_model

@@ -4,6 +4,11 @@ cd "$(dirname "$0")/../.."
 exp=exp/027-streamingbench
 prior=exp/024-qwen-ovo
 action=${1:-status}
+if (( $# )); then shift; fi
+if (( $# > 1 )) || { (( $# )) && [[ $1 != --exclude-332 ]]; }; then
+    echo 'Only --exclude-332 is supported after the action' >&2
+    exit 2
+fi
 case "$action" in
   prepare|verify|run|run-submit|report|submit|status) ;;
   *) echo "Usage: bash $exp/run.sh {prepare|verify|run|run-submit|report|submit|status}" >&2; exit 2 ;;
@@ -45,4 +50,4 @@ if [[ $action == prepare || $action == verify || $action == run || $action == ru
     python -c 'import transformers as t; assert t.__version__=="4.46.3"'
     PYTHONPATH="$QWEN_DEPS" python -c 'import transformers as t; assert t.__version__=="4.57.1"'
 fi
-exec python "$exp/main027.py" "$action" "$revision"
+exec python "$exp/main027.py" "$action" "$revision" "$@"

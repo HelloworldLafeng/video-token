@@ -5,7 +5,7 @@ import sys
 import time
 import traceback
 
-from plan027 import HERE, ROWS, VIDEOS, ov, require, save
+from plan027 import HERE, ROWS, ov, require, save
 import execute014
 import execute024
 import execute026
@@ -99,11 +99,12 @@ def worker_env(job,reserve,key):
 
 
 def dispatch(run):
+    total = len(run.videos)
     cap = min(int(os.getenv("MAX_GPUS","4")),max(1,len(os.sched_getaffinity(0))//8))
     require(cap>0,"MAX_GPUS must be positive")
     for pos,key in enumerate(ROWS,1):
         (run.root/key).mkdir(exist_ok=True)
-        print(f"027 [{pos}/{len(ROWS)}] {key} {VIDEOS-len(run.missing(key))}/{VIDEOS} complete")
+        print(f"027 [{pos}/{len(ROWS)}] {key} {total-len(run.missing(key))}/{total} complete")
         for attempt in range(3):
             pending = set(run.missing(key))
             if not pending:
@@ -125,6 +126,8 @@ def dispatch(run):
                 gpu = job["index"]
                 log = run.root/f"{key}-gpu-{gpu}.log"
                 cmd = [sys.executable,"-u",str(HERE/"main027.py"),"worker",run.config["code"],key]
+                if run.exclude_332:
+                    cmd.append("--exclude-332")
                 with log.open("a") as out:
                     children[gpu] = subprocess.Popen(cmd,env=worker_env(job,reserve,key),
                                                      stdout=out,stderr=subprocess.STDOUT)
@@ -134,7 +137,7 @@ def dispatch(run):
             for gpu,rc in codes.items():
                 if rc:
                     print((run.root/f"{key}-gpu-{gpu}.log").read_text(encoding="utf8",errors="replace")[-2100:])
-            print(f"027 {key} remaining {len(run.missing(key))}/{VIDEOS}")
+            print(f"027 {key} remaining {len(run.missing(key))}/{total}")
         require(not run.missing(key),f"Unfinished {key}. Resume with start.sh. See {run.root}")
         for i in run.indices:
             run.read(key,i)

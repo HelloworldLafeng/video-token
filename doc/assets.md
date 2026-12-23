@@ -11,7 +11,7 @@
 | 025 EPM 诊断 | 复用 024 的 Qwen、OVO-Bench 和解码校验 | [四路检查与核验](../exp/025-epm-audit/README.md) | `assets/runs/025/` | 无新增模型或数据集。保留 024 归档，025 单独记录逐题输入与预测差异 |
 | 026 逐帧 VASTER | 复用 024 的 Qwen2.5-VL-7B-Instruct、依赖和 OVO-Bench | [单组全量测量](../exp/026-qwen-single/README.md) | `assets/runs/026/` | 不增加模型或数据集。单独保存逐视频测量断点，回传单行 CSV 和逐题 JSON |
 | StreamingBench | 500 个视频，2,500 道实时视觉选择题 | [官方项目](https://streamingbench.github.io/) | `assets/datasets/streamingbench/` | 标注与视频锁定 48872fa7。旧视频有过释放，027 按缺失清单恢复，复用既有标注、视频和校验通过的分卷 |
-| 027 跨数据集复测 | OneVision 五组与 Qwen2.5-VL 三组 | [准备和运行](../exp/027-streamingbench/README.md) | 复用两种模型和 024 依赖，断点在 `assets/runs/027/` | 待服务器恢复并核验 StreamingBench Real-Time。十个分卷合计 122.53 GiB，每次只暂存一个分卷，默认另留 40 GiB |
+| 027 跨数据集复测 | OneVision 五组与 Qwen2.5-VL 三组 | [准备和运行](../exp/027-streamingbench/README.md) | 复用两种模型和 024 依赖，断点在 `assets/runs/027/` | 首次已恢复 301–350 卷。sample_332 后半段抽查视频包全零。沿用 499 段有效集时保留损坏原件并复用同卷其余 49 段。逐卷暂存，默认另留 40 GiB |
 | OVO-Bench | 用 9 个任务的 1,468 道选择题验证 | [官方项目](https://joeleelyf.github.io/OVO-Bench/) | `assets/datasets/ovo-bench/` | 视频 fec29e33，标注 c34093f9 |
 | MLVU-Dev | 023 七项选择题消融 | [MLVU/MVLU](https://huggingface.co/datasets/MLVU/MVLU) · [分批下载说明](../scripts/mlvu/README.md) | `assets/datasets/mlvu/MLVU/` | 锁定 06ddc388。两批 2,174 题已完成，逐题记录、稀疏位置与总表已归档。视频可按 [023 的释放流程](../exp/023-mlvu/README.md) 分批回收。027 不读取 MLVU |
 | 013 解码子集 | 从 012 按来源及前缀长度选取 16 个原视频，不需要模型权重 | [选取及校验协议](../exp/013-decode/README.md) | 复用 `assets/datasets/ovo-bench/`，可选 NVDEC 解码依赖位于 `assets/runs/013/deps/` | CPU 使用公共 PyAV 13.1.0，NVDEC 子进程使用单独的 PyAV 16.0.1，运行时登记 |

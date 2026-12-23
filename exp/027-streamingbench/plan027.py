@@ -23,6 +23,7 @@ ANN = "0121417a71e1dcf367222ae97e9512e3e99725d72e60d50760a050816ccd58da"
 VIDEOS = 500
 QUESTIONS = 2500
 SPECIAL = 331  # Zero-based index of sample_332.
+BAD_VIDEO = "sample_332/video.mp4"
 TASKS = {"Object Perception":369, "Action Perception":352, "Text-Rich Understanding":321,
          "Clips Summarize":317, "Attribute Perception":312, "Spatial Understanding":246,
          "Counting":188, "Event Understanding":159, "Causal Reasoning":128, "Prospective Reasoning":108}
@@ -64,12 +65,13 @@ def roster(raw):
     return items
 
 
-def name_for(code):
-    return "streamingbench-rt-fps0.5-"+code[:10]
+def name_for(code, exclude_332=False):
+    scope = "excl332-" if exclude_332 else ""
+    return "streamingbench-rt-"+scope+"fps0.5-"+code[:10]
 
 
-def workspace(code):
-    return ovo.ASSETS/"runs"/"027"/name_for(code)
+def workspace(code, exclude_332=False):
+    return ovo.ASSETS/"runs"/"027"/name_for(code,exclude_332)
 
 
 def configuration(code, videos, panel):
@@ -97,15 +99,29 @@ def configuration(code, videos, panel):
 
 class Run(ov.Run):
     """Reuse 014/024/026 validators without their OVO-specific constructors."""
-    def __init__(self, code):
-        self.name = name_for(code)
-        self.root = workspace(code)
+    def __init__(self, code, exclude_332=False):
+        self.exclude_332 = exclude_332
+        self.name = name_for(code,exclude_332)
+        self.root = workspace(code,exclude_332)
         self.target = HERE/"results"/(self.name+".json")
         self.items = roster((DATA/SB_CSV).read_bytes())
+        excluded = {}
+        if exclude_332:
+            removed = self.items.pop(BAD_VIDEO)
+            excluded[BAD_VIDEO] = dict(reason="undecodable zero-filled H.264 packets after 246.3461 s",
+                                       questions=[{k:q[k] for k in ("id","time","task")} for q in removed])
         self.videos = list(self.items)
-        self.indices = range(VIDEOS)
+        self.indices = range(len(self.videos))
+        self.task_counts = dict(Counter(q["task"] for qs in self.items.values() for q in qs))
+        self.nquestions = sum(self.task_counts.values())
+        require((len(self.videos),self.nquestions)==((499,2495) if exclude_332 else (500,2500)),
+                "Unexpected evaluation set")
         self.panel = set(sorted(self.indices, key=lambda i:fingerprint([42,self.videos[i]]))[:128])
         self.config = configuration(code, self.videos, self.panel)
+        self.config.update(scope="excl332" if exclude_332 else "full", excluded=excluded,
+                           tasks=self.task_counts, source_tasks=TASKS)
+        if exclude_332:
+            self.config["decoder"] = "PyAV 13.1.0 AUTO-8"
         self.identity = fingerprint(self.config)
         self.verified = {}
         self.expected = {}
@@ -113,6 +129,10 @@ class Run(ov.Run):
 
     def source(self, i):
         return DATA/"videos"/self.videos[i]
+
+    def path(self, method, i):
+        # Keep the original zero-based file numbering, including the hole for sample_332.
+        return super().path(method, i + int(self.exclude_332 and i >= SPECIAL))
 
     def initialize(self, create=False):
         ovo.Run.initialize(self, create)
