@@ -62,3 +62,4 @@
 | mlvu-dev-b60aab73ad-b | 已读取 MLVU-Dev 06ddc388 的 1354 题，528 个视频内容。视频按批周转，不保证常驻。[核验结果](../exp/023-mlvu/results/mlvu-dev-b60aab73ad-b.json) |
 | ovo-rt-bt-qwen25-fps0.5-d444e62a3c | Qwen2.5-VL-7B-Instruct cc594898，OVO 71,688 帧。逐视频记录在 assets/runs/024 · [d444e62a3c](../exp/024-qwen-ovo/results/ovo-rt-bt-qwen25-fps0.5-d444e62a3c.json) · [CSV](../exp/024-qwen-ovo/results/ovo-rt-bt-qwen25-fps0.5-d444e62a3c.csv) |
 | ovo-epm-qwen-grid-check-1aac1acd93 | 复用 024 输入，70 段视频、389 次原始提问。[1aac1acd93](../exp/025-epm-audit/results/ovo-epm-qwen-grid-check-1aac1acd93.json) · [CSV](../exp/025-epm-audit/results/ovo-epm-qwen-grid-check-1aac1acd93.csv) |
+| ovo-rt-bt-qwen25-single-929d055b28 | 复用 024 Qwen 权重和 OVO-Bench，512 段视频、71,688 个单帧网格。[929d055b28](../exp/026-qwen-single/results/ovo-rt-bt-qwen25-single-929d055b28.json) · [CSV](../exp/026-qwen-single/results/ovo-rt-bt-qwen25-single-929d055b28.csv) |
