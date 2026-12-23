@@ -7,6 +7,7 @@
 | 资产 | 用途 | 来源 | 计划位置 | 状态与版本 |
 |---|---|---|---|---|
 | LLaVA-OneVision Qwen2 7B OV | 主模型 | [模型卡](https://huggingface.co/llava-hf/llava-onevision-qwen2-7b-ov-hf) | `assets/models/llava-onevision-qwen2-7b-ov-hf/` | 锁定 0d506805 |
+| 024 Qwen2.5-VL-7B-Instruct | 三种记忆方法共用 OVO-Bench 和 Qwen 原生双帧编码 | [模型卡](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct) · [锁定文件](../exp/024-qwen-ovo/sources.json) | `assets/models/Qwen2.5-VL-7B-Instruct/`，依赖和断点在 `assets/runs/024/` | 模型 cc594898，HERMES 8d699b16，FluxMem 6fdbf65b，待服务器核验 |
 | StreamingBench | 500 个视频，2,500 道实时视觉选择题 | [官方项目](https://streamingbench.github.io/) | `assets/datasets/streamingbench/` | 标注与视频锁定 48872fa7。023 不依赖原视频，允许单独释放 MP4。需要重跑时用 001 的下载入口补回，保留标注和实验记录 |
 | OVO-Bench | 用 9 个任务的 1,468 道选择题验证 | [官方项目](https://joeleelyf.github.io/OVO-Bench/) | `assets/datasets/ovo-bench/` | 视频 fec29e33，标注 c34093f9 |
 | MLVU-Dev | 长视频数据准备，独立于 022 | [MLVU/MVLU](https://huggingface.co/datasets/MLVU/MVLU) · [分批下载说明](../scripts/mlvu/README.md) | `assets/datasets/mlvu/MLVU/` | 锁定 06ddc388。仅核对了远程清单，服务器尚未确认下载 |
