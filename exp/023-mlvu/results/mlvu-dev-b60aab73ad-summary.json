@@ -1,0 +1,329 @@
+{
+  "config": {
+    "experiment": "023",
+    "code": "b60aab73ad2e79a153f3f3ffff24e36b2c5b2a4b",
+    "repo": "MLVU/MVLU",
+    "revision": "06ddc388aa34746b3abba77972b7a7dfd977f7a3",
+    "manifest": "e574bf18104cb40bdddf8737562d9e6dea5acefafdda94a9aed1400498aa0e2a",
+    "model": "llava-onevision-qwen2-7b-ov-hf",
+    "model_revision": "0d50680527681998e456c7b78950205bedd8a068",
+    "precision": "fp16",
+    "fps": 0.5,
+    "chunk": 16,
+    "decoder": "auto8",
+    "seed": 42,
+    "sparse": {
+      "policy": "006/time_time",
+      "seed": 42,
+      "window": 4,
+      "anchors": 32,
+      "budget": 64,
+      "cells": 196,
+      "max_windows": 64,
+      "window_sampling": "001:42"
+    },
+    "video_key": "MLVU/sha256",
+    "readout": "012 E, LF 198, last logits",
+    "arms": [
+      "full",
+      "recent3",
+      "sparse"
+    ],
+    "tasks": [
+      "1_plotQA",
+      "2_needle",
+      "3_ego",
+      "4_count",
+      "5_order",
+      "6_anomaly_reco",
+      "7_topic_reasoning"
+    ],
+    "query": "end of full video",
+    "metric": "task macro accuracy"
+  },
+  "batches": [
+    "d5d202de5e313062f6e0a8c459f26fb0aff242b4899c55b42030624fd23bc90a",
+    "366c8128d1d4e50cabcd44efeafdc8bd1b71012113c7fa485ddef0621714425a"
+  ],
+  "videos": 1122,
+  "frames": 424471,
+  "stats": {
+    "1_plotQA": {
+      "questions": 539,
+      "methods": {
+        "full": {
+          "correct": 392,
+          "accuracy": 72.72727272727273,
+          "mean_visual_tokens": 3931.2059369202225
+        },
+        "recent3": {
+          "correct": 289,
+          "accuracy": 53.6178107606679,
+          "mean_visual_tokens": 588.0
+        },
+        "sparse": {
+          "correct": 398,
+          "accuracy": 73.8404452690167,
+          "mean_visual_tokens": 3416.3413729128015
+        }
+      },
+      "full_minus": {
+        "recent3": {
+          "delta_pp": 19.109461966604822,
+          "gains": 130,
+          "losses": 27
+        },
+        "sparse": {
+          "delta_pp": -1.1131725417439704,
+          "gains": 12,
+          "losses": 18
+        }
+      }
+    },
+    "2_needle": {
+      "questions": 355,
+      "methods": {
+        "full": {
+          "correct": 271,
+          "accuracy": 76.33802816901408,
+          "mean_visual_tokens": 4327.783098591549
+        },
+        "recent3": {
+          "correct": 209,
+          "accuracy": 58.87323943661972,
+          "mean_visual_tokens": 588.0
+        },
+        "sparse": {
+          "correct": 266,
+          "accuracy": 74.92957746478874,
+          "mean_visual_tokens": 3805.9267605633804
+        }
+      },
+      "full_minus": {
+        "recent3": {
+          "delta_pp": 17.464788732394368,
+          "gains": 79,
+          "losses": 17
+        },
+        "sparse": {
+          "delta_pp": 1.408450704225352,
+          "gains": 9,
+          "losses": 4
+        }
+      }
+    },
+    "3_ego": {
+      "questions": 352,
+      "methods": {
+        "full": {
+          "correct": 222,
+          "accuracy": 63.06818181818182,
+          "mean_visual_tokens": 4350.451704545455
+        },
+        "recent3": {
+          "correct": 200,
+          "accuracy": 56.81818181818182,
+          "mean_visual_tokens": 588.0
+        },
+        "sparse": {
+          "correct": 228,
+          "accuracy": 64.77272727272727,
+          "mean_visual_tokens": 3828.181818181818
+        }
+      },
+      "full_minus": {
+        "recent3": {
+          "delta_pp": 6.25,
+          "gains": 49,
+          "losses": 27
+        },
+        "sparse": {
+          "delta_pp": -1.7045454545454546,
+          "gains": 9,
+          "losses": 15
+        }
+      }
+    },
+    "4_count": {
+      "questions": 206,
+      "methods": {
+        "full": {
+          "correct": 57,
+          "accuracy": 27.66990291262136,
+          "mean_visual_tokens": 4417.330097087379
+        },
+        "recent3": {
+          "correct": 49,
+          "accuracy": 23.78640776699029,
+          "mean_visual_tokens": 588.0
+        },
+        "sparse": {
+          "correct": 63,
+          "accuracy": 30.58252427184466,
+          "mean_visual_tokens": 3900.893203883495
+        }
+      },
+      "full_minus": {
+        "recent3": {
+          "delta_pp": 3.883495145631068,
+          "gains": 27,
+          "losses": 19
+        },
+        "sparse": {
+          "delta_pp": -2.912621359223301,
+          "gains": 1,
+          "losses": 7
+        }
+      }
+    },
+    "5_order": {
+      "questions": 259,
+      "methods": {
+        "full": {
+          "correct": 139,
+          "accuracy": 53.66795366795367,
+          "mean_visual_tokens": 4496.057915057915
+        },
+        "recent3": {
+          "correct": 109,
+          "accuracy": 42.084942084942085,
+          "mean_visual_tokens": 588.0
+        },
+        "sparse": {
+          "correct": 139,
+          "accuracy": 53.66795366795367,
+          "mean_visual_tokens": 3979.119691119691
+        }
+      },
+      "full_minus": {
+        "recent3": {
+          "delta_pp": 11.583011583011583,
+          "gains": 51,
+          "losses": 21
+        },
+        "sparse": {
+          "delta_pp": 0.0,
+          "gains": 9,
+          "losses": 9
+        }
+      }
+    },
+    "6_anomaly_reco": {
+      "questions": 200,
+      "methods": {
+        "full": {
+          "correct": 152,
+          "accuracy": 76.0,
+          "mean_visual_tokens": 3159.13
+        },
+        "recent3": {
+          "correct": 105,
+          "accuracy": 52.5,
+          "mean_visual_tokens": 588.0
+        },
+        "sparse": {
+          "correct": 144,
+          "accuracy": 72.0,
+          "mean_visual_tokens": 2639.68
+        }
+      },
+      "full_minus": {
+        "recent3": {
+          "delta_pp": 23.5,
+          "gains": 54,
+          "losses": 7
+        },
+        "sparse": {
+          "delta_pp": 4.0,
+          "gains": 9,
+          "losses": 1
+        }
+      }
+    },
+    "7_topic_reasoning": {
+      "questions": 263,
+      "methods": {
+        "full": {
+          "correct": 237,
+          "accuracy": 90.11406844106465,
+          "mean_visual_tokens": 3855.855513307985
+        },
+        "recent3": {
+          "correct": 190,
+          "accuracy": 72.24334600760456,
+          "mean_visual_tokens": 588.0
+        },
+        "sparse": {
+          "correct": 235,
+          "accuracy": 89.35361216730038,
+          "mean_visual_tokens": 3340.6539923954374
+        }
+      },
+      "full_minus": {
+        "recent3": {
+          "delta_pp": 17.870722433460077,
+          "gains": 52,
+          "losses": 5
+        },
+        "sparse": {
+          "delta_pp": 0.7604562737642585,
+          "gains": 5,
+          "losses": 3
+        }
+      }
+    },
+    "micro": {
+      "questions": 2174,
+      "methods": {
+        "full": {
+          "correct": 1470,
+          "accuracy": 67.61729530818768,
+          "mean_visual_tokens": 4097.059337626495
+        },
+        "recent3": {
+          "correct": 1151,
+          "accuracy": 52.94388224471021,
+          "mean_visual_tokens": 588.0
+        },
+        "sparse": {
+          "correct": 1473,
+          "accuracy": 67.75528978840846,
+          "mean_visual_tokens": 3578.995400183993
+        }
+      },
+      "full_minus": {
+        "recent3": {
+          "delta_pp": 14.673413063477462,
+          "gains": 442,
+          "losses": 123
+        },
+        "sparse": {
+          "delta_pp": -0.13799448022079117,
+          "gains": 54,
+          "losses": 57
+        }
+      }
+    },
+    "macro": {
+      "methods": {
+        "full": {
+          "accuracy": 65.65505824801548
+        },
+        "recent3": {
+          "accuracy": 51.41770398214377
+        },
+        "sparse": {
+          "accuracy": 65.59240573051876
+        }
+      },
+      "full_minus": {
+        "recent3": {
+          "delta_pp": 14.237354265871708
+        },
+        "sparse": {
+          "delta_pp": 0.06265251749671563
+        }
+      }
+    }
+  }
+}
