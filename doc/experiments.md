@@ -27,7 +27,7 @@
 | 021 | 固定最近三帧，加入 014 的稀疏历史能否改善问答？另测只看最近一帧、两帧。 | 已完成三个近期读出，复用 014 完整系统 | [协议与入口](../exp/021-recent-only/README.md) | 见 021 服务器记录 |
 | 022 | 固定每窗 32+32，分别测量 Anchor 和 Sweep 的耗时及存储开销。 | 已完成模块测量 | [协议与入口](../exp/022-module-cost/README.md) | 见 022 服务器记录 |
 | 023 | 在 MLVU-Dev 的七项选择题上，分别检验稀疏历史和近期完整帧补齐的作用。 | 七项已完成 | [分批运行与核验](../exp/023-mlvu/README.md) | 见 023 服务器记录 |
-| 024 | 在 Qwen2.5-VL-7B 上比较 VASTER、HERMES 和原生 FluxMem 在 OVO-Bench RT/BT 的准确率及处理成本。 | 待运行 | [协议与入口](../exp/024-qwen-ovo/README.md) | 等待三组结果 |
+| 024 | 在 Qwen2.5-VL-7B 上比较 VASTER、HERMES 和原生 FluxMem 在 OVO-Bench RT/BT 的准确率及处理成本。 | 三组已完成 | [协议与入口](../exp/024-qwen-ovo/README.md) | 见 024 服务器记录 |
 
 ## 001 锚点的空间与时间上下文
 
@@ -227,3 +227,4 @@
 - **问题**　将 014 的 OneVision 换成 Qwen2.5-VL-7B-Instruct 后，VASTER 相对 HERMES 与原生 FluxMem 的准确率、延迟、端到端处理时间和峰值显存如何？本轮只测 OVO-Bench。所查 ReKV 与 MuKV 官方代码没有现成的 Qwen2.5-VL-7B 流式入口，本轮不额外移植。
 - **协议**　保留 014 的 512 段视频、71,688 个采样帧、1,468 道原题及可见前缀。0.5 FPS、16 帧批、FP16、种子 42，三组统一使用原生双帧视觉编码与三维位置，按候选字母打分。奇数前缀只临时复制已到达的末帧，后续以真实帧对替换。VASTER 每四个采样帧选 32+32，最多 64 窗，近期缓存保留覆盖最近三个采样帧的最少完整网格，通常覆盖 3 或 4 帧。HERMES 使用 4K 预算，FluxMem 使用作者 Qwen 记忆实现和 OVO 的 8/64 帧设置。
 - **输出**　九任务逐项、RT、BT 与两类均分，写入与读出分项、响应 P50/P95、端到端秒/视频分钟、单卡峰值显存、逐题预测和输入校验。只在同一骨干、同一口径内计算相对速度。保留固定的 128 视频设备复核子集。
+- 2026-12-23 UTC · ovo-rt-bt-qwen25-fps0.5-d444e62a3c · 512 段视频、1,468 题。RT/BT 均分为 fluxmem 56.69%、hermes 56.65%、vaster 54.39%。[d444e62a3c](../exp/024-qwen-ovo/results/ovo-rt-bt-qwen25-fps0.5-d444e62a3c.json) · [CSV](../exp/024-qwen-ovo/results/ovo-rt-bt-qwen25-fps0.5-d444e62a3c.csv)

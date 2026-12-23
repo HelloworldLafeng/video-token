@@ -58,3 +58,4 @@
 | 022-ovo-rt-bt-full-fps0.5-modules-d86aef9ee5 | 512 视频、71,688 帧、1,468 个原始问题，逐视频记录在 assets/runs/022 · [d86aef9ee5](../exp/022-module-cost/results/ovo-rt-bt-full-fps0.5-modules-d86aef9ee5.json) · [CSV](../exp/022-module-cost/results/ovo-rt-bt-full-fps0.5-modules-d86aef9ee5.csv) · [逐窗数据](../exp/022-module-cost/results/ovo-rt-bt-full-fps0.5-modules-d86aef9ee5.npz) |
 | mlvu-dev-b60aab73ad-a | 已读取 MLVU-Dev 06ddc388 的 820 题，594 个视频内容。视频按批周转，不保证常驻。[核验结果](../exp/023-mlvu/results/mlvu-dev-b60aab73ad-a.json) |
 | mlvu-dev-b60aab73ad-b | 已读取 MLVU-Dev 06ddc388 的 1354 题，528 个视频内容。视频按批周转，不保证常驻。[核验结果](../exp/023-mlvu/results/mlvu-dev-b60aab73ad-b.json) |
+| ovo-rt-bt-qwen25-fps0.5-d444e62a3c | Qwen2.5-VL-7B-Instruct cc594898，OVO 71,688 帧。逐视频记录在 assets/runs/024 · [d444e62a3c](../exp/024-qwen-ovo/results/ovo-rt-bt-qwen25-fps0.5-d444e62a3c.json) · [CSV](../exp/024-qwen-ovo/results/ovo-rt-bt-qwen25-fps0.5-d444e62a3c.csv) |
