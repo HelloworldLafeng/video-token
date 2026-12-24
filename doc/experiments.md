@@ -30,7 +30,7 @@
 | 024 | 在 Qwen2.5-VL-7B 上比较 VASTER、HERMES 和原生 FluxMem 在 OVO-Bench RT/BT 的准确率及处理成本。 | 三组已完成 | [协议与入口](../exp/024-qwen-ovo/README.md) | 见 024 服务器记录 |
 | 025 | 排查 024 的情景记忆下降，分开检查双帧编码、稀疏选点和移植一致性。 | 已回传 | [诊断协议](../exp/025-epm-audit/README.md) | 见 025 核验状态 |
 | 026 | 逐帧 VASTER 在完整 OVO-Bench RT/BT 上的准确率、速度和显存。 | 已完成 | [协议与入口](../exp/026-qwen-single/README.md) | 见 026 服务器记录 |
-| 027 | 换到 StreamingBench 实时视觉理解，表 1 两种骨干下的准确率和效率表现能否延续？ | 待运行 | [协议与入口](../exp/027-streamingbench/README.md) | 等待八组结果 |
+| 027 | 换到 StreamingBench 实时视觉理解，表 1 两种骨干下的准确率和效率表现能否延续？ | 已完成 | [协议与入口](../exp/027-streamingbench/README.md) | 见 027 服务器记录 |
 
 ## 001 锚点的空间与时间上下文
 
@@ -254,3 +254,4 @@
 - **输入**　锁定 StreamingBench 48872fa7 的 Real-Time Visual Understanding 原始 500 段、2,500 题。各方法独立回放至各视频末题，按原始提问时间戳和同刻原顺序作答。全量模式仍需通过全部输入校验。
 - **损坏记录**　f9438bc365 在 sample_332 输入核验阶段退出，尚未推理。容器索引长 607.94 秒，末题 500 秒，最后解码画面 246.3461 秒。独立定位 250、265、330、410、500、590 秒，六组各 90 个视频包均为全零。显式 `--exclude-332` 沿用 001–006、016、017 的固定有效集，整段排除该视频及 5 题，八行同测 499 段、2,495 题。其他视频或题目一律不自动跳过，不以截断画面作答。两种口径分目录、分文件登记，保留原始标注与损坏文件。
 - **指标**　按题计 Real-Time 准确率，附十项正确数、题量和准确率。记录响应均值、P50/P95、刷新与读出、写入与端到端秒/视频分钟、单卡峰值已分配显存、负载与逐视频断点。八行都完整通过核对才登记。
+- 2026-12-24 UTC · streamingbench-rt-excl332-fps0.5-ccc0cb7c13 · 499 段、2,495 题。按题准确率 ov_rekv 70.82%、ov_hermes 73.55%、ov_mukv 61.68%、ov_fluxmem 72.59%、ov_vaster 73.07%、qwen_hermes 74.15%、qwen_fluxmem 74.15%、qwen_vaster 76.47%。八组统一排除视频包损坏的 sample_332 及其 5 题。[ccc0cb7c13](../exp/027-streamingbench/results/streamingbench-rt-excl332-fps0.5-ccc0cb7c13.json) · [CSV](../exp/027-streamingbench/results/streamingbench-rt-excl332-fps0.5-ccc0cb7c13.csv)
